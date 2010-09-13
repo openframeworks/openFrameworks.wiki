@@ -1,1 +1,1 @@
-For now the main OF wiki is at http://wiki.openframeworks.cc
+For now the main OF wiki is at "http://wiki.openframeworks.cc":http://wiki.openframeworks.cc

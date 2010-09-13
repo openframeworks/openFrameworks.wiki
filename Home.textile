@@ -1,1 +1,1 @@
-Welcome to the OpenFrameworks wiki!
+For now the main OF wiki is at http://wiki.openframeworks.cc

@@ -29,7 +29,7 @@ A quick overview of the most important points (included oF-specific customizatio
 
  * Collaborate with the devs on successfully integrating your work. If more work is needed, or there are open question about our changes, this will be discussed in the comment section of the pull request.
 
-* Integrators, when possible, merge with the `--no-ff` option to create a new commit even in fast-forward merges, to improve the information in the git history about the newly merged branch.
+* Integrators, when possible, merge with the `--no-ff` option (or using the Merge button in the github web interface) to create a new commit even in fast-forward merges, to improve the information in the git history about the newly merged branch.
 
 * `release-*` branches support preparation of a new production release. They allow for last-minute dotting of i’s and crossing t’s, and minor bug-fixing.
 

@@ -1,23 +1,41 @@
 ## Intro
-_[bilderbuchi]: This page will detail the git branching workflow used in development of oF. I just set up a first version, feel free to edit/add as needed. :-)_
+_[bilderbuchi]: This page will detail the git branching workflow used in development of oF. This is currently a work-in-progress. :-)_
 
-This page documents the workflow followed by the openFrameworks community when dealing with the development of openFrameworks. 
-If you want to contribute, and/or already have code or bug fixes you would like to see in the official repo, please follow these guidelines to make the life of the devs easier, minimize time needed for review, and ensure speedy and efficient incorporation of your improvements into oF.
+This page documents the **version control workflow** followed by the openFrameworks community when dealing with the development of openFrameworks. 
+**If you want to contribute**, and/or already have code or bug fixes you would like to see in the official repo, please **follow these guidelines** to make the life of the devs easier, minimize time needed for review, and ensure speedy and efficient incorporation of your improvements into oF.
 
 ## The workflow
 The git workflow for openFrameworks is based on [this excellent article](http://nvie.com/posts/a-successful-git-branching-model/) detailing a very good branching model. 
-Read the article first, it's quite complete and nciely presented, no need to replicate everything here.
+**Read the article** first, it's quite complete and nicely presented, no need to replicate everything here.
 
-Areas where that workflow is adapted to better fit the openFrameworks community's needs are as follows:
+A quick overview of the most important points (included oF-specific customizations):
 
-_[bb]: Yeah, where is it different?_
+* The `master` branch contains the latest released, stable and tested version, and is only committed into on release of a new version.
 
-_[bb]: I think it's a good idea to have, in addition to `feature-*` branches, `bugfix-*` branches, because much bugfixing happens in developers' repositories._
-_These would have the same characteristics as feature branches (finite lifetime, only live in the devs' repos, not in the main repo, branches off and merges into `develop`), but are primarily meant for bug fixing, not for new features._
+* The `develop` branch is where development/integration of external contributions happen. If you submit pull requests, submit against `develop`.
+
+* `master` and `develop` are the only permanent branches in the repository.
+
+* `feature-*` and `bugfix-*` branches are branched off from current `develop` by contributors, and merge back into `develop`. They only contain work on a certain feature or bug fix, respectively. They **don't** live in the openframeworks repository. 
+
+* **If you want to contribute to oF**, you typically do the following:
+ * Branch of from current `openFrameworks/develop`, choosing a fitting name (e.g. `feature-newEventModel`).
+
+ * Work on your contribution. 
+
+ * When you're satisfied with your work, and there were commits on `openFrameworks/develop` in the meantime, merge `openframeworks/develop` into _your_ branch to ensure that it will apply cleanly onto `openFrameworks/develop`. 
+
+ * Then send a pull request against `openFrameworks/develop` (_not_ `master`).
+
+* Integrators, when possible, merge with the `--no-ff` option to create a new commit even in fast-forward merges, to improve the information in the git history about the newly merged branch.
+
+* `release-*` branches support preparation of a new production release. They allow for last-minute dotting of i’s and crossing t’s, and minor bug-fixing.
+
+* `hotfix-*` branches are created when a critical bug in a production version must be resolved immediately,
 
 
 ## General git resources:
-If you have just discovered git, or want to learn some tricks, there are a couple of resources you should look at (roughly in the order you should read them):
+**If you have just discovered git**, or want to learn some tricks, there are a couple of resources you should look at (roughly in the order you should read them):
 
 [The github help page](http://help.github.com/): Deals with basis usage, concepts and terms of git and github. Good to get a first idea.
 

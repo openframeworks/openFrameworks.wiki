@@ -1,5 +1,4 @@
-## Intro
-_[bilderbuchi]: This page will detail the git branching workflow used in development of oF. This is currently a work-in-progress. :-)_
+## Introduction
 
 This page documents the **version control workflow** followed by the openFrameworks community when dealing with the development of openFrameworks. 
 **If you want to contribute**, and/or already have code or bug fixes you would like to see in the official repo, please **follow these guidelines** to make the life of the devs easier, minimize time needed for review, and ensure speedy and efficient incorporation of your improvements into oF.

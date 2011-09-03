@@ -44,6 +44,8 @@ A quick overview of the most important points (included oF-specific customizatio
 
 [Pro Git](http://progit.org/): A book, also freely available on the homepage in html form. Deals with everything from git basics to advanced concepts.
 
+[The oF git cheat sheet](http://piratepad.net/ofgitcheatsheet): A small list of helpful git commands put together by oF developers.
+
 [The git man pages](http://www.kernel.org/pub/software/scm/git/docs/): The manual of git. Also available on your command line, but much more readable on the net. :D Bare-bones explanation of the details of command line git usage.
 
 If you ever have a question about how to do things in git, it is often best to enter your question on [Stack overflow](http://www.stackoverflow.com). Most probably someone there has had your problem before. For example, [How do I make git ignore mode changes?](http://stackoverflow.com/search?q=How+do+I+make+git+ignore+mode+changes)

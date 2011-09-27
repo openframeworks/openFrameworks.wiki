@@ -30,6 +30,7 @@ A [Pirate Pad document](http://piratepad.net/RejmoE8mhQ) made during ofdev-con i
 # How to follow the guidelines
 
 This will be fleshed out in more detail, but there are several automatic tools available in the mainly used IDEs which can make it easier for developers to keep their code in compliance.
+However, keep in mind that automatic tools only go so far, and cannot check all the requirements.
 
 A detailed policy on how and when code compliance checks should happen will be outlined here.
 

@@ -25,7 +25,7 @@ The [Qt Coding Style](http://developer.qt.nokia.com/wiki/Qt_Coding_Style) is a c
 A [Pirate Pad document](http://piratepad.net/RejmoE8mhQ) made during ofdev-con in early 2011.
 
 # Proposed oF code style
-(Placeholder) this wiki page contains a transcribed version of the Qt style, with any modifications detailed in a separate section on the bottom. If you change stuff (after discussion with others), log the change in the bottom! (we could git diff this in a gist maybe, but isn't that a bit over the top? [bb])
+[[oF-code-style]] contains a transcribed version of the Qt style, with any modifications detailed in a separate section on the bottom. If you change stuff (after discussion with others), log the change in the bottom! (we could git diff this in a gist maybe, but isn't that a bit over the top? [bb])
 
 # How to follow the guidelines
 

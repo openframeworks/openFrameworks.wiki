@@ -1,11 +1,14 @@
 ## The openFrameworks code style, modelled on the Qt style as of 27.9.2011
+
+See bottom for proposed changes and all modifications to the original Qt style.
+
 ### Indentation
 * 4 spaces are used for indentation
 * Spaces, not tabs!
 
 ### Declaring variables
 * Declare each variable on a separate line
-* Avoid short (e.g. “a”, “rbarr”, “nughdeget”) names whenever possible
+* Avoid short (e.g. `a`, `rbarr`, `nughdeget`) names whenever possible
 * Single character variable names are only okay for counters and temporaries, where the purpose of the variable is obvious
 * Wait when declaring a variable until it is needed
 
@@ -30,7 +33,8 @@
 	short counter;
 	char itemDelimiter = '\t';
 
-* Classes always start with an upper-case letter. Public classes start with a ‘Q’ (QRgb). Public functions most often start with a ‘q’ (qRgb).
+* Classes always start with an upper-case letter. 
+
 ### Whitespace
 * Use blank lines to group statements together where suited
 * Always use only one blank line
@@ -42,7 +46,7 @@
 	// Correct
 	if (foo) {
 	}
-* For pointers or references, always use a single space between the type and ‘*’ or ‘&’, but no space between the ‘*’ or ‘&’ and the variable name.
+* For pointers or references, always use a single space between the type and `*` or `&`, but no space between the `*` or `&` and the variable name.
 	char *x;
 	const QString &myString;
 	const char * const y = "hello";
@@ -54,6 +58,7 @@
 	 
 	// Correct
 	char *blockOfMemory = reinterpret_cast<char *>(malloc(data.size()));
+
 ### Braces
 * As a base rule, the left curly brace goes on the same line as the start of the statement:
 	// Wrong
@@ -89,13 +94,13 @@
 	 
 	for (int i = 0; i < 10; ++i)
 		qDebug("%i", i);
-* Exception 1: Use braces also if the parent statement covers several lines / wraps
+* Exception 1: Use braces also if the parent statement covers several lines/wraps
 	// Correct
 	if (address.isEmpty() || !isValid()
 		|| !codec) {
 		return false;
 	}
-* Exception 2: Use braces also in if-then-else blocks where either the if-code or the else-code covers several lines
+* Exception 2: Use braces also in `if`-`then`-`else` blocks where either the `if`-code or the `else`-code covers several lines
 	// Wrong
 	if (address.isEmpty())
 		return false;
@@ -133,10 +138,70 @@
 	// Correct
 	while (a) {}
 
+### Parentheses
 
+* Use parentheses to group expressions:
+	// Wrong
+	if (a && b || c)
+	 
+	// Correct
+	if ((a && b) || c)
+	 
+	// Wrong
+	a + b & c
+	 
+	// Correct
+	(a + b) & c
 
+### Switch statements
+* The case labels are in the same column as the switch
+* Every case must have a break (or return) statement at the end or a comment to indicate that there’s intentionally no break, unless another case follows immediately.
+	switch (myEnum) {
+	case Value1:
+		doSomething();
+		break;
+	case Value2:
+	case Value3:
+		doSomethingElse();
+		// fall through
+	default:
+		defaultHandling();
+		break;
+	}
 
+### Line breaks
+* Keep lines shorter than 100 characters; insert breaks if necessary.
+* Commas go at the end of a broken line; operators start at the beginning of the new line. An operator at the end of the line is easy to not see if your editor is too narrow.
+	// Correct
+	if (longExpression
+		+ otherLongExpression
+		+ otherOtherLongExpression) {
+	}
+	 
+	// Wrong
+	if (longExpression +
+		otherLongExpression +
+		otherOtherLongExpression) {
+	}
 
+### Inheritance and the `virtual` keyword
+* When reimplementing a virtual method, do not put the `virtual` keyword in the header file.
 
+### General exception
+* Feel free to break a rule if it makes your code look bad.
+
+## Proposed changes
+From the forum thread:
+
+* Break lines at 80, not 100 chars to ease side-by-side display (and work with IDEs with lots of stuff on the sides). Two 80-char text files just work out on my [bb] laptop.
+* Opening braces for functions and classes on the same line, also?
+* Operators on wrapping lines at the end of the previous line. (just jrocha's taste, though, he says)
+* Guidelines for commenting are needed! (Better do that later, and in a separate process)
+
+From the PiratePad:
+
+* (Could people who were present at ofdev-con do that?)
 
 ## All modifications to the Qt style
+(Let's keep those as few as possible)
+* Removed "Q" class-name prefix, as it makes no sense for oF.

@@ -1,6 +1,6 @@
 ## The openFrameworks code style, modelled on the Qt style as of 27.9.2011
 
-See bottom for proposed changes and all modifications to the original Qt style.
+**See bottom for proposed changes and all modifications to the original Qt style.**
 
 ### Indentation
 * 4 spaces are used for indentation

@@ -1,4 +1,4 @@
-## The openFrameworks code style, modelled on the Qt style as of 27.9.2011
+## The openFrameworks code style, modeled after the Qt style
 
 **See bottom for proposed changes and all modifications to the original Qt style.**
 
@@ -200,7 +200,18 @@ From the forum thread:
 
 From the PiratePad:
 
-* (Could people who were present at ofdev-con do that?)
+* use `ofLog()`, `printf` and `cout` should never be used in the core.
+* header files should be organized in order of usage: most commonly used first
+* const should be used in new code, but not added to old code
+* we don't add unnecessary spaces
+* loops and conditionals always deserve braces, even single line ones
+* implementations are preceeded by 2 slashes and 40 dashes
+* usage of an enum type is preferred over int when passing enums. even better if the enum is the member of a class.
+
+Hot items for debate:
+
+* variable and comment alignment
+* usage of initialization lists
 
 ## All modifications to the Qt style
 (Let's keep those as few as possible)

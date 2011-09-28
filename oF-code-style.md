@@ -189,7 +189,7 @@
 ## Proposed changes
 From the forum thread:
 
-* Break lines at 80, not 100 chars to ease side-by-side display (and work with IDEs with lots of stuff on the sides). Two 80-char text files just work out on my [bb] laptop.
+* Break lines at 80, not 100 chars to ease side-by-side display (and work with IDEs with lots of stuff on the sides). Two 80-char text files just work out on my [bb] laptop. Maybe we drop the requirement if it messes up too much existing code.
 * Opening braces for functions and classes on the same line, also?
 * Operators on wrapping lines at the end of the previous line. (just jrocha's taste, though, he says)
 * Guidelines for commenting/doxygen are needed! (Better do that later, and in a separate process)

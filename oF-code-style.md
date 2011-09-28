@@ -192,7 +192,8 @@ From the forum thread:
 * Break lines at 80, not 100 chars to ease side-by-side display (and work with IDEs with lots of stuff on the sides). Two 80-char text files just work out on my [bb] laptop.
 * Opening braces for functions and classes on the same line, also?
 * Operators on wrapping lines at the end of the previous line. (just jrocha's taste, though, he says)
-* Guidelines for commenting are needed! (Better do that later, and in a separate process)
+* Guidelines for commenting/doxygen are needed! (Better do that later, and in a separate process)
+* Define a good comment: No redundancy; clearer code is better than comments to explain; if code is changed, keep the comments up-to-date; comment on the "why", not the "what".
 
 From the PiratePad:
 

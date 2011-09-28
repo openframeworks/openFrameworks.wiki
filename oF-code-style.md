@@ -55,6 +55,7 @@
         char* blockOfMemory = (char* ) malloc(data.size()); 
          // Correct
         char *blockOfMemory = reinterpret_cast<char *>(malloc(data.size()));
+
 ### Braces
 * As a base rule, the left curly brace goes on the same line as the start of the statement:
 
@@ -133,6 +134,7 @@
         while (a); 
          // Correct
         while (a) {}
+
 ### Parentheses
 
 * Use parentheses to group expressions:
@@ -145,6 +147,7 @@
         a + b & c
          // Correct
         (a + b) & c
+
 ### Switch statements
 * The case labels are in the same column as the switch
 * Every case must have a break (or return) statement at the end or a comment to indicate that there’s intentionally no break, unless another case follows immediately.
@@ -161,6 +164,7 @@
         	defaultHandling();
         	break;
         }
+
 ### Line breaks
 * Keep lines shorter than 100 characters; insert breaks if necessary.
 * Commas go at the end of a broken line; operators start at the beginning of the new line. An operator at the end of the line is easy to not see if your editor is too narrow.
@@ -175,6 +179,7 @@
         	otherLongExpression +
         	otherOtherLongExpression) {
         }
+
 ### Inheritance and the `virtual` keyword
 * When reimplementing a virtual method, do not put the `virtual` keyword in the header file.
 

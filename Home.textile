@@ -2,3 +2,6 @@ For now the main OF wiki is at "http://wiki.openframeworks.cc":http://wiki.openf
 
 
 [[openFrameworks git workflow]]
+
+[[openFrameworks Coding style guidelines]]
+

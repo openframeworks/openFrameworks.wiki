@@ -211,4 +211,5 @@ Hot items for debate:
 
 ## All modifications to the Qt style
 (Let's keep those as few as possible)
+
 * Removed "Q" class-name prefix, as it makes no sense for oF.

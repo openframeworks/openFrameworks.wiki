@@ -159,10 +159,9 @@ From the forum thread:
 * Define a good comment: No redundancy; clearer code is better than comments to explain; if code is changed, keep the comments up-to-date; comment on the "why", not the "what".
 
 Hot items for debate:
+
 * variable and comment alignment
 * usage of initialization lists
-
-
 
 ## Important OF code style considerations. 
 
@@ -209,11 +208,11 @@ eg:  //TODO: fix this as its not returning a value.
 ###Class method order
 * We try and order the methods and member variables in the header file in the order that they should be used, and from least-technical to most-technical. For example: 
 
-  contstructor / destructor
-  initialization and setup related functions
-  core functionality
-  operator overloading
-  member variables
+  * constructor / destructor
+  * initialization and setup related functions
+  * core functionality
+  * operator overloading
+  * member variables
 
 * This ordering also applies to non-class headers. For example, a function taking (float x, float y) should precede an (ofPoint& point) function.
 

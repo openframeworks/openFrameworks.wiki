@@ -141,9 +141,6 @@
         	+ otherOtherLongExpression){
         }
 
-### Inheritance and the `virtual` keyword
-* When reimplementing a virtual method, do not put the `virtual` keyword in the header file. 
-
 ## Current modifications to the Qt style
 
 * Removed "Q" class-name prefix, as it makes no sense for oF.
@@ -151,6 +148,7 @@
 * No space between keyword and opening bracket. 
 * No space between closing bracket and opening curly brace. 
 * No capitalization of class names.
+* Dropped the item "Inheritance and the `virtual` keyword"
 
 ## Preposed modifications to the Qt style
 From the forum thread:

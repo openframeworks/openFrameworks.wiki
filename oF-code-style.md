@@ -261,10 +261,14 @@ E.g.
 
 * Please test all the code you are submitting and all the use cases of it. 
 
-* Always include a complete list of things you have changed in your pull request. 
+* Include a complete list of changes in your pull request. 
+
+* Always look at the diff tab of the pull request and check that nothing was unintentionally submitted. 
+
+* Never do git add *. Always add files one at a time. 
 
 * Don't mix formatting / code cleanup commits with commits for bugs and/or features. They will be rejected as it makes it very difficult to see actual api changes. 
 
-* Try and have the code you write insert into the api as seamlessly as possible. If in doubt match the style / naming conventions of what is already there. Be a code ninja! Leave no trace :) 
+* Have the code you write insert into the api as seamlessly as possible. If in doubt match the style / naming conventions of what is already there. Be a code ninja! Leave no trace :) 
 
 

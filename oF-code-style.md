@@ -150,7 +150,7 @@
 * No capitalization of class names.
 * Dropped the item "Inheritance and the `virtual` keyword"
 
-## Preposed modifications to the Qt style
+## Proposed modifications to the Qt style
 From the forum thread:
 
 * Break lines at 80, not 100 chars to ease side-by-side display (and work with IDEs with lots of stuff on the sides). Two 80-char text files just work out on my [bb] laptop. Maybe we drop the requirement if it messes up too much existing code.

@@ -142,7 +142,7 @@
 ### Inheritance and the `virtual` keyword
 * When reimplementing a virtual method, do not put the `virtual` keyword in the header file. 
 
-## Modifications to the Qt style
+## Current modifications to the Qt style
 
 * Removed "Q" class-name prefix, as it makes no sense for oF.
 * Curley Braces always open on the same line as statement, method, class. 
@@ -257,7 +257,7 @@ E.g.
         }
 
 
-##Important Considerations For Contributing Code. 
+##Finally - Important Considerations For Contributing Code. 
 
 * Please test all the code you are submitting and all the use cases of it. 
 

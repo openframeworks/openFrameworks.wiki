@@ -19,7 +19,7 @@
         int width;
         char *nameOfThis;
         char *nameOfThat;
-* Variables and functions start with a lower-case letter. Each consecutive word in a variable’s name starts with an upper-case letter
+* Variables and functions start with a lower-case letter. Each consecutive word in a variable’s name starts with an upper-case letter (camel case).
 * Avoid abbreviations
 
          // Wrong
@@ -52,7 +52,7 @@
          // Wrong
         char* blockOfMemory = (char* ) malloc(data.size()); 
          // Correct
-        char * blockOfMemory = (char *) (malloc(data.size()));
+        char * blockOfMemory = (char *)(malloc(data.size()));
 
 ### Braces
 * As a base rule, the left curly brace goes on the same line as the start of the statement:
@@ -172,8 +172,8 @@ We prefer clear code to clever code - ideally it can be both.
 ###Use ofLog
 Never printf or cout 
 
-###Territiary operators 
-Don't use territary operators 
+###Ternary operators 
+Don't use ternary operators 
 
 ###While loops 
 Don't use while loops if possible
@@ -218,8 +218,6 @@ eg:  //TODO: fix this as its not returning a value.
 * This ordering also applies to non-class headers. For example, a function taking (float x, float y) should precede an (ofPoint& point) function.
 
 ###Naming conventions:
-* we do ofMyFunction not of_my_function (camel case)
-* for classes, we do ofImage not OfImage, particle not Particle
 * we use the 'of' prefix for global functions, and class names. eg ofImage ofSetColor etc
 * we use non of prefix for class methods eg: ofImage::draw() instead of ofImage::ofDraw 
 * methods that modify their object are named like ofColor::normalize(), while methods that return a copy are * named like ofColor::getNormalized

@@ -151,41 +151,41 @@ We prefer clear code to clever code - ideally it can be both.
 Never printf or cout 
 
 ###Territiary operators 
-* Don't use territary operators 
+Don't use territary operators 
 
 ###While loops 
-* Don't use while loops if possible
+Don't use while loops if possible
 
 ###Iterators vs for loops 
-* Use for loops for simple cases and iterators for more complex iteration
+Use for loops for simple cases and iterators for more complex iteration
 
 ###C arrays vs vectors
-* Use vectors unless there is a strong reason not to. 
+Use vectors unless there is a strong reason not to. 
 
 ###Const correct / adding const
-* We currently prefer not to have const added to old code. If adding it to new code, do it where it makes sense. 
+We currently prefer not to have const added to old code. If adding it to new code, do it where it makes sense. 
 
 ###Initialisation Lists
-* We don't do this in the core. If you need it for initializing a reference then use it but otherwise do your initialization in the constructor. 
+We don't do this in the core. If you need it for initializing a reference then use it but otherwise do your initialization in the constructor. 
 
 ###Initialisation member variables: 
-* Always initialize variables with sensible starting values in the class constructor. 
-* Pointers should be initialized to NULL.
+*Always initialize variables with sensible starting values in the class constructor. 
+*Pointers should be initialized to NULL.
 
 ###Assert
-* Please don't use assert. We will find you and and make you pay!  :)  
+Please don't use assert. We will find you and and make you pay!  :)  
 
 ###Constructors that take arguments:
-* Only do this if there is another way to set the starting params of a class. 
-* We prefer setup or load functions for larger classes.
-* For classes like ofPoint constructor args make sense but also provide a set() method which does the same thing. 
+*Only do this if there is another way to set the starting params of a class. 
+*We prefer setup or load functions for larger classes.
+*For classes like ofPoint constructor args make sense but also provide a set() method which does the same thing. 
 
 ###//TODO:
-* Please use //TODO: if you find something that needs fixing later
-* eg:  //TODO: fix this as its not returning a value.  
+Please use //TODO: if you find something that needs fixing later
+eg:  //TODO: fix this as its not returning a value.  
 
 ###Class method order
-* We try and order the methods and member variables in the header file in the order that they should be used, and from least-technical to most-technical. For example: 
+*We try and order the methods and member variables in the header file in the order that they should be used, and from least-technical to most-technical. For example: 
 
   contstructor / destructor
   initialization and setup related functions

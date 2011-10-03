@@ -169,23 +169,23 @@ We currently prefer not to have const added to old code. If adding it to new cod
 We don't do this in the core. If you need it for initializing a reference then use it but otherwise do your initialization in the constructor. 
 
 ###Initialisation member variables: 
-*Always initialize variables with sensible starting values in the class constructor. 
-*Pointers should be initialized to NULL.
+* Always initialize variables with sensible starting values in the class constructor. 
+* Pointers should be initialized to NULL.
 
 ###Assert
 Please don't use assert. We will find you and and make you pay!  :)  
 
 ###Constructors that take arguments:
-*Only do this if there is another way to set the starting params of a class. 
-*We prefer setup or load functions for larger classes.
-*For classes like ofPoint constructor args make sense but also provide a set() method which does the same thing. 
+* Only do this if there is another way to set the starting params of a class. 
+* We prefer setup or load functions for larger classes.
+* For classes like ofPoint constructor args make sense but also provide a set() method which does the same thing. 
 
 ###//TODO:
 Please use //TODO: if you find something that needs fixing later
 eg:  //TODO: fix this as its not returning a value.  
 
 ###Class method order
-*We try and order the methods and member variables in the header file in the order that they should be used, and from least-technical to most-technical. For example: 
+* We try and order the methods and member variables in the header file in the order that they should be used, and from least-technical to most-technical. For example: 
 
   contstructor / destructor
   initialization and setup related functions

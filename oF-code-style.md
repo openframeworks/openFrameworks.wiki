@@ -5,6 +5,7 @@
 ### Indentation
 * 4 spaces are used for indentation
 * Spaces, not tabs!
+(currently OF is heavily biased towards tabs, is there something we could run as part of git commit that could convert tabs to spaces?) 
 
 ### Declaring variables
 * Declare each variable on a separate line
@@ -29,32 +30,31 @@
          // Correct
         short counter;
         char itemDelimiter = '\t';
-* Classes always start with an upper-case letter. 
+* Classes NEVER start with an upper-case letter. 
 
 ### Whitespace
 * Use blank lines to group statements together where suited
 * Always use only one blank line
-* Always use a single space after a keyword and before a curly brace.
+* Never use a single space after a keyword and before a curly brace.
 
          // Wrong
-        if(foo){
-        }
-         // Correct
         if (foo) {
         }
-* For pointers or references, always use a single space between the type and `*` or `&`, but no space between the `*` or `&` and the variable name.
+         // Correct
+        if(foo){
+        }
+* For pointers or references, always use a single space between the type and `*` or `&`, and a space between the `*` or `&` and the variable name.
 
-        char *x;
-        const QString &myString;
+        char * x;
+        const QString & myString;
         const char * const y = "hello";
 * Surround binary operators with spaces.
 * No space after a cast.
-* Avoid C-style casts when possible.
 
          // Wrong
         char* blockOfMemory = (char* ) malloc(data.size()); 
          // Correct
-        char *blockOfMemory = reinterpret_cast<char *>(malloc(data.size()));
+        char * blockOfMemory = (char *) (malloc(data.size()));
 
 ### Braces
 * As a base rule, the left curly brace goes on the same line as the start of the statement:
@@ -64,76 +64,37 @@
         {
         } 
          // Correct
-        if (codec) {
+        if (codec){
         }
-* Exception: Function implementations and class declarations always have the left brace on the start of a line:
+* No Exceptions!: Function implementations and class declarations ALSO have the left brace on the same line as the start of the statement:
 
-        static void foo(int g)
-        {
+        static void foo(int g){
         	qDebug("foo: %i", g);
         }
          //
-        class Moo
-        {
+        class Moo{
+        	public:
         };
-* Use curly braces when the body of a conditional statement contains more than one line, and also if a single line statement is somewhat complex.
+
+* Always use curly braces for all conditional statements and single line statements. 
 
          // Wrong
-        if (address.isEmpty()) {
+        if (address.isEmpty())
+        	return false;
+
+         // 
+        for (int i = 0; i < 10; ++i)
+        	qDebug("%i", i);     
+        
+         // Correct
+        if (address.isEmpty()){
         	return false;
         }
-         // 
+         //
         for (int i = 0; i < 10; ++i) {
         	qDebug("%i", i);
         }
-         // Correct
-        if (address.isEmpty())
-        	return false;
-         // 
-        for (int i = 0; i < 10; ++i)
-        	qDebug("%i", i);
-* Exception 1: Use braces also if the parent statement covers several lines/wraps
 
-         // Correct
-        if (address.isEmpty() || !isValid()
-        	|| !codec) {
-        	return false;
-        }
-* Exception 2: Use braces also in `if`-`then`-`else` blocks where either the `if`-code or the `else`-code covers several lines
-
-         // Wrong
-        if (address.isEmpty())
-        	return false;
-        else {
-        	qDebug("%s", qPrintable(address));
-        	++it;
-        }
-         // Correct
-        if (address.isEmpty()) {
-        	return false;
-        } else {
-        	qDebug("%s", qPrintable(address));
-        	++it;
-        } 
-         // Wrong
-        if (a)
-        	if (b)
-        	    ...
-        	else
-        	    ...
-         // Correct
-        if (a) {
-        	if (b)
-        	    ...
-        	else
-        	    ...
-        }
-* Use curly braces when the body of a conditional statement is empty
-
-         // Wrong
-        while (a); 
-         // Correct
-        while (a) {}
 
 ### Parentheses
 
@@ -152,7 +113,7 @@
 * The case labels are in the same column as the switch
 * Every case must have a break (or return) statement at the end or a comment to indicate that there’s intentionally no break, unless another case follows immediately.
 
-        switch (myEnum) {
+        switch (myEnum){
         case Value1:
         	doSomething();
         	break;
@@ -172,45 +133,81 @@
          // Correct
         if (longExpression
         	+ otherLongExpression
-        	+ otherOtherLongExpression) {
+        	+ otherOtherLongExpression){
         }
          // Wrong
         if (longExpression +
         	otherLongExpression +
-        	otherOtherLongExpression) {
+        	otherOtherLongExpression){
         }
 
 ### Inheritance and the `virtual` keyword
-* When reimplementing a virtual method, do not put the `virtual` keyword in the header file.
+* When reimplementing a virtual method, do not put the `virtual` keyword in the header file. 
 
 ### General exception
 * Feel free to break a rule if it makes your code look bad.
 
-## Proposed changes
+## Important OF code style considerations. 
+
+Clear vs Clever
+*We prefer clear code to clever code - ideally it can be both. 
+
+Use ofLog
+*Never printf or cout 
+
+Territiary operators 
+*Don't use territary operators 
+
+While loops 
+*Don't use while loops if possible
+
+Iterators vs for loops 
+*Use for loops for simple cases and iterators for more complex iteration
+
+C arrays vs vectors
+*Use vectors unless there is a strong reason not to. 
+
+Const correct / adding const
+*We currently prefer not to have const added to old code. If adding it to new code, do it where it makes sense. 
+
+Initialisation Lists
+*We don't do this in the core. If you need it for initializing a reference then use it but otherwise do your initialization in the constructor. 
+
+Initialisation member variables: 
+*Always initialize variables with sensible starting values in the class constructor. 
+*Pointers should be initialized to NULL.
+
+Assert
+*Please don't use assert. We will find you and and make you pay!  :)  
+
+Constructors that take arguments:
+*Only do this if there is another way to set the starting params of a class. 
+*We prefer setup or load functions for larger classes.
+*For classes like ofPoint constructor args make sense but also provide a set() method which does the same thing. 
+
+
+
+
+## Modifications to the Qt style
+
+* Removed "Q" class-name prefix, as it makes no sense for oF.
+* Curley Braces always open on the same line as statement, method, class. 
+* No space between keyword and opening bracket. 
+* No space between closing bracket and opening curly brace. 
+* No capitalization of class names.
+
+## Preposed modifications to the Qt style
 From the forum thread:
 
 * Break lines at 80, not 100 chars to ease side-by-side display (and work with IDEs with lots of stuff on the sides). Two 80-char text files just work out on my [bb] laptop. Maybe we drop the requirement if it messes up too much existing code.
-* Opening braces for functions and classes on the same line, also?
 * Operators on wrapping lines at the end of the previous line. (just jrocha's taste, though, he says)
 * Guidelines for commenting/doxygen are needed! (Better do that later, and in a separate process)
 * Define a good comment: No redundancy; clearer code is better than comments to explain; if code is changed, keep the comments up-to-date; comment on the "why", not the "what".
 
-From the PiratePad:
-
-* use `ofLog()`, `printf` and `cout` should never be used in the core.
-* header files should be organized in order of usage: most commonly used first
-* const should be used in new code, but not added to old code
-* we don't add unnecessary spaces
-* loops and conditionals always deserve braces, even single line ones
-* implementations are preceeded by 2 slashes and 40 dashes
-* usage of an enum type is preferred over int when passing enums. even better if the enum is the member of a class.
 
 Hot items for debate:
 
 * variable and comment alignment
 * usage of initialization lists
 
-## All modifications to the Qt style
-(Let's keep those as few as possible)
 
-* Removed "Q" class-name prefix, as it makes no sense for oF.

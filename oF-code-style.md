@@ -33,13 +33,15 @@
 ### Whitespace
 * Use blank lines to group statements together where suited
 * Always use only one blank line
-* Never use a single space after a keyword and before a curly brace.
+* Never use spaces if there's parentheses between a keyword and a curly brace.
 
          // Wrong
         if (foo) {
         }
          // Correct
         if(foo){
+        }
+        for(int i = 0; i < 10; ++i){
         }
 * For pointers or references, always use a single space between the type and `*` or `&`, and a space between the `*` or `&` and the variable name.
 
@@ -62,7 +64,7 @@
         {
         } 
          // Correct
-        if (codec){
+        if(codec){
         }
 * No Exceptions!: Function implementations and class declarations ALSO have the left brace on the same line as the start of the statement:
 
@@ -85,11 +87,11 @@
         	qDebug("%i", i);     
         
          // Correct
-        if (address.isEmpty()){
+        if(address.isEmpty()){
         	return false;
         }
          //
-        for (int i = 0; i < 10; ++i) {
+        for(int i = 0; i < 10; ++i){
         	qDebug("%i", i);
         }
 
@@ -111,7 +113,7 @@
 * The case labels are in the same column as the switch
 * Every case must have a break (or return) statement at the end or a comment to indicate that there’s intentionally no break, unless another case follows immediately.
 
-        switch (myEnum){
+        switch(myEnum){
         case Value1:
         	doSomething();
         	break;
@@ -128,15 +130,15 @@
 * Keep lines shorter than 100 characters; insert breaks if necessary.
 * Commas go at the end of a broken line; operators start at the beginning of the new line. An operator at the end of the line is easy to not see if your editor is too narrow.
 
-         // Correct
-        if (longExpression
-        	+ otherLongExpression
-        	+ otherOtherLongExpression){
-        }
          // Wrong
         if (longExpression +
         	otherLongExpression +
         	otherOtherLongExpression){
+        }
+         // Correct
+        if (longExpression
+        	+ otherLongExpression
+        	+ otherOtherLongExpression){
         }
 
 ### Inheritance and the `virtual` keyword

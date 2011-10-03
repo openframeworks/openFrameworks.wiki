@@ -142,16 +142,13 @@
 ### Inheritance and the `virtual` keyword
 * When reimplementing a virtual method, do not put the `virtual` keyword in the header file. 
 
-### General exception
-* Feel free to break a rule if it makes your code look bad.
-
 ## Important OF code style considerations. 
 
 ###Clear vs Clever
-* We prefer clear code to clever code - ideally it can be both. 
+We prefer clear code to clever code - ideally it can be both. 
 
 ###Use ofLog
-* Never printf or cout 
+Never printf or cout 
 
 ###Territiary operators 
 * Don't use territary operators 

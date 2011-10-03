@@ -230,41 +230,41 @@ eg:  //TODO: fix this as its not returning a value.
 * If a function or method returns or takes as input an entry from a selection of options, use an enum instead of int. Make sure the function or method parameter is set to be of the enumtype and not int. 
 * If the enum is tightly tied to a particular class, declare the enum inside the class instead of repeating the class name in the enum name
 
-	E.g.
-	//--------------------------------------------------
-	We don't do this:
-	# define OF_IMAGE_QUALITY_BEST    0
-	# define OF_IMAGE_QUALITY_LOW     1
+E.g.
 
-	ofImage{
-	void setQuality(int quality);
-	};
+        //--------------------------------------------------
+        We don't do this:
+        define OF_IMAGE_QUALITY_BEST    0
+        define OF_IMAGE_QUALITY_LOW     1
+        
+        ofImage{
+           void setQuality(int quality);
+        };
 
-	//--------------------------------------------------
-	We do this:
-	enum ofImageQualityType{
-	  OF_IMAGE_QUALITY_BEST,
-	  OF_IMAGE_QUALITY_LOW
-	};
+        //--------------------------------------------------
+        We do this:
+        enum ofImageQualityType{
+          OF_IMAGE_QUALITY_BEST,
+          OF_IMAGE_QUALITY_LOW
+        };
 
-	ofImage{
-	  void setQuality(ofImageQualityType qualityType);    // use this
-	};
+        ofImage{
+          void setQuality(ofImageQualityType qualityType);    // use this
+        };
 
-	void testApp::setup(){
-	  myImage.setQuality(OF_IMAGE_QUALITY_BEST);
-	}
+        void testApp::setup(){
+          myImage.setQuality(OF_IMAGE_QUALITY_BEST);
+        }
 
 
 ##Important Considerations For Contributing Code. 
 
-Please test all the code you are submitting and all the use cases of it. 
+* Please test all the code you are submitting and all the use cases of it. 
 
-Always include a complete list of things you have changed in your pull request. 
+* Always include a complete list of things you have changed in your pull request. 
 
-Don't mix formatting / code cleanup commits with commits for bugs and/or features. 
-* They will be rejected as it makes it very difficult to see actual api changes. 
+* Don't mix formatting / code cleanup commits with commits for bugs and/or features. They will be rejected as it makes it very difficult to see actual api changes. 
 
-Try and have the code you write insert into the api as seamlessly as possible. If in doubt match the style / naming conventions of what is already there. Be a code ninja! Leave no trace :) 
+* Try and have the code you write insert into the api as seamlessly as possible. If in doubt match the style / naming conventions of what is already there. Be a code ninja! Leave no trace :) 
 
 

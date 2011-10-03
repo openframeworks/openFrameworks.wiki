@@ -158,9 +158,10 @@ From the forum thread:
 * Guidelines for commenting/doxygen are needed! (Better do that later, and in a separate process)
 * Define a good comment: No redundancy; clearer code is better than comments to explain; if code is changed, keep the comments up-to-date; comment on the "why", not the "what".
 
-###Hot items for debate:
+Hot items for debate:
 * variable and comment alignment
 * usage of initialization lists
+
 
 
 ## Important OF code style considerations. 
@@ -232,8 +233,8 @@ eg:  //TODO: fix this as its not returning a value.
 	E.g.
 	//--------------------------------------------------
 	We don't do this:
-	#define OF_IMAGE_QUALITY_BEST    0
-	#define OF_IMAGE_QUALITY_LOW     1
+	# define OF_IMAGE_QUALITY_BEST    0
+	# define OF_IMAGE_QUALITY_LOW     1
 
 	ofImage{
 	void setQuality(int quality);
@@ -257,13 +258,13 @@ eg:  //TODO: fix this as its not returning a value.
 
 ##Important Considerations For Contributing Code. 
 
-###Please test all the code you are submitting and all the use cases of it. 
+Please test all the code you are submitting and all the use cases of it. 
 
-###Always include a complete list of things you have changed in your pull request. 
+Always include a complete list of things you have changed in your pull request. 
 
-###Don't mix formatting / code cleanup commits with commits for bugs and/or features. 
+Don't mix formatting / code cleanup commits with commits for bugs and/or features. 
 * They will be rejected as it makes it very difficult to see actual api changes. 
 
-###Try and have the code you write insert into the api as seamlessly as possible. If in doubt match the style / naming conventions of what is already there. Be a code ninja! Leave no trace :) 
+Try and have the code you write insert into the api as seamlessly as possible. If in doubt match the style / naming conventions of what is already there. Be a code ninja! Leave no trace :) 
 
 

@@ -3,9 +3,7 @@
 **See bottom for proposed changes and all modifications to the original Qt style.**
 
 ### Indentation
-* 4 spaces are used for indentation
-* Spaces, not tabs!
-(currently OF is heavily biased towards tabs, is there something we could run as part of git commit that could convert tabs to spaces?) 
+Currently OF is heavily biased towards tabs, is there something we could run as part of git commit that could convert tabs to spaces? Otherwise we stick with tabs. People contributing to OF should set their tab and indent width to four spaces. 
 
 ### Declaring variables
 * Declare each variable on a separate line
@@ -185,7 +183,58 @@ Constructors that take arguments:
 *We prefer setup or load functions for larger classes.
 *For classes like ofPoint constructor args make sense but also provide a set() method which does the same thing. 
 
+//TODO:
+*Please use //TODO: if you find something that needs fixing later
+*eg:  //TODO: fix this as its not returning a value.  
 
+###Class method order
+*We try and order the methods and member variables in the header file in the order that they should be used, and from least-technical to most-technical. For example: 
+
+  contstructor / destructor
+  initialization and setup related functions
+  core functionality
+  operator overloading
+  member variables
+
+*This ordering also applies to non-class headers. For example, a function taking (float x, float y) should precede an (ofPoint& point) function.
+
+###Naming conventions:
+*we do ofMyFunction not of_my_function (camel case)
+*for classes, we do ofImage not OfImage, particle not Particle
+*we use the 'of' prefix for global functions, and class names. eg ofImage ofSetColor etc
+*we use non of prefix for class methods eg: ofImage::draw() instead of ofImage::ofDraw 
+*methods that modify their object are named like ofColor::normalize(), while methods that return a copy are *named like ofColor::getNormalized
+
+*Most importantly - please look at how other similar things in of are named. eg if ofGet.... ofEnable... / ofDisable...  Use your judgment to name things in a way that will be intuitive to others ( not just yourself ) based on the current OF api. 
+
+###Enums
+*If a function or method returns or takes as input an entry from a selection of options, use an enum instead of int. Make sure the function or method parameter is set to be of the enumtype and not int. 
+*If the enum is tightly tied to a particular class, declare the enum inside the class instead of repeating the class name in the enum name
+
+  E.g.
+  //--------------------------------------------------
+  We don't do this:
+  #define OF_IMAGE_QUALITY_BEST    0
+  #define OF_IMAGE_QUALITY_LOW     1
+  
+  ofImage{
+    void setQuality(int quality);
+  };
+
+  //--------------------------------------------------
+  We do this:
+  enum ofImageQualityType{
+      OF_IMAGE_QUALITY_BEST,
+      OF_IMAGE_QUALITY_LOW
+  };
+
+  ofImage{
+      void setQuality(ofImageQualityType qualityType);    // use this
+  };
+
+  void testApp::setup(){
+      myImage.setQuality(OF_IMAGE_QUALITY_BEST);
+  }
 
 
 ## Modifications to the Qt style

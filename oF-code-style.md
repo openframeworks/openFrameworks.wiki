@@ -142,6 +142,27 @@
 ### Inheritance and the `virtual` keyword
 * When reimplementing a virtual method, do not put the `virtual` keyword in the header file. 
 
+## Modifications to the Qt style
+
+* Removed "Q" class-name prefix, as it makes no sense for oF.
+* Curley Braces always open on the same line as statement, method, class. 
+* No space between keyword and opening bracket. 
+* No space between closing bracket and opening curly brace. 
+* No capitalization of class names.
+
+## Preposed modifications to the Qt style
+From the forum thread:
+
+* Break lines at 80, not 100 chars to ease side-by-side display (and work with IDEs with lots of stuff on the sides). Two 80-char text files just work out on my [bb] laptop. Maybe we drop the requirement if it messes up too much existing code.
+* Operators on wrapping lines at the end of the previous line. (just jrocha's taste, though, he says)
+* Guidelines for commenting/doxygen are needed! (Better do that later, and in a separate process)
+* Define a good comment: No redundancy; clearer code is better than comments to explain; if code is changed, keep the comments up-to-date; comment on the "why", not the "what".
+
+###Hot items for debate:
+* variable and comment alignment
+* usage of initialization lists
+
+
 ## Important OF code style considerations. 
 
 ###Clear vs Clever
@@ -208,52 +229,31 @@ eg:  //TODO: fix this as its not returning a value.
 * If a function or method returns or takes as input an entry from a selection of options, use an enum instead of int. Make sure the function or method parameter is set to be of the enumtype and not int. 
 * If the enum is tightly tied to a particular class, declare the enum inside the class instead of repeating the class name in the enum name
 
-  E.g.
-  //--------------------------------------------------
-  We don't do this:
-  #define OF_IMAGE_QUALITY_BEST    0
-  #define OF_IMAGE_QUALITY_LOW     1
-  
-  ofImage{
-    void setQuality(int quality);
-  };
+	E.g.
+	//--------------------------------------------------
+	We don't do this:
+	#define OF_IMAGE_QUALITY_BEST    0
+	#define OF_IMAGE_QUALITY_LOW     1
 
-  //--------------------------------------------------
-  We do this:
-  enum ofImageQualityType{
-      OF_IMAGE_QUALITY_BEST,
-      OF_IMAGE_QUALITY_LOW
-  };
+	ofImage{
+	void setQuality(int quality);
+	};
 
-  ofImage{
-      void setQuality(ofImageQualityType qualityType);    // use this
-  };
+	//--------------------------------------------------
+	We do this:
+	enum ofImageQualityType{
+	  OF_IMAGE_QUALITY_BEST,
+	  OF_IMAGE_QUALITY_LOW
+	};
 
-  void testApp::setup(){
-      myImage.setQuality(OF_IMAGE_QUALITY_BEST);
-  }
+	ofImage{
+	  void setQuality(ofImageQualityType qualityType);    // use this
+	};
 
+	void testApp::setup(){
+	  myImage.setQuality(OF_IMAGE_QUALITY_BEST);
+	}
 
-## Modifications to the Qt style
-
-* Removed "Q" class-name prefix, as it makes no sense for oF.
-* Curley Braces always open on the same line as statement, method, class. 
-* No space between keyword and opening bracket. 
-* No space between closing bracket and opening curly brace. 
-* No capitalization of class names.
-
-## Preposed modifications to the Qt style
-From the forum thread:
-
-* Break lines at 80, not 100 chars to ease side-by-side display (and work with IDEs with lots of stuff on the sides). Two 80-char text files just work out on my [bb] laptop. Maybe we drop the requirement if it messes up too much existing code.
-* Operators on wrapping lines at the end of the previous line. (just jrocha's taste, though, he says)
-* Guidelines for commenting/doxygen are needed! (Better do that later, and in a separate process)
-* Define a good comment: No redundancy; clearer code is better than comments to explain; if code is changed, keep the comments up-to-date; comment on the "why", not the "what".
-
-Hot items for debate:
-
-* variable and comment alignment
-* usage of initialization lists
 
 ##Important Considerations For Contributing Code. 
 

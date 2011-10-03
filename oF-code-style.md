@@ -13,12 +13,12 @@
 
          // Wrong
         int a, b;
-        char *c, *d;
+        char * c, * d;
          // Correct
         int height;
         int width;
-        char *nameOfThis;
-        char *nameOfThat;
+        char * nameOfThis;
+        char * nameOfThat;
 * Variables and functions start with a lower-case letter. Each consecutive word in a variable’s name starts with an upper-case letter (camel case).
 * Avoid abbreviations
 

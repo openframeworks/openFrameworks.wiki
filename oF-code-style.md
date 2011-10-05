@@ -261,8 +261,9 @@ E.g.
 * Include a complete list of changes in your pull request. 
 
 * Always look at the diff tab of the pull request and check that nothing was unintentionally submitted. 
+   * A good practice is to add your changes using the --patch (or -p) option which lets you go change by change and decide what to do with those (add/ignore/edit). This way you do a final review before adding the changes which is good to prevent undesired/forgotten changes: *git add -p*
 
-* Never do git add *. Always add files one at a time. 
+* Never do git add *. Always add new files one at a time
 
 * Don't mix formatting / code cleanup commits with commits for bugs and/or features. They will be rejected as it makes it very difficult to see actual api changes. 
 

@@ -15,10 +15,10 @@ A quick overview of the most important points (included oF-specific customizatio
 
 * `master` and `develop` are the only permanent branches in the repository.
 
-* `feature-*` and `bugfix-*` branches are branched off from current `develop` by contributors, and merge back into `develop`. They only contain work on a certain feature or bug fix, respectively. They **don't** live in the openframeworks repository. 
+* `feature-*` and `bugfix-*` branches are branched off from current `openFrameworks/develop` by contributors. They only contain work on a certain feature or bug fix, respectively. They **don't** live in the openframeworks repository. Completed work is merged back into `openFrameworks/develop` from the newly created branch with a pull request.
 
 * **If you want to contribute to oF**, you typically do the following:
- * Branch of from current `openFrameworks/develop`, choosing a fitting name (e.g. `feature-newEventModel`).
+ * Branch off from current `openFrameworks/develop`, choosing a fitting name (e.g. `feature-newEventModel`).
 
  * Work on your contribution. 
 

@@ -2,27 +2,7 @@ _This is a preliminary page for formulating coding style guidelines for openFram
 
 The main entry point for the discussion is this thread on the forums: http://forum.openframeworks.cc/index.php/topic,6891.0.html, please discuss there.
 
-## Codestyle formulation roadmap
 
-A loose roadmap of how this will go down:
-
-1. [As good as done] I think we wait a bit to give people not on the forum everyday opportunity to pitch in. If not much further input comes, I think we can agree on two or so candidates.
-
-2. Identify ways to automate compliance checks (e.g. Eclipse code formatter, codeblocks plugin, git commit options for trailing whitespace), see if there are premade configs suiting our style candidates.
-
-3. Based on 2), decide on one code style. Open a github wiki page, document code style information, oF-specific tweaks, ways to check one's code, etc.
-
-4. Present to community. Take it from there (enforcement discussion, etc)
-
-# Code style base templates
-
-There are a few sources for how the oF code style will look like: 
-
-The [K&R Java style](http://en.wikipedia.org/wiki/Indent_style#K.26R_style), but this seems to cover mostly indentation, so it's not really complete.
-
-The [Qt Coding Style](http://developer.qt.nokia.com/wiki/Qt_Coding_Style) is a comprehensive document detailing the coding style for Qt. Barring objections, this will be the base template which will be modified to suit the needs of the oF community.
-
-A [Pirate Pad document](http://piratepad.net/RejmoE8mhQ) made during ofdev-con in early 2011.
 
 # Proposed oF code style
 [[oF-code-style]] contains a transcribed version of the Qt style, with any modifications detailed in a separate section on the bottom. If you change stuff (after discussion with others), log the change in the bottom! (we could git diff this in a gist maybe, but isn't that a bit over the top? [bb])
@@ -49,7 +29,15 @@ Eclipse has an automatic source formatter which can be configured in detail. A K
 ?
 
 
+# Other code styles
 
+There are a few sources which served as a basis for how the oF code style looks like: 
+
+The [K&R Java style](http://en.wikipedia.org/wiki/Indent_style#K.26R_style), but this seems to cover mostly indentation, so it's not really complete.
+
+The [Qt Coding Style](http://developer.qt.nokia.com/wiki/Qt_Coding_Style) is a comprehensive document detailing the coding style for Qt. Barring objections, this will be the base template which will be modified to suit the needs of the oF community.
+
+A [Pirate Pad document](http://piratepad.net/RejmoE8mhQ) made during ofdev-con in early 2011.
 
 
 

@@ -1,9 +1,18 @@
 ## The openFrameworks code style, modeled after the Qt style
 
-**See bottom for proposed changes and all modifications to the original Qt style.**
-
 ### Indentation
 * Currently OF is heavily biased towards tabs, is there something we could run as part of git commit that could convert tabs to spaces? Otherwise we stick with tabs. People contributing to OF should set their tab and indent width to four spaces. 
+* No variable and comment alignment
+
+         // Wrong
+        int    height;      //Comment A
+        float  scaleFactor; //Comment B
+        string name;        //Comment C
+
+         // Correct
+        int height; //Comment A
+        float scaleFactor; //Comment B
+        string name; //Comment C
 
 ### Declaring variables
 * Declare each variable on a separate line
@@ -141,44 +150,29 @@
         	+ otherOtherLongExpression){
         }
 
-## Current modifications to the Qt style
-
-* Removed "Q" class-name prefix, as it makes no sense for oF.
-* Curley Braces always open on the same line as statement, method, class. 
-* No space between keyword and opening bracket. 
-* No space between closing bracket and opening curly brace. 
-* No capitalization of class names.
-* Dropped the item "Inheritance and the `virtual` keyword"
-
-## Proposed modifications to the Qt style
-From the forum thread:
-
-* Break lines at 80, not 100 chars to ease side-by-side display (and work with IDEs with lots of stuff on the sides). Two 80-char text files just work out on my [bb] laptop. Maybe we drop the requirement if it messes up too much existing code.
-* Operators on wrapping lines at the end of the previous line. (just jrocha's taste, though, he says)
-* Guidelines for commenting/doxygen are needed! (Better do that later, and in a separate process)
-* Define a good comment: No redundancy; clearer code is better than comments to explain; if code is changed, keep the comments up-to-date; comment on the "why", not the "what".
-
-Hot items for debate:
-
-* variable and comment alignment
-* usage of initialization lists
-
-## Important OF code style considerations. 
+## Important OF-specific considerations
 
 ###Clear vs Clever
 We prefer clear code to clever code - ideally it can be both. 
 
+###Commenting
+
+* Clearer code is better than explaining comments. 
+* Avoid redundancy; comment on the "why", not the "what".
+* If code is changed, keep the comments up-to-date.
+* Guidelines on Doxygen/automated comments are still pending.
+
 ###Use ofLog
-Never printf or cout 
+Never use printf or cout.
 
 ###Ternary operators 
-Don't use ternary operators 
+Don't use ternary operators (i.e. `result = a > b ? x : y;`).
 
 ###While loops 
-Don't use while loops if possible
+Don't use while loops if possible.
 
 ###Iterators vs for loops 
-Use for loops for simple cases and iterators for more complex iteration
+Use for loops for simple cases and iterators for more complex iteration.
 
 ###C arrays vs vectors
 Use vectors unless there is a strong reason not to. 
@@ -202,8 +196,8 @@ Please don't use assert. We will find you and and make you pay!  :)
 * For classes like ofPoint constructor args make sense but also provide a set() method which does the same thing. 
 
 ###//TODO:
-Please use //TODO: if you find something that needs fixing later
-eg:  //TODO: fix this as its not returning a value.  
+Please use `//TODO:` comments if you find something that needs fixing later.
+eg:  `//TODO: fix this as its not returning a value`.  
 
 ###Class method order
 * We try and order the methods and member variables in the header file in the order that they should be used, and from least-technical to most-technical. For example: 
@@ -214,23 +208,20 @@ eg:  //TODO: fix this as its not returning a value.
   * operator overloading
   * member variables
 
-* This ordering also applies to non-class headers. For example, a function taking (float x, float y) should precede an (ofPoint& point) function.
+* This ordering also applies to non-class headers. For example, a function taking `(float x, float y)` should precede an `(ofPoint& point)` function.
 
 ###Naming conventions:
-* we use the 'of' prefix for global functions, and class names. eg ofImage ofSetColor etc
-* we use non of prefix for class methods eg: ofImage::draw() instead of ofImage::ofDraw 
-* methods that modify their object are named like ofColor::normalize(), while methods that return a copy are * named like ofColor::getNormalized
+* We use the '`of`' prefix for global functions, and class names. eg `ofImage`, `ofSetColor`, etc.
+* We use non of prefix for class methods eg: `ofImage::draw()` instead of `ofImage::ofDraw`.
+* Methods that modify their object are named like `ofColor::normalize()`, while methods that return a copy are named like `ofColor::getNormalized`.
 
-* Most importantly - please look at how other similar things in of are named. eg if ofGet.... ofEnable... / ofDisable...  Use your judgment to name things in a way that will be intuitive to others ( not just yourself ) based on the current OF api. 
+* Most importantly - please look at how other similar things in oF are named, e.g. if `ofGetSomething`, `ofEnableSomething`, `ofDisableSomething` are used.  Use your judgment to name things in a way that will be intuitive to others (not just yourself) based on the current oF API. 
 
 ###Enums
-* If a function or method returns or takes as input an entry from a selection of options, use an enum instead of int. Make sure the function or method parameter is set to be of the enumtype and not int. 
+* If a function or method returns or takes as input an entry from a selection of options, use an enum instead of int. Make sure the function or method parameter is set to be of the `enumtype` and not `int`. 
 * If the enum is tightly tied to a particular class, declare the enum inside the class instead of repeating the class name in the enum name
 
-E.g.
-
-        //--------------------------------------------------
-        We don't do this:
+        // We don't do this:
         define OF_IMAGE_QUALITY_BEST    0
         define OF_IMAGE_QUALITY_LOW     1
         
@@ -239,7 +230,7 @@ E.g.
         };
 
         //--------------------------------------------------
-        We do this:
+        // We do this:
         enum ofImageQualityType{
           OF_IMAGE_QUALITY_BEST,
           OF_IMAGE_QUALITY_LOW
@@ -261,12 +252,19 @@ E.g.
 * Include a complete list of changes in your pull request. 
 
 * Always look at the diff tab of the pull request and check that nothing was unintentionally submitted. 
-   * A good practice is to add your changes using the --patch (or -p) option which lets you go change by change and decide what to do with those (add/ignore/edit). This way you do a final review before adding the changes which is good to prevent undesired/forgotten changes: *git add -p*
+   * A good practice is to add your changes using the `--patch` (or `-p`) option which lets you go change by change and decide what to do with those (add/ignore/edit). This way you do a final review before adding the changes which is good to prevent undesired/forgotten changes: `git add -p`
 
-* Never do git add *. Always add new files one at a time
+* Never do `git add *`. Always add new files one at a time
 
 * Don't mix formatting / code cleanup commits with commits for bugs and/or features. They will be rejected as it makes it very difficult to see actual api changes. 
 
 * Have the code you write insert into the api as seamlessly as possible. If in doubt match the style / naming conventions of what is already there. Be a code ninja! Leave no trace :) 
 
+## For the record: Major modifications to the Qt style
 
+* Removed "Q" class-name prefix, as it makes no sense for oF.
+* Curley Braces always open on the same line as statement, method, class. 
+* No space between keyword and opening bracket. 
+* No space between closing bracket and opening curly brace. 
+* No capitalization of class names.
+* Dropped the item "Inheritance and the `virtual` keyword"

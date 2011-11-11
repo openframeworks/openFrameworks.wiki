@@ -2,10 +2,8 @@ _This is a preliminary page for formulating coding style guidelines for openFram
 
 The main entry point for the discussion is this thread on the forums: http://forum.openframeworks.cc/index.php/topic,6891.0.html, please discuss there.
 
-
-
 # Proposed oF code style
-[[oF-code-style]] contains a transcribed version of the Qt style, with any modifications detailed in a separate section on the bottom. If you change stuff (after discussion with others), log the change in the bottom! (we could git diff this in a gist maybe, but isn't that a bit over the top? [bb])
+[[oF-code-style]] contains the oF code style details. I't based on the Qt code style, but has been modified for openFrameworks' needs.
 
 # How to follow the guidelines
 

@@ -63,7 +63,7 @@ _description: _
 This function gets called once, just at the start of the app. It would be a good place, for example, to allocate variables or load in any files. 
 ```
 
-The fields that are marked with `_field: value_` shouldn't be touched by now either
+The fields that are marked with `_field: value_` shouldn't be touched by now
 
 To modify the description the format is markdown, you can check the syntax [here](http://daringfireball.net/projects/markdown/syntax)
 
@@ -75,3 +75,6 @@ There's some exceptions to pure markdown:
        $$code(lang=c++)
        $$/code
      instead of the normal markdown syntax
+
+
+The documents can be edited directly from github just navigate to the file you want to edit and press edit file. Once you finish editing, saving will generate a commit. Send a pull request to the main repo to get your changes accepted

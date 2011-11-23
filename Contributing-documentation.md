@@ -1,4 +1,4 @@
-The sources for the documentation are temporarily [here](http://github.com/arturoc/newofsite)
+The sources for the documentation are temporarily [here](http://github.com/arturoc/new-OF-site)
 
 To edit them fork this repository to your own account. The actual documents are in markdown format inside the _docs forlder.
 

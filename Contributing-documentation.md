@@ -71,7 +71,7 @@ To modify the description the format is markdown, you can check the syntax [here
 
 There's some exceptions to pure markdown:
 
-   - do not use headers like `##`  those are used to parse the methods and variables
+   - do not use headers like `##` inside the descriptions, since those are used to parse the methods and variables
    - to signal code use:
 ```
        $$code(lang=c++)

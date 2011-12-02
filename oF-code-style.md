@@ -208,7 +208,7 @@ eg:  `//TODO: fix this as its not returning a value`.
   * operator overloading
   * member variables
 
-* This ordering also applies to non-class headers. For example, a function taking `(float x, float y)` should precede an `(ofPoint& point)` function.
+* This ordering also applies to non-class headers. For example, an overloaded function taking `drawStuff(int x, int y)` should precede `drawStuff(ofPoint& point)` function.
 
 ###Naming conventions:
 * We use the '`of`' prefix for global functions, and class names. eg `ofImage`, `ofSetColor`, etc.

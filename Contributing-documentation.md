@@ -1,4 +1,4 @@
-The sources for the documentation are temporarily [here](http://github.com/arturoc/new-OF-site)
+The sources for the website and documentation are [here](https://github.com/openframeworks/ofSite)
 
 To edit them, fork that repository to your own account. The actual documents are in markdown format inside the _docs folder.
 

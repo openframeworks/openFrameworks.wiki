@@ -49,7 +49,7 @@ project examples, docs,
  
 ### 0073
 
-ofxTTF better typography tools, full dsp/mixer 
+ofxTTF better typography tools, full dsp/mixer, ofxiPhone integration? (also, rename to ofxiOS?)
 
 ### 0074
 

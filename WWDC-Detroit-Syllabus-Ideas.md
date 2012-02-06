@@ -79,3 +79,5 @@ I [Christoph] think it's very important that we streamline the process of people
 
 * Improve information flow: How can we make sure effort we all spend in improving OF goes in the right direction, as envisioned by the core devs?
 
+* clarify the addon layout: sources here, libs, there, documentation requirements etc (for instance, the Linux Makefiles only build sources in the src dir, so included libs that are built as part of the addon and not linked should be there .. at least for now)
+

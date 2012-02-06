@@ -20,6 +20,8 @@ What kinds of tutorials are needed or need to be improved?
 
 * STL (vectors, linked lists, maps, deques)
 
+* video tutorials, everyone should do a short video explaining something. The topic can be anything but probably things like setting up OF make more sense than code related topics.
+
 * more
 
 ## Examples

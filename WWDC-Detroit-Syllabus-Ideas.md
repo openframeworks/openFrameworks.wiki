@@ -30,7 +30,41 @@ Which examples are in dire need of improvement? Which core functionality needs e
 
 ## Roadmap
 
-Where will OF go in the (near) future? Release cycles?
+This list comes from Theo, after a discussion between TAZ+K while Arturo was visiting NYC. I (Kyle) feel 0071 should be released ASAP regardless, and everything should be bumped up. This list is completely tentative and needs to be discussed with the community, but reflects the current feelings of the core members as of December 2011.
+
+### 0071
+
+* automatic project generation with a single c++ tool, allowing for possible server builds
+* 10.7 fixes
+* remove _devApps/
+* better directory structure (root level examples/)
+* make ofCamera less weird, and make it the default camera
+* core simple gui (ofGui)
+
+### 0072
+
+project examples, docs, 
+ 
+### 0073
+
+ofxTTF better typography tools, full dsp/mixer 
+
+### 0074
+
+better event system, gui add-on, event cancellation, ofParam
+ 
+### 0075
+
+ofxCv integration?
+
+### 0076
+
+project examples, docs, 
+
+### 008
+
+no GLUT, no FMOD, use ofxFenster?
+
 ## Contributing to OF
 
 I [Christoph] think it's very important that we streamline the process of people contributing to OF. Therefore, the following interconnected topics should get some time to be discussed:

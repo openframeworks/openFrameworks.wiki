@@ -22,6 +22,13 @@ What kinds of tutorials are needed or need to be improved?
 
 * video tutorials, everyone should do a short video explaining something. The topic can be anything but probably things like setting up OF make more sense than code related topics.
 
+* On the same note as the video tutorials,  I was wondering if videos of the provided example apps would be helpful. Videos like James' are great for people to get a feel for the capabilities before diving in. The [ofxTimeline example](https://vimeo.com/33135665) and his [TSPS+Unity example](https://vimeo.com/17177478) come to mind. -jvcleave
+
+* Not sure where this fits in but one of the appealing things about OF is the direct access to a variety of cameras, sensors, external equipment, etc. What if there were a collection (Wiki-like I guess) of equipment used, referenced addons, watchouts, performance... -jvcleave 
+
+* There are a lot of workshops that are held by the OF community that produce great work in short periods of time and low barriers to entry. What makes a good workshop and what are good pre-requisites? Should we provide presentation/workshop materials to the community? (thinking of [Roxlu's slideshares](http://www.slideshare.net/roxlu/openframeworks-007-events)) -jvcleave 
+
+
 * more
 
 ## Examples
@@ -83,3 +90,8 @@ I [Christoph] think it's very important that we streamline the process of people
 
 * clarify the addon layout: sources here, libs, there, documentation requirements etc (for instance, the Linux Makefiles only build sources in the src dir, so included libs that are built as part of the addon and not linked should be there .. at least for now)
 
+* A thought on the addon layout: Does it make sense to create a myAddons folder at the openFrameworks/myAddons level that OF is aware of? Working inside of the examples folder seems safe and intuitive to new users but adding stuff into the addons folder somewhat feels like you are messing with core. -jvcleave
+
+* C++ is a large and versatile language with a lot of books written about it for a wide variety of use cases. As OF can be a user's first experience developing with it are there any good books/sites the core team can agree on to reference? -jvcleave
+
+* Core library dependencies: Are the compilation settings for core libraries published? It seems like these are maintained by just a few people. Are there optimization, debugging, testing advantages to breaking these out? - jvcleave

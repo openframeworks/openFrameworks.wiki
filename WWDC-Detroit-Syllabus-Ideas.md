@@ -95,6 +95,6 @@ I [Christoph] think it's very important that we streamline the process of people
 * A thought on the addon layout: Does it make sense to create a myAddons folder at the openFrameworks/myAddons level that OF is aware of? Working inside of the examples folder seems safe and intuitive to new users but adding stuff into the addons folder somewhat feels like you are messing with core. -jvcleave
 
 * C++ is a large and versatile language with a lot of books written about it for a wide variety of use cases. As OF can be a user's first experience developing with it are there any good books/sites the core team can agree on to reference? -jvcleave
-A probably kick-off point for this: http://tinyurl.com/35dvpvy - Christoph
+ A probable kick-off point for this: http://tinyurl.com/35dvpvy - Christoph
 
 * Core library dependencies: Are the compilation settings for core libraries published? It seems like these are maintained by just a few people. Are there optimization, debugging, testing advantages to breaking these out? - jvcleave

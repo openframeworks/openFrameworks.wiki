@@ -18,7 +18,7 @@ What kinds of tutorials are needed or need to be improved?
 
 * Git workflow: How/why do I work with git? How can I accomplish specific OF-related tasks with git? ([Christoph]: I intend to tackle at least part of this)
 
-* STL (vectors, linked lists, maps, deques)
+* STL (vectors, linked lists, maps, deques) (should we really make STL tutorials? I figure there must be millions on the net already - Christoph)
 
 * video tutorials, everyone should do a short video explaining something. The topic can be anything but probably things like setting up OF make more sense than code related topics.
 

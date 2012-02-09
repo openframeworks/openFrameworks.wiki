@@ -50,7 +50,8 @@ This list comes from Theo, after a discussion between TAZ+K while Arturo was vis
 * remove _devApps/
 * better directory structure (root level examples/)
 * make ofCamera less weird, and make it the default camera
-* core simple gui (ofGui)
+* core simple gui (ofGui) (EW: ofUI?)
+* ofPrimitive (cached meshes e.g. ofPrimitive::sphere, ofPrimitive::box. Can copy out, `ofMesh myMesh = ofPrimitive::sphere` taking current ofSetSphereResolution(..), or draw directly `ofPrimitive::sphere.draw()`)
 
 ### 0072
 

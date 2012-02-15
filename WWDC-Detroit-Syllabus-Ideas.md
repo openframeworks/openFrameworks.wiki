@@ -21,18 +21,25 @@ Pretty much everything can be improved here. Any specific ideas?
 
 What kinds of tutorials are needed or need to be improved?
 
+* potentially moving some of the tutorials from the wiki to the site, or cleaning them up / modernizing them.  For example, the OOP tutorial and the OF / P5 tutorial could use some love and I think are better suited for web pages then a wiki. 
+
 * Git workflow: How/why do I work with git? How can I accomplish specific OF-related tasks with git? ([Christoph]: I intend to tackle at least part of this)
 
-* STL (vectors, linked lists, maps, deques) (should we really make STL tutorials? I figure there must be millions on the net already - Christoph)
+* STL (vectors, linked lists, maps, deques) (should we really make STL tutorials? I figure there must be millions on the net already - Christoph).  (I think discussing how STL works with OF objects, some pitfalls, etc will be really helpful.  This is already part of the OOP tutorial, but I think it's useful to show how c++ libraries can be a big help). 
 
 * video tutorials, everyone should do a short video explaining something. The topic can be anything but probably things like setting up OF make more sense than code related topics.
 
 * On the same note as the video tutorials,  I was wondering if videos of the provided example apps would be helpful. Videos like James' are great for people to get a feel for the capabilities before diving in. The [ofxTimeline example](https://vimeo.com/33135665) and his [TSPS+Unity example](https://vimeo.com/17177478) come to mind. -jvcleave
 
-* Not sure where this fits in but one of the appealing things about OF is the direct access to a variety of cameras, sensors, external equipment, etc. What if there were a collection (Wiki-like I guess) of equipment used, referenced addons, watchouts, performance... -jvcleave 
+* Not sure where this fits in but one of the appealing things about OF is the direct access to a variety of cameras, sensors, external equipment, etc. What if there were a collection (Wiki-like I guess) of equipment used, referenced addons, watchouts, performance... -jvcleave   (+1 this is great and has been done informally)
 
 * There are a lot of workshops that are held by the OF community that produce great work in short periods of time and low barriers to entry. What makes a good workshop and what are good pre-requisites? Should we provide presentation/workshop materials to the community? (thinking of [Roxlu's slideshares](http://www.slideshare.net/roxlu/openframeworks-007-events)) -jvcleave 
 
+* setting up a kinect with OF overview
+
+* computer vision 101
+
+* making an addon, adding addons, etc. 
 
 * more
 
@@ -40,9 +47,14 @@ What kinds of tutorials are needed or need to be improved?
 
 Which examples are in dire need of improvement? Which core functionality needs examples in the first place?
 
-* a
+* ofBuffer / ofFile / ofDirectory need examples now
+* ofCamera could use more tutorials and the 3d tutorial is a bit too complex, simpler smaller 3d examples 
+* ofPixels / ofPixelsRef, etc could be useful 
+* fbo, advanced fbo options
+* more about shaders and fbos
+* some sort of OPENGL stress test example, that says, "my machine can do X,Y but not Z".  luaAV has a fairly good one to look at. 
 
-* b
+* 
 
 ## Roadmap
 

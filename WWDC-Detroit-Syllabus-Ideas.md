@@ -53,8 +53,7 @@ Which examples are in dire need of improvement? Which core functionality needs e
 * fbo, advanced fbo options
 * more about shaders and fbos
 * some sort of OPENGL stress test example, that says, "my machine can do X,Y but not Z".  luaAV has a fairly good one to look at. 
-
-* 
+* ofMesh, approaches to working with meshes, etc. 
 
 ## Roadmap
 

@@ -47,13 +47,15 @@ What kinds of tutorials are needed or need to be improved?
 
 Which examples are in dire need of improvement? Which core functionality needs examples in the first place?
 
-* ofBuffer / ofFile / ofDirectory need examples now
+* ofBuffer / ofFile / ofDirectory need examples now.  
+* ofDataPath / working directory, etc.  
 * ofCamera could use more tutorials and the 3d tutorial is a bit too complex, simpler smaller 3d examples 
 * ofPixels / ofPixelsRef, etc could be useful 
-* fbo, advanced fbo options
-* more about shaders and fbos
+* fbo, advanced fbo options.  For example, showing how trails in a floating point fbo look vs trails in a non floating point fbo.  Sort of "best practices" and ideas to try out. 
+* more about shaders and fbos.  
 * some sort of OPENGL stress test example, that says, "my machine can do X,Y but not Z".  luaAV has a fairly good one to look at. 
 * ofMesh, approaches to working with meshes, etc. 
+* Anything vbo related. 
 
 ## Roadmap
 

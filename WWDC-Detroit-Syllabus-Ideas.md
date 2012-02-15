@@ -8,6 +8,11 @@ The "official" topic of the conference is:
 So, regarding documentation, tutorials and examples, it makes sense to identify specific areas which need some love.
 
 # Topic collection:
+
+## The Website
+
+We need to have a solid page documenting everyone who has contributed to openFrameworks, and clearly identifying their contributions. Every contributor needs to know that their work is super important for the survival of OF.
+
 ## Documentation
 
 Pretty much everything can be improved here. Any specific ideas?

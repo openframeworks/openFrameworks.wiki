@@ -13,7 +13,7 @@ So, regarding documentation, tutorials and examples, it makes sense to identify 
 
 We need to have a solid page documenting everyone who has contributed to openFrameworks, and clearly identifying their contributions. Every contributor needs to know that their work is super important for the survival of OF.
 
-A list of all the tutorials, examples, and documentation is here: [[Tutorials,-Examples-and-Documentation]]
+A list of all the tutorials, examples, and documentation is here: [[Tutorials, Examples and Documentation]]
 
 ## Roadmap
 

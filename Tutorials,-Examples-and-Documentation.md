@@ -46,8 +46,6 @@ What kinds of tutorials are needed or need to be improved?
 
 * making an addon, adding addons, etc. 
 
-* more
-
 ## Examples
 
 Which examples are in dire need of improvement? Which core functionality needs examples in the first place?

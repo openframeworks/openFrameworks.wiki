@@ -6,7 +6,11 @@ Documentation refers to all of these things, but especially the class-by-class, 
 
 ## Documentation
 
-Pretty much everything can be improved here. Any specific ideas?
+Pretty much everything can be improved here.
+
+* Improved and featured (i.e. on openframeworks.cc) version of the [P5-to-OF rosetta stone](http://kylemcdonald.net/forof/processing-vs-of.html) -- GAB
+
+* Improved descriptions. For example, a widely used class and its first few methods usually have a few sentences or a paragraph explaining what they do, but these tend to fall off as you scroll down the page. Would be nice to have a description for each function in the online docs. -- GAB
 
 ## Tutorials
 
@@ -25,6 +29,16 @@ What kinds of tutorials are needed or need to be improved?
 * Not sure where this fits in but one of the appealing things about OF is the direct access to a variety of cameras, sensors, external equipment, etc. What if there were a collection (Wiki-like I guess) of equipment used, referenced addons, watchouts, performance... -jvcleave   (+1 this is great and has been done informally)
 
 * There are a lot of workshops that are held by the OF community that produce great work in short periods of time and low barriers to entry. What makes a good workshop and what are good pre-requisites? Should we provide presentation/workshop materials to the community? (thinking of [Roxlu's slideshares](http://www.slideshare.net/roxlu/openframeworks-007-events)) -jvcleave 
+
+* A beginners guide to the GPU pipeline with examples using the relevant OF classes: ofTexture, ofShader, ofFbo, ofVbo, etc. (this could also be conceptualized as a reference) -- GAB
+
+* How to use lights effectively in 3D. The relationship between lights and materials. I feel like there's nearly nothing out there about ofMaterials or ofLight. -- GAB
+
+* Better beginner examples for standard file handling stuff: load and parse/write and save xml, search through a directory for a file, etc. This could mainly be highly modularized examples that people could work off of. -- GAB
+
+* Some ofAssimpLoader examples: loading a mesh, playing back existing mesh animations, controlling a rigged mesh. -- GAB
+
+* More resources for working with networking in OF: basic web API examples, socket communication examples, and tutorials. -- GAB
 
 * setting up a kinect with OF overview
 

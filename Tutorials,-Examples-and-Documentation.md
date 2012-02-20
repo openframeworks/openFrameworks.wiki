@@ -46,6 +46,8 @@ What kinds of tutorials are needed or need to be improved?
 
 * making an addon, adding addons, etc. 
 
+* Games! Collisions, using Vanderlin's Box 2D libraries...
+
 ## Examples
 
 Which examples are in dire need of improvement? Which core functionality needs examples in the first place?

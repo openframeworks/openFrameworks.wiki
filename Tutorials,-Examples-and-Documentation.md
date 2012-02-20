@@ -48,6 +48,8 @@ What kinds of tutorials are needed or need to be improved?
 
 * Games! Collisions, using Vanderlin's Box 2D libraries...
 
+* Tutorial on Event Handling and maybe how to build a simple GUI button or slider
+
 ## Examples
 
 Which examples are in dire need of improvement? Which core functionality needs examples in the first place?

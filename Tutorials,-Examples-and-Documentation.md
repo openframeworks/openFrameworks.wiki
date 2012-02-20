@@ -50,6 +50,8 @@ What kinds of tutorials are needed or need to be improved?
 
 * Tutorial on Event Handling and maybe how to build a simple GUI button or slider
 
+* Tutorial on arrays - Array of ints, array of strings, array of images, array of arrays (multiple image sequences & simple particle system)
+
 ## Examples
 
 Which examples are in dire need of improvement? Which core functionality needs examples in the first place?

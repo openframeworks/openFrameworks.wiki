@@ -16,6 +16,8 @@ Pretty much everything can be improved here.
 
 What kinds of tutorials are needed or need to be improved?
 
+* port everything from the old wiki.
+
 * potentially moving some of the tutorials from the wiki to the site, or cleaning them up / modernizing them.  For example, the OOP tutorial and the OF / P5 tutorial could use some love and I think are better suited for web pages then a wiki. 
 
 * Git workflow: How/why do I work with git? How can I accomplish specific OF-related tasks with git? ([Christoph]: I intend to tackle at least part of this)

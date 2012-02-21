@@ -63,5 +63,11 @@ Which examples are in dire need of improvement? Which core functionality needs e
 * fbo, advanced fbo options.  For example, showing how trails in a floating point fbo look vs trails in a non floating point fbo.  Sort of "best practices" and ideas to try out. 
 * more about shaders and fbos.  
 * some sort of OPENGL stress test example, that says, "my machine can do X,Y but not Z".  luaAV has a fairly good one to look at. 
-* ofMesh, approaches to working with meshes, etc. 
+* ofMesh, approaches to working with meshes, etc.
+* tweening example (Golan)
+* color example (Golan) 
 * Anything vbo related. 
+
+## Other Changes
+
+* "myApps" in "examples", containing emptyExample

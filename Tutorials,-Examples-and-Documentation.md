@@ -18,28 +18,37 @@ What kinds of tutorials are needed or need to be improved?
 
 ### Posible tutorials order from cero knowledge to advance stuff
 
-1. BootCamp (All this could be some small and friendly videos)
+1. BootCamp (All this could be some small and friendly videos... some of this things are already on the openFrameworks Vimeo account but seem unaccessible from openframeworks.cc )
    - I´m going to a OF Workshop, What I need to do before going?: downloading oF, installing IDE, installing dependences, compiling the core. (May be: installing macport, git-core, python stuff for project generation ??)
    - Some theoretical and friendly introduction to C++ compilers and pre-compilers works. (Basicaly why it´s going to look different from all-in-one Processing IDE´s )
    - oF Project structure ( src, bin , bin/data, core and addons ) and how testApp works ( setup() / update() / draw() / keyboard, mouse, windows events )
    - Compiling your first project. Basic guide to start compiling the awesome OF examples
+
+2. Some basic programming principles ( We can follow Toddy book or Daniel Shiffman order )
+   - 2D Cartesian coordinates, drawing some stuf ( ofCircles, ofRectangles, ofColor, ofFill, etc )
+   - Variables ( native C++ type: `bool`, `char` , `int`, `float`, `double` and some openFrameworks variables: ofGetWindowsWith(), mouseX, ofGetFramerate(), etc )
+   - Loops and conditions
+   - Arrays and Pointes ( examples: pixel by pixels stuff and other mirror applications )
+   - Methots and Classes ( examples: we can start making a PARTICLE EXAMPLE)
+
+3. Going deeper in to OF
+   - A generic map and explanation about ```openFrameworks/lib/openFrameworks``` and base libraries ( openGL, assimp, etc..) in order to give a general more clear idea what OF is. And people start geting excited about the things they CAN do with OF
+   - Transition tutorial from other frameworks and lenguajes: like OPP tutorial and P5 Tutorial from the wiki. ( Example: one way to put all this things on the road it´s through start bulding a BASIC PARTICLE EXAMPLE that first make an object and the makes array of it )
+   - STL (vectors, linked lists, maps, deques) (should we really make STL tutorials? I figure there must be millions on the net already - Christoph).  (I think discussing how STL works with OF objects, some pitfalls, etc will be really helpful.  This is already part of the OOP tutorial, but I think it's useful to show how c++ libraries can be a big help). ( Example: in this point we can return to the previous example and make an ADVANCE PARTICLE EXAMPLE using vectors and lists )
+   - 3D: some OpenGL basic things, cameras, lights, etc   
    - What are addons and how to deal with them? ( In this point it could be really handy to give some basic GIT information in order to start having fun exploring ofxAddons.com 
 
-2. Some 
+3. Going further or beyond the limits ( ADDONS )     
+   - some stuff that use addonExamples
+   - Not sure where this fits in but one of the appealing things about OF is the direct access to a variety of cameras, sensors, external equipment, etc. What if there were a collection (Wiki-like I guess) of equipment used, referenced addons, watchouts, performance... -jvcleave   (+1 this is great and has been done informally)
 
-  
+4. Use && Contribute 
+   - Git workflow: How/why do I work with git? How can I accomplish specific OF-related tasks with git? ([Christoph]: I intend to tackle at least part of this)
+   - How to make good addons that can be compiled succesfully over all platforms.
+   - Code style
+   - Core contribution. maybe here it´s a good place to talk about the history of openFrameworks Core and how/why things are like they are.
 
-* openFrameworks Bootcamp - Similar to the [Github Help](http://help.github.com). Step 1 is Set Up (download openFrameworks, installing IDE, dependences, compiling core). Step 2 Opening a project or starting a new project or something like [Processing's Overview](http://processing.org/learning/overview/) breaking down how programs are structured and the basics of C++ as applied to openFrameworks. Step 3: Using Addons, the videos on the openFrameworks Vimeo account are great but seem unaccessible from openframeworks.cc Step 4... Not sure
-
-* potentially moving some of the tutorials from the wiki to the site, or cleaning them up / modernizing them.  For example, the OOP tutorial and the OF / P5 tutorial could use some love and I think are better suited for web pages then a wiki. 
-
-* Git workflow: How/why do I work with git? How can I accomplish specific OF-related tasks with git? ([Christoph]: I intend to tackle at least part of this)
-
-* STL (vectors, linked lists, maps, deques) (should we really make STL tutorials? I figure there must be millions on the net already - Christoph).  (I think discussing how STL works with OF objects, some pitfalls, etc will be really helpful.  This is already part of the OOP tutorial, but I think it's useful to show how c++ libraries can be a big help). 
-
-* Not sure where this fits in but one of the appealing things about OF is the direct access to a variety of cameras, sensors, external equipment, etc. What if there were a collection (Wiki-like I guess) of equipment used, referenced addons, watchouts, performance... -jvcleave   (+1 this is great and has been done informally)
-
-* There are a lot of workshops that are held by the OF community that produce great work in short periods of time and low barriers to entry. What makes a good workshop and what are good pre-requisites? Should we provide presentation/workshop materials to the community? (thinking of [Roxlu's slideshares](http://www.slideshare.net/roxlu/openframeworks-007-events)) -jvcleave 
+--------
 
 * A beginners guide to the GPU pipeline with examples using the relevant OF classes: ofTexture, ofShader, ofFbo, ofVbo, etc. (this could also be conceptualized as a reference) -- GAB
 
@@ -57,10 +66,11 @@ What kinds of tutorials are needed or need to be improved?
 
 * Tutorial on arrays - Array of ints, array of strings, array of images, array of objects, array of arrays (multiple image sequences & simple particle system)
 
+### Some idea for the tutorials
 
-(Here are things that can´t be put on order, that are more like ideas to implement)
+* There are a lot of workshops that are held by the OF community that produce great work in short periods of time and low barriers to entry. What makes a good workshop and what are good pre-requisites? Should we provide presentation/workshop materials to the community? (thinking of [Roxlu's slideshares](http://www.slideshare.net/roxlu/openframeworks-007-events)) -jvcleave 
 
-* port everything from the old wiki.
+* port everything from the old wiki. / Potentially moving some of the tutorials from the wiki to the site, or cleaning them up / modernizing them.
 
 * video tutorials, everyone should do a short video explaining something. The topic can be anything but probably things like setting up OF make more sense than code related topics.
 

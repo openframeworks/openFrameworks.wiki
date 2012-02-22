@@ -35,7 +35,11 @@ What kinds of tutorials are needed or need to be improved?
    - A generic map and explanation about ```openFrameworks/lib/openFrameworks``` and base libraries ( openGL, assimp, etc..) in order to give a general more clear idea what OF is. And people start geting excited about the things they CAN do with OF
    - Transition tutorial from other frameworks and lenguajes: like OPP tutorial and P5 Tutorial from the wiki. ( Example: one way to put all this things on the road it´s through start bulding a BASIC PARTICLE EXAMPLE that first make an object and the makes array of it )
    - STL (vectors, linked lists, maps, deques) (should we really make STL tutorials? I figure there must be millions on the net already - Christoph).  (I think discussing how STL works with OF objects, some pitfalls, etc will be really helpful.  This is already part of the OOP tutorial, but I think it's useful to show how c++ libraries can be a big help). ( Example: in this point we can return to the previous example and make an ADVANCE PARTICLE EXAMPLE using vectors and lists )
-   - 3D: some OpenGL basic things, cameras, lights, etc   
+   - Tutorial on arrays - Array of ints, array of strings, array of images, array of objects, array of arrays (multiple image sequences & simple particle system)
+   - I/O: ofFile / ofDirectory / ofURLFile (More like Ruxlu powerpoints but with examples.)
+   - Sound: (More like Ruxlu powerpoints but with examples.)
+   - Text Examples: a mix of chars arrays, strings, ofToString and ofTrueTypeFont
+   - ofEvent: Tutorial on Event Handling and maybe how to build a simple GUI button or slider
    - What are addons and how to deal with them? ( In this point it could be really handy to give some basic GIT information in order to start having fun exploring ofxAddons.com 
 
 3. Going further or beyond the limits ( ADDONS )     
@@ -48,23 +52,11 @@ What kinds of tutorials are needed or need to be improved?
    - Code style
    - Core contribution. maybe here it´s a good place to talk about the history of openFrameworks Core and how/why things are like they are.
 
---------
-
-* A beginners guide to the GPU pipeline with examples using the relevant OF classes: ofTexture, ofShader, ofFbo, ofVbo, etc. (this could also be conceptualized as a reference) -- GAB
-
-* How to use lights effectively in 3D. The relationship between lights and materials. I feel like there's nearly nothing out there about ofMaterials or ofLight. -- GAB
-
-* setting up a kinect with OF overview
-
-* computer vision 101
-
-* making an addon, adding addons, etc. 
-
-* Games! Collisions, using Vanderlin's Box 2D libraries...
-
-* Tutorial on Event Handling and maybe how to build a simple GUI button or slider
-
-* Tutorial on arrays - Array of ints, array of strings, array of images, array of objects, array of arrays (multiple image sequences & simple particle system)
+5. Deep and Punctual Tutorials: from here it´s more about going deep on a particular subject. 
+    - General openGL and GPU pipeline: ofTexture, ofShaders, ofMesh, ofVbo, ofNodes, etc.(this could also be conceptualized as a reference) -- GAB How to use lights effectively in 3D. The relationship between lights and materials. I feel like there's nearly nothing out there about ofMaterials or ofLight. -- GAB Meshes
+    - ofxOpenCV: computer vision 101
+    - ofxOpenNI / ofxKinect:  setting up a kinect with OF overview. 
+    - ofxBox2d: Games! Collisions, using Vanderlin's Box 2D libraries..
 
 ### Some idea for the tutorials
 

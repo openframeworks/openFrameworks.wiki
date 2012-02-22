@@ -67,7 +67,7 @@ What kinds of tutorials are needed or need to be improved?
    - Good oF practices: `ofLog()` ( https://github.com/openframeworks/openFrameworks/issues/858 ) , `ofGetAppPtr()` ( http://forum.openframeworks.cc/index.php?&topic=3962.0#p20661 ), maybe a little explanation about smartPointers
    - Core contribution. maybe here it´s a good place to talk about the history of openFrameworks Core and how/why things are like they are.
 
-### Some idea for the tutorials
+### More tutorials ideas or sources
 
 * Found this examples that seams part of a workshop https://github.com/obviousjim/OFIntros
 

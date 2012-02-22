@@ -53,10 +53,18 @@ What kinds of tutorials are needed or need to be improved?
    - Core contribution. maybe here it´s a good place to talk about the history of openFrameworks Core and how/why things are like they are.
 
 5. Deep and Punctual Tutorials: from here it´s more about going deep on a particular subject. 
-    - General openGL and GPU pipeline: ofTexture, ofShaders, ofMesh, ofVbo, ofNodes, etc.(this could also be conceptualized as a reference) -- GAB How to use lights effectively in 3D. The relationship between lights and materials. I feel like there's nearly nothing out there about ofMaterials or ofLight. -- GAB Meshes
-    - ofxOpenCV: computer vision 101
-    - ofxOpenNI / ofxKinect:  setting up a kinect with OF overview. 
-    - ofxBox2d: Games! Collisions, using Vanderlin's Box 2D libraries..
+    - Graphics: General openGL and GPU pipeline: ofTexture, ofShaders, ofMesh, ofVbo, ofNodes, etc.(this could also be conceptualized as a reference) -- GAB How to use lights effectively in 3D. The relationship between lights and materials. I feel like there's nearly nothing out there about ofMaterials or ofLight. -- GAB Meshes + ofx3DModelLoader and ASSIMP
+    - Animation: ofxTween... / ofxTimeline
+    - Computer Vision: ofxOpenCV / ofxOpenNI / ofxKinect / ofxFaceTracker 
+    - Physics: Games! Collisions, using Vanderlin's Box 2D libraries...
+    - Mobile: ofxiPhone and iOS / ofxAndroid (I don´t know )
+    - I/O: ofxXmlSettings / 
+    - ofxOSC / ofxTUIO
+    - Threath: ofxThreath
+    - GUI: ofxGui / ofxUI
+    - Network: ofxHttpsUtils / ofxNetwork
+    - Hardware: conecting to arduinos, Cannon cameras, etc
+  
 
 ### Some idea for the tutorials
 

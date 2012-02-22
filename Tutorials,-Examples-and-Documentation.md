@@ -21,14 +21,15 @@ What kinds of tutorials are needed or need to be improved?
 1. BootCamp (All this could be some small and friendly videos... some of this things are already on the openFrameworks Vimeo account but seem unaccessible from openframeworks.cc )
    - I´m going to a OF Workshop, What I need to do before going?: downloading oF, installing IDE, installing dependences, compiling the core. (May be: installing macport, git-core, python stuff for project generation ??)
    - Some theoretical and friendly introduction to C++ compilers and pre-compilers works. (Basicaly why it´s going to look different from all-in-one Processing IDE´s )
-   - oF Project structure ( src, bin , bin/data, core and addons ) and how testApp works ( setup() / update() / draw() / keyboard, mouse, windows events )
+   - oF Project structure ( src, bin , bin/data, core and addons ) and how testApp works ( `setup()` / `update()` / `draw()` / keyboard, mouse, windows events )
    - Compiling your first project. Basic guide to start compiling the awesome OF examples
 
 2. Some basic programming principles ( We can follow Toddy book or Daniel Shiffman order )
-   - 2D Cartesian coordinates, drawing some stuf ( ofCircles, ofRectangles, ofColor, ofFill, etc )
-   - Variables ( native C++ type: `bool`, `char` , `int`, `float`, `double` and some openFrameworks variables: ofGetWindowsWith(), mouseX, ofGetFramerate(), etc )
+   - 2D Cartesian coordinates, drawing some stuf ( `ofCircles()`, `ofRectangles()`, `ofColor()`, `ofFill()`, etc )
+   - Variables ( native C++ type: `bool`, `char` , `int`, `float`, `double` and some openFrameworks variables: `ofGetWindowsWith()`, `mouseX`, `ofGetFramerate()`, etc )
    - Loops and conditions
    - Arrays and Pointes ( examples: pixel by pixels stuff and other mirror applications )
+   - Math handy stuff: `ofRandom()`, `ofNoise()`, `ofPoint()`, `ofVec2f()`, `ofVec3f()`, `sin()`, `cos()`, `atan2()`, `abs()`, `mod()`(Next step in this direction it´s hard-math-freaking knowladge like `ofQuaternions()` and `ofMatix3x3()` and `ofMatrix4x4()` )
    - Methots and Classes ( examples: we can start making a PARTICLE EXAMPLE)
 
 3. Going deeper in to OF
@@ -36,10 +37,10 @@ What kinds of tutorials are needed or need to be improved?
    - Transition tutorial from other frameworks and lenguajes: like OPP tutorial and P5 Tutorial from the wiki. ( Example: one way to put all this things on the road it´s through start bulding a BASIC PARTICLE EXAMPLE that first make an object and the makes array of it )
    - STL (vectors, linked lists, maps, deques) (should we really make STL tutorials? I figure there must be millions on the net already - Christoph).  (I think discussing how STL works with OF objects, some pitfalls, etc will be really helpful.  This is already part of the OOP tutorial, but I think it's useful to show how c++ libraries can be a big help). ( Example: in this point we can return to the previous example and make an ADVANCE PARTICLE EXAMPLE using vectors and lists )
    - Tutorial on arrays - Array of ints, array of strings, array of images, array of objects, array of arrays (multiple image sequences & simple particle system)
-   - I/O: ofFile / ofDirectory / ofURLFile (More like Ruxlu powerpoints but with examples.)
+   - I/O: `ofFile()` / `ofDirectory()` / `ofURLFile()` (More like Ruxlu powerpoints but with examples.)
    - Sound: (More like Ruxlu powerpoints but with examples.)
-   - Text Examples: a mix of chars arrays, strings, ofToString and ofTrueTypeFont
-   - ofEvent: Tutorial on Event Handling and maybe how to build a simple GUI button or slider
+   - Text Examples: a mix of chars arrays, `string`, `ofToString()` and `ofTrueTypeFont()`
+   - Events: `ofEvent()` and `ofEventListener` Tutorial on Event Handling and maybe how to build a simple GUI button or slider
    - What are addons and how to deal with them? ( In this point it could be really handy to give some basic GIT information in order to start having fun exploring ofxAddons.com 
 
 3. Going further or beyond the limits ( ADDONS )     

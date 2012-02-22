@@ -14,7 +14,7 @@ Pretty much everything can be improved here.
 
 ## Tutorials
 
-What kinds of tutorials are needed or need to be improved?
+What kinds of tutorials are needed or need to be improved? There is a lot of stuff on the old wiki (analyzed at [[Old-Wiki-Analysis]]) and interlaced throughout the list below.
 
 ### Posible tutorials order from cero knowledge to advance stuff
 

@@ -1,4 +1,4 @@
-[3D WishList&action=edit	](http://wiki.openframeworks.cc/index.php?title=3D_WishList&action=edit	)
+after looking through all the links on the old wiki, here is everything, categorized, except for any of the workshops that start with "OF".
 
 # guides / getting set up
 

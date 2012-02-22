@@ -52,7 +52,7 @@ What kinds of tutorials are needed or need to be improved?
     - Animation: ofxTween... / ofxTimeline
     - Computer Vision: ofxOpenCV / ofxOpenNI / ofxKinect / ofxFaceTracker ( http://wiki.openframeworks.cc/index.php?title=Color_Tracking )
     - Physics: Games! Collisions, using Vanderlin's Box 2D libraries...
-    - Mobile: ofxiPhone and iOS ( http://wiki.openframeworks.cc/index.php?title=OfxiPhone_comprehensive_guide ) / ofxAndroid (I don´t know )
+    - Mobile: ofxiPhone and iOS ( http://wiki.openframeworks.cc/index.php?title=OfxiPhone_comprehensive_guide http://www.memo.tv/archive/iphone ) / ofxAndroid (I don´t know )
     - I/O: ofxXmlSettings ( http://wiki.openframeworks.cc/index.php?title=Using_XML )
     - ofxOSC / ofxTUIO
     - Threath: ofxThreath

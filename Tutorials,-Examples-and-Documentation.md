@@ -96,7 +96,7 @@ What kinds of tutorials are needed or need to be improved? There is a lot of stu
 
 Which examples are in dire need of improvement? Which core functionality needs examples in the first place?
 
-* ofBuffer / ofFile / ofDirectory need examples now.  
+* ofBuffer / ofFile / ofDirectory need examples now.  (working on a ofBuffer/ofFile example loading .csv files -jvcleave)
 * ofDataPath / working directory, etc.  
 * ofCamera could use more tutorials and the 3d tutorial is a bit too complex, simpler smaller 3d examples 
 * ofPixels / ofPixelsRef, etc could be useful 

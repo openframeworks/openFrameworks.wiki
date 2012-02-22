@@ -26,21 +26,24 @@ What kinds of tutorials are needed or need to be improved? There is a lot of stu
 
 2. Some basic programming principles ( We can follow Toddy book or Daniel Shiffman order )
    - 2D Cartesian coordinates, drawing some stuf ( `ofCircles()`, `ofRectangles()`, `ofColor()`, `ofFill()`, etc ) ( Basic OpenGL drawing http://wiki.openframeworks.cc/index.php?title=OpenGL_in_openFrameworks https://vimeo.com/13268791 )
-   - Variables ( native C++ type: `bool`, `char` , `int`, `float`, `double` and some openFrameworks variables: `ofGetWindowsWith()`, `mouseX`, `ofGetFramerate()`, etc )
+   - Variables ( native C++ type: `bool`, `char` , `int`, `float`, `double` and some openFrameworks variables: `ofGetWindowsWith()`, `mouseX`, `ofGetFramerate()`, etc )... // timing / timers 
+timers , fDelay, ofGetTimerate, -> may this could be a tutorial to tools (progress bars, timers, alarms, etc)
    - Loops and conditions
-   - Math handy stuff: `ofRandom()`, `ofNoise()`, `ofPoint()`, `ofVec2f()`, `ofVec3f()`, `sin()`, `cos()`, `atan2()`, `abs()`, `mod()`(Next step in this direction it´s hard-math-freaking knowladge like `ofQuaternions()` and `ofMatix3x3()` and `ofMatrix4x4()` )
+   - Math handy stuff: `ofRandom()`, `ofNoise()`, `ofPoint()`, `ofVec2f()`, `ofVec3f()`, `sin()`, `cos()`, `atan2()`, `abs()`, `mod()`(Next step in this direction it´s hard-math-freaking knowladge like `ofQuaternions()` and `ofMatix3x3()` and `ofMatrix4x4()` ) Math basic trigonometry (tutorial & example?? / Keith: at what point we have to stop? ): sin(), cos(), atan2(), abs() ,mod() , etc.  Good P5 reference http://processing.org/learning/trig/ Good ofNoise examples ( 1D, 2D, 3D, simple, perli noises )
    - Methots and Classes ( examples: we can start making a PARTICLE EXAMPLE http://wiki.openframeworks.cc/index.php?title=Basic_particle_system / Spanish example:  https://docs.google.com/document/d/11nWCPHqy5dw1Ys7yqL_9vE66yz3P4hjWqhHc_GlDs2g/edit?hl=es / http://www.benmcchesney.com/blog/2011/07/attraction-repulsion-pixels-in-open-frameworks/ )
-   - Arrays and Pointes ( examples: pixel by pixels stuff and other mirror applications http://wiki.openframeworks.cc/index.php?title=Image_processing http://wiki.openframeworks.cc/index.php?title=Making_VectorFields_from_images / spanish https://docs.google.com/document/d/1aUhvjuBWcaN4p1Vze4yKeEAeTdM1hzxVylCeq-4E24A/edit?hl=es )
+   - Arrays and Pointes ( examples: pixel by pixels stuff and other mirror applications http://wiki.openframeworks.cc/index.php?title=Image_processing http://wiki.openframeworks.cc/index.php?title=Making_VectorFields_from_images / spanish https://docs.google.com/document/d/1aUhvjuBWcaN4p1Vze4yKeEAeTdM1hzxVylCeq-4E24A/edit?hl=es )pointers / vector of pointers / delete-new / pass by copy / pass by reference / pass by pointer (important: focus on operators ) /  ASCII art generator / pixel value // getColor getPixel getPixelsRef ( Green Screening from James , Color Tracking ) 
 
 3. Going deeper in to OF
    - Transition tutorial from other frameworks and lenguajes: like OPP tutorial ( http://wiki.openframeworks.cc/index.php?title=Ooops%21_%3D_Object_Oriented_Programming_%2B_Classes) and P5 Tutorial ( http://wiki.openframeworks.cc/index.php?title=OF_for_Processing_users / this is a spanish translation https://docs.google.com/document/d/1piMIfBW_RlKn_q7cjdQ4kvtJIl6Pl-3DSPDvaDPETsg/edit?hl=es / It seams that it´s a Chiness one that Kyle found / http://vormplus.be/blog/article/introduction-to-openframeworks / http://argentgray.com/programming/openframeworks-tutorial-1 ) both from the wiki. ( Example: one way to put all this things on the road it´s through start building a BASIC PARTICLE EXAMPLE that first make an object and the makes array of it )
+   - breakpoints / debugging, operators (operator overloading)
    - Tutorial on arrays - Array of ints, array of strings, array of images, array of objects, array of arrays (multiple image sequences & simple particle system)
-   - I/O: `ofFile()` / `ofDirectory()` / `ofURLFile()` (More like Ruxlu powerpoints but with examples: http://www.roxlu.com/blog/entry/145/openframeworks-007-presentations )
+   - I/O: `ofFile()` / `ofDirectory()` / `ofURLFile()` (More like Ruxlu powerpoints but with examples: http://www.roxlu.com/blog/entry/145/openframeworks-007-presentations ) ( ofBuffer -> brute force for html pages. ofHttp )  
    - Sound: (More like Ruxlu powerpoints but with examples: http://www.roxlu.com/blog/entry/145/openframeworks-007-presentations )
    - Text Examples: a mix of chars arrays, `string`, `ofToString()` and `ofTrueTypeFont()`
    - Events: `ofEvent()` and `ofEventListener` Tutorial on Event Handling and maybe how to build a simple GUI button or slider ( http://wiki.openframeworks.cc/index.php?title=OF_Event_System )
-   - Graphics: General openGL and GPU pipeline: ofTexture, ofShaders, ofMesh, ofVbo, ofNodes, etc.(this could also be conceptualized as a reference) -- GAB How to use lights effectively in 3D. The relationship between lights and materials. I feel like there's nearly nothing out there about ofMaterials or ofLight. -- GAB Meshes + ofx3DModelLoader and ASSIMP ( http://forum.openframeworks.cc/index.php/topic,519.0.html / Port this http://www.creativeapplications.net/tutorials/shaders-geometry-and-the-kinect-part-1-cinder-tutorials/ http://www.creativeapplications.net/tutorials/guide-to-meshes-in-cinder-cinder-tutorials/ http://www.creativeapplications.net/tutorials/images-in-cinder-tutorials-cinder/  to oF ,  )
+   - Graphics: General openGL and GPU pipeline: ofTexture, ofShaders, ofMesh, ofVbo, ofNodes, etc.(this could also be conceptualized as a reference) -- GAB How to use lights effectively in 3D. The relationship between lights and materials. I feel like there's nearly nothing out there about ofMaterials or ofLight. -- GAB Meshes + ofx3DModelLoader and ASSIMP ( http://forum.openframeworks.cc/index.php/topic,519.0.html / Port this http://www.creativeapplications.net/tutorials/shaders-geometry-and-the-kinect-part-1-cinder-tutorials/ http://www.creativeapplications.net/tutorials/guide-to-meshes-in-cinder-cinder-tutorials/ http://www.creativeapplications.net/tutorials/images-in-cinder-tutorials-cinder/  to oF ,  simple ofShader example (ofxFx and kyle ofxBlue and DoF vertex shader ) , ofCamera example (3D cameras) -> Zach: camera based on ofFbo )
     - A generic map and explanation about ```openFrameworks/lib/openFrameworks``` and base libraries ( openGL, assimp, etc..) in order to give a general more clear idea what OF is. And people start geting excited about the things they CAN do with OF
+    - OS specific tutorials. How to go down to ... libraries... Poco... ios... etc.
   
 3. Going further or beyond the limits ( ADDONS )  
    - What are addons and how to deal with them? ( In this point it could be really handy to give some basic GIT information in order to start having fun exploring ofxAddons.com ( http://wiki.openframeworks.cc/index.php?title=Adding_addons http://wiki.openframeworks.cc/index.php?title=Making_addons https://github.com/openframeworks/openFrameworks/issues/896 https://vimeo.com/34092591 )   
@@ -51,20 +54,12 @@ What kinds of tutorials are needed or need to be improved? There is a lot of stu
    - Git workflow: How/why do I work with git? How can I accomplish specific OF-related tasks with git? ([Christoph]: I intend to tackle at least part of this)
    - How to make good addons that can be compiled succesfully over all platforms.
    - Code style 
-   - Good oF practices: `ofLog()` ( https://github.com/openframeworks/openFrameworks/issues/858 ) , `ofGetAppPtr()` ( http://forum.openframeworks.cc/index.php?&topic=3962.0#p20661 ), maybe a little explanation about smartPointers
+   - Good oF practices: `ofLog()` ( https://github.com/openframeworks/openFrameworks/issues/858 ) , `ofGetAppPtr()` ( http://forum.openframeworks.cc/index.php?&topic=3962.0#p20661 ), maybe a little explanation about smartPointers / log / logging  (4 example: writting to a file / events) pre-debugging tips tutorials ( commong practices ) / breakpoints / debugging / operators (operator overloading)
    - Core contribution. maybe here it´s a good place to talk about the history of openFrameworks Core and how/why things are like they are.
 
-5. Deep and Punctual Tutorials: from here it´s more about going deep on a particular subject. (Probably this will be blend ito examples and not have it owns tutorials )   
-    - Animation: ofxTween... (GOLAN)  / ofxTimeline
+5. Deep and Punctual Tutorials: from here it´s more about going deep on a particular subject. 
     - Computer Vision: ofxOpenCV / ofxOpenNI / ofxKinect / ofxFaceTracker ( http://wiki.openframeworks.cc/index.php?title=Color_Tracking )
-    - Physics: Games! Collisions, using Vanderlin's Box 2D libraries...
     - Mobile: ofxiPhone and iOS ( http://wiki.openframeworks.cc/index.php?title=OfxiPhone_comprehensive_guide http://www.memo.tv/archive/iphone ) / ofxAndroid (http://www.openframeworks.cc/setup/android-eclipse/  http://www.multigesture.net/articles/how-to-setup-openframeworks-for-android-on-windows/ http://www.flickr.com/photos/kylemcdonald/4636699390/ http://forum.openframeworks.cc/index.php/topic,3961.0.html http://www.creativeapplications.net/iphone/camera-apps-iphone-tutorial-openframeworks/ http://julioterra.com/downloads/open_framework/set-up_tutorial.pdf http://www.memo.tv/simple-openframeworks-application-on-iphone-sample-1/)
-    - I/O: ofxXmlSettings ( http://wiki.openframeworks.cc/index.php?title=Using_XML )
-    - ofxOSC / ofxTUIO
-    - Threath: ofxThreath
-    - GUI: ofxGui / ofxUI
-    - Network: ofxHttpsUtils / ofxNetwork
-    - Hardware: conecting to arduinos, Cannon cameras, etc ( http://wiki.openframeworks.cc/index.php?title=Hardware http://www.creativeapplications.net/sound/wireless-arduino-of-tutorial/ http://www.creativeapplications.net/tutorials/arduino-servo-opencv-tutorial-openframeworks/ http://www.lidev.com.ar/openframeworks-arduino-2-potentiometers/)
 
 ### More tutorials ideas or sources
 

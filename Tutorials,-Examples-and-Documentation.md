@@ -54,6 +54,8 @@ What kinds of tutorials are needed or need to be improved?
 
 * Tutorial on arrays - Array of ints, array of strings, array of images, array of objects, array of arrays (multiple image sequences & simple particle system)
 
+* openFrameworks Bootcamp - Similar to the [Github Help](http://help.github.com). Step 1 is Set Up. Step 2 Opening a project or starting a new project or something like [Processing's Overview](http://processing.org/learning/overview/) breaking down how programs are structured and the basics of C++ as applied to openFrameworks. Step 3: Using Addons, the videos on the openFrameworks Vimeo account are great but seem unaccessible from openframeworks.cc Step 4... Not sure
+
 ## Examples
 
 Which examples are in dire need of improvement? Which core functionality needs examples in the first place?

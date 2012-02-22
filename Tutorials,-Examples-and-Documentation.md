@@ -19,10 +19,10 @@ What kinds of tutorials are needed or need to be improved?
 ### Posible tutorials order from cero knowledge to advance stuff
 
 1. BootCamp (All this could be some small and friendly videos... some of this things are already on the openFrameworks Vimeo account but seem unaccessible from openframeworks.cc )
-   - I´m going to a OF Workshop, What I need to do before going?: downloading oF, installing IDE, installing dependences, compiling the core. (May be: installing macport, git-core, python stuff for project generation ??) ( http://wiki.openframeworks.cc/index.php?title=OF_Start_Up_Guide https://docs.google.com/document/d/1J20kpNou9SANkKy89jx-qBVEnNH6ciQjIOgxMxDvfNY/edit?hl=es )
+   - I´m going to a OF Workshop, What I need to do before going?: downloading oF, installing IDE, installing dependences, compiling the core. (May be: installing macport, git-core, python stuff for project generation ??) ( http://wiki.openframeworks.cc/index.php?title=OF_Start_Up_Guide https://docs.google.com/document/d/1J20kpNou9SANkKy89jx-qBVEnNH6ciQjIOgxMxDvfNY/edit?hl=es http://www.betasix.net/install-openframeworks-codeblocks-in-linux/ http://web.onassar.com/blog/2011/05/08/getting-openframeworks-to-work-on-osx-command-line/ )
    - Some theoretical and friendly introduction to C++ compilers and pre-compilers works. (Basicaly why it´s going to look different from all-in-one Processing IDE´s ) ( http://www.openframeworks.cc/setup/ https://vimeo.com/33985058 http://www.sparkfun.com/tutorials/318 )
    - oF Project structure ( src, bin , bin/data, core and addons ) and how testApp works ( `setup()` / `update()` / `draw()` / keyboard, mouse, windows events ) ( http://wiki.openframeworks.cc/index.php?title=OF_code_structure_%28image%29 http://www.quietless.com/kitchen/getting-started-with-openframeworks/ https://docs.google.com/document/d/1s1s0wPWiVA1AIpbke1CnJehl1eMkqcB4kshML0HM2Xs/edit?hl=es http://www.lucaswerthein.com/blog/?p=567 https://vimeo.com/13159856 http://www.41post.com/3291/programming/configuring-openframeworks-add-ons-in-codeblocks http://www.doc.gold.ac.uk/~ma501ed/Open%20Frameworks.pdf)
-   - Compiling your first project. Basic guide to start compiling the awesome OF examples ( https://vimeo.com/13159243 https://vimeo.com/13159451 https://vimeo.com/13160134 https://vimeo.com/13268726)
+   - Compiling your first project. Basic guide to start compiling the awesome OF examples ( https://vimeo.com/13159243 https://vimeo.com/13159451 https://vimeo.com/13160134 https://vimeo.com/13268726 https://sites.google.com/site/ofauckland/tutorials/project-templates )
 
 2. Some basic programming principles ( We can follow Toddy book or Daniel Shiffman order )
    - 2D Cartesian coordinates, drawing some stuf ( `ofCircles()`, `ofRectangles()`, `ofColor()`, `ofFill()`, etc ) ( Basic OpenGL drawing http://wiki.openframeworks.cc/index.php?title=OpenGL_in_openFrameworks https://vimeo.com/13268791 )
@@ -52,13 +52,13 @@ What kinds of tutorials are needed or need to be improved?
     - Animation: ofxTween... / ofxTimeline
     - Computer Vision: ofxOpenCV / ofxOpenNI / ofxKinect / ofxFaceTracker ( http://wiki.openframeworks.cc/index.php?title=Color_Tracking )
     - Physics: Games! Collisions, using Vanderlin's Box 2D libraries...
-    - Mobile: ofxiPhone and iOS ( http://wiki.openframeworks.cc/index.php?title=OfxiPhone_comprehensive_guide http://www.memo.tv/archive/iphone ) / ofxAndroid (http://www.openframeworks.cc/setup/android-eclipse/  http://www.multigesture.net/articles/how-to-setup-openframeworks-for-android-on-windows/ http://www.flickr.com/photos/kylemcdonald/4636699390/ http://forum.openframeworks.cc/index.php/topic,3961.0.html http://www.creativeapplications.net/iphone/camera-apps-iphone-tutorial-openframeworks/ )
+    - Mobile: ofxiPhone and iOS ( http://wiki.openframeworks.cc/index.php?title=OfxiPhone_comprehensive_guide http://www.memo.tv/archive/iphone ) / ofxAndroid (http://www.openframeworks.cc/setup/android-eclipse/  http://www.multigesture.net/articles/how-to-setup-openframeworks-for-android-on-windows/ http://www.flickr.com/photos/kylemcdonald/4636699390/ http://forum.openframeworks.cc/index.php/topic,3961.0.html http://www.creativeapplications.net/iphone/camera-apps-iphone-tutorial-openframeworks/ http://julioterra.com/downloads/open_framework/set-up_tutorial.pdf http://www.memo.tv/simple-openframeworks-application-on-iphone-sample-1/)
     - I/O: ofxXmlSettings ( http://wiki.openframeworks.cc/index.php?title=Using_XML )
     - ofxOSC / ofxTUIO
     - Threath: ofxThreath
     - GUI: ofxGui / ofxUI
     - Network: ofxHttpsUtils / ofxNetwork
-    - Hardware: conecting to arduinos, Cannon cameras, etc ( http://wiki.openframeworks.cc/index.php?title=Hardware http://www.creativeapplications.net/sound/wireless-arduino-of-tutorial/ http://www.creativeapplications.net/tutorials/arduino-servo-opencv-tutorial-openframeworks/)
+    - Hardware: conecting to arduinos, Cannon cameras, etc ( http://wiki.openframeworks.cc/index.php?title=Hardware http://www.creativeapplications.net/sound/wireless-arduino-of-tutorial/ http://www.creativeapplications.net/tutorials/arduino-servo-opencv-tutorial-openframeworks/ http://www.lidev.com.ar/openframeworks-arduino-2-potentiometers/)
 
 5. Advance use && contribute 
    - Git workflow: How/why do I work with git? How can I accomplish specific OF-related tasks with git? ([Christoph]: I intend to tackle at least part of this)
@@ -74,6 +74,8 @@ What kinds of tutorials are needed or need to be improved?
 * ITP danny.rozin@nyu.edu Spring 2010: http://itp.nyu.edu/varwiki/Syllabus/Pixels-S10 http://itp.nyu.edu/~sb3367/Blog/?p=244
 
 * ofAuckland Examples and tutorials! https://sites.google.com/site/ofauckland/
+
+* http://www.opentoko.org/tag/openframeworks
 
 * There are a lot of workshops that are held by the OF community that produce great work in short periods of time and low barriers to entry. What makes a good workshop and what are good pre-requisites? Should we provide presentation/workshop materials to the community? (thinking of [Roxlu's slideshares](http://www.slideshare.net/roxlu/openframeworks-007-events)) -jvcleave 
 

@@ -20,7 +20,7 @@ What kinds of tutorials are needed or need to be improved?
 
 1. BootCamp (All this could be some small and friendly videos... some of this things are already on the openFrameworks Vimeo account but seem unaccessible from openframeworks.cc )
    - I´m going to a OF Workshop, What I need to do before going?: downloading oF, installing IDE, installing dependences, compiling the core. (May be: installing macport, git-core, python stuff for project generation ??) ( http://wiki.openframeworks.cc/index.php?title=OF_Start_Up_Guide  )
-   - Some theoretical and friendly introduction to C++ compilers and pre-compilers works. (Basicaly why it´s going to look different from all-in-one Processing IDE´s ) ( http://www.openframeworks.cc/setup/ )
+   - Some theoretical and friendly introduction to C++ compilers and pre-compilers works. (Basicaly why it´s going to look different from all-in-one Processing IDE´s ) ( http://www.openframeworks.cc/setup/ https://vimeo.com/33985058 )
    - oF Project structure ( src, bin , bin/data, core and addons ) and how testApp works ( `setup()` / `update()` / `draw()` / keyboard, mouse, windows events ) ( http://wiki.openframeworks.cc/index.php?title=OF_code_structure_%28image%29 )
    - Compiling your first project. Basic guide to start compiling the awesome OF examples
 
@@ -41,10 +41,10 @@ What kinds of tutorials are needed or need to be improved?
    - Sound: (More like Ruxlu powerpoints but with examples.)
    - Text Examples: a mix of chars arrays, `string`, `ofToString()` and `ofTrueTypeFont()`
    - Events: `ofEvent()` and `ofEventListener` Tutorial on Event Handling and maybe how to build a simple GUI button or slider ( http://wiki.openframeworks.cc/index.php?title=OF_Event_System )
-   - What are addons and how to deal with them? ( In this point it could be really handy to give some basic GIT information in order to start having fun exploring ofxAddons.com ( https://github.com/openframeworks/openFrameworks/issues/896 )
-
-3. Going further or beyond the limits ( ADDONS )     
-   - some stuff that use addonExamples
+  
+3. Going further or beyond the limits ( ADDONS )  
+   - What are addons and how to deal with them? ( In this point it could be really handy to give some basic GIT information in order to start having fun exploring ofxAddons.com ( http://wiki.openframeworks.cc/index.php?title=Adding_addons http://wiki.openframeworks.cc/index.php?title=Making_addons https://github.com/openframeworks/openFrameworks/issues/896 https://vimeo.com/34092591 )   
+   - Make some tutorials that show what behind some addonExamples
    - Not sure where this fits in but one of the appealing things about OF is the direct access to a variety of cameras, sensors, external equipment, etc. What if there were a collection (Wiki-like I guess) of equipment used, referenced addons, watchouts, performance... -jvcleave   (+1 this is great and has been done informally)
 
 4. Deep and Punctual Tutorials: from here it´s more about going deep on a particular subject. 
@@ -58,7 +58,7 @@ What kinds of tutorials are needed or need to be improved?
     - Threath: ofxThreath
     - GUI: ofxGui / ofxUI
     - Network: ofxHttpsUtils / ofxNetwork
-    - Hardware: conecting to arduinos, Cannon cameras, etc
+    - Hardware: conecting to arduinos, Cannon cameras, etc ( http://wiki.openframeworks.cc/index.php?title=Hardware )
 
 5. Advance use && contribute 
    - Git workflow: How/why do I work with git? How can I accomplish specific OF-related tasks with git? ([Christoph]: I intend to tackle at least part of this)

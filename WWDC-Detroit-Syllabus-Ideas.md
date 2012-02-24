@@ -50,7 +50,7 @@ project examples, docs,
 
 ### 008
 
-no GLUT, no FMOD, use ofxFenster?
+no GLUT, no FMOD, use ofxFenster, add ARM platform (Beagleboard/Beaglebone, Pandaboard, Gumstix, Tegra 250, IGEPv2, ...)
 
 ## Contributing to OF
 

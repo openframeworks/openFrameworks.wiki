@@ -27,8 +27,6 @@ This list comes from Theo, after a discussion between TAZ+K while Arturo was vis
 * better directory structure (root level examples/)
 * make ofCamera less weird, and make it the default camera
 * core simple gui (ofGui) (ofUI? -elliotwoods)
-* ofPrimitive (cached meshes e.g. ofPrimitive::sphere, ofPrimitive::box. Can copy out, `ofMesh myMesh = ofPrimitive::sphere` taking current ofSetSphereResolution(..), or draw directly `ofPrimitive::sphere.draw()`) -elliotwoods
-* `ofCore << ofGrabCam` -elliotwoods
 
 ### 0072
 

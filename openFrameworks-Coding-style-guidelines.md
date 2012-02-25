@@ -135,7 +135,7 @@
         } 
         
         // Correct
-        if(codec) {
+        if(codec){
             // do something
         }
 
@@ -146,7 +146,7 @@
         }
 
         // Correct
-        static void foo(int g) {
+        static void foo(int g){
             qDebug("foo: %i", g);
         }
 
@@ -169,7 +169,7 @@
         	return false;
         
         // Correct
-        if(address.isEmpty()) {
+        if(address.isEmpty()){
         	return false;
         }
 
@@ -178,7 +178,7 @@
         	qDebug("%i", i);     
         
          // Correct
-        for(int i = 0; i < 10; ++i) {
+        for(int i = 0; i < 10; ++i){
         	qDebug("%i", i);
         }
 
@@ -187,12 +187,12 @@
 * Use parentheses to group expressions:
 
          // Wrong
-        if(a && b || c) {
+        if(a && b || c){
             // do something
         }
         
          // Correct
-        if((a && b) || c) {
+        if((a && b) || c){
             // do something
         }
         
@@ -206,7 +206,7 @@
 * The case labels are indented from the switch statement
 * Every case must have a break (or return) statement at the end or a comment to indicate that there’s intentionally no break, unless another case follows immediately.
 
-        switch(myEnum) {
+        switch(myEnum){
             case Value1:
                 doSomething();
                 break;
@@ -226,14 +226,14 @@
          // Wrong
         if (longExpression +
         	otherLongExpression +
-        	otherOtherLongExpression) {
+        	otherOtherLongExpression){
         	// do something
         }
         
          // Correct
         if(longExpression
             + otherLongExpression
-        	+ otherOtherLongExpression) {
+        	+ otherOtherLongExpression){
             // do something
         }
 

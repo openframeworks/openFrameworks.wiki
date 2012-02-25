@@ -28,3 +28,13 @@ The section leaders have a number of *responsibilities* and *freedoms*:
 * All development should be in forks, and submitted as a pull request, except the most minimal bug fix merges.
 
 Section leaders should follow the [[openFrameworks git workflow]] and [[openFrameworks Coding style guidelines]].
+
+### Issue and pull request management details
+Incoming issues are labeled according to the already existing and pretty complete label collection.
+Issues and PRs are categorized into the relevant section by assigning them to the respective section leaders.
+This way, it is easy for section leaders to view bugs relevant to them by using the *Assigned to You* button on the left side of the issue tracker.
+Where applicable, issues and PRs are also assigned to *Milestones* according to the [[Roadmap]] document and further considerations/common sense.
+
+Initial treatment/labeling/assignment of newly incoming issues and labels is mainly done by the issue tracker leader.
+It is most appreciated, though, if new section leaders go through the list of existing issues, assign relevant bugs to themselves (or others as applicable), and give their new bugs some love - make sure they're still relevant, get necessary information from the reporter, and start working on resolving them.
+There's a list of [[Canned-responses]] which may prove useful when dealing with bug reports.

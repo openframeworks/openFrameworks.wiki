@@ -26,3 +26,5 @@ The section leaders have a number of responsibilities and freedoms:
 * Feature proposals will be collected, discussed and approved during a monthly IRC chat.
 * Approved features, submitted as pull requests, will be reviewed by the core before being merged.
 * All development should be in forks, and submitted as a pull request, except the most minimal bug fix merges.
+
+Section leaders should follow the [[openFrameworks git workflow]] and [[openFrameworks Coding style guidelines]].

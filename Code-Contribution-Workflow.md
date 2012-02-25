@@ -4,7 +4,7 @@ This page describes the contribution workflow for the openFrameworks core.
 
 Contribution to openFrameworks has been historically restricted to the core developers (Zach, Theo and Arturo), using a private Subversion repository (and before that, ZIP files). In late 2009, development was moved to GitHub. In early 2011 the first openFrameworks developers conference was held, hosted by the STUDIO for Creative Inquiry at Carnegie Mellon University. While contributed code had been pulled throughout 2010, this conference represented the first major community-supported development of openFrameworks. In mid 2011 openFrameworks 007 was released, containing contributions from a huge network of people. Throughout 2011 and into 2012 the core received an increased number of contributions via pull requests, but the expectations and requirements for contributed code were unclear and a large number of pull requests were ignored. In early 2012 the second openFrameworks developers conference was held, hosted at OmniCorpDetroit and supported by a number of other groups. During the conference we resolved the essentials of the following workflow.
 
-## Workflow
+## Section leaders
 
 The administrators of the repository are comprised of the core developers and the section leaders. The current section leaders (January 2012 - July 2012) are:
 
@@ -18,6 +18,21 @@ The administrators of the repository are comprised of the core developers and th
 * GitHub/issue tracking leader: [Christoph Buchner](https://github.com/bilderbuchi)
 * Tutorials/documentation co-leaders: [Diederick Huijbers](https://github.com/roxlu/) and [Jeff Crouse](https://github.com/jefftimesten/)
 
+### Goals
+
+The goal of the section leader is to try to help gather the right people together to get consensus, and to bounce ideas off of each other, cut down on repetitive development, and build better tools together.  To that end, some questions to consider: 
+
+1. what are the common questions / issues around the section?
+1. who are the people in the community who are interested in this topic?
+1. what addons already exist ?  what kind of addons are needed ?
+1. what issues exist?
+1. what sample code in this topic exists?
+1. what kind of building blocks in OF would help out addons in this topic or cut down on repetition?
+1. what longer term structural changes would be useful or beneficial?
+1. what other approaches to this topic exist, and what are there strengths and weaknesses?
+
+### Workflow
+
 The section leaders have a number of *responsibilities* and *freedoms*:
 
 * All changes (bug fixes and feature requests) should first be submitted as issues. Pull requests for features developed without discussion or approval may not be considered.
@@ -30,6 +45,7 @@ The section leaders have a number of *responsibilities* and *freedoms*:
 Section leaders should follow the [[openFrameworks git workflow]] and [[openFrameworks Coding style guidelines]].
 
 ### Issue and pull request management details
+
 Incoming issues are labeled according to the already existing and pretty complete label collection.
 Issues and PRs are categorized into the relevant section by assigning them to the respective section leaders.
 This way, it is easy for section leaders to view bugs relevant to them by using the *Assigned to You* button on the left side of the issue tracker.

@@ -6,7 +6,7 @@ Contribution to openFrameworks has been historically restricted to the core deve
 
 ## Workflow
 
-The administrators of the repository are comprised of the core developers and the section leaders. The current section leaders are:
+The administrators of the repository are comprised of the core developers and the section leaders. The current section leaders (January 2012 - July 2012) are:
 
 * 3d leader: [Elliot Woods](https://github.com/elliotwoods/)
 * Sound leader: [Damian Stewart](https://github.com/damiannz)

@@ -20,7 +20,7 @@ The administrators of the repository are comprised of the core developers and th
 
 ### Goals
 
-The goal of the section leader is to try to help gather the right people together to get consensus, and to bounce ideas off of each other, cut down on repetitive development, and build better tools together.  To that end, some questions to consider: 
+The goal of the section leader is **to try to help gather the right people together to get consensus, and to bounce ideas off of each other, cut down on repetitive development, and build better tools together**.  To that end, some questions to consider: 
 
 1. what are the common questions / issues around the section?
 1. who are the people in the community who are interested in this topic?

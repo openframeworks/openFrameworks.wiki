@@ -79,8 +79,8 @@
 
 ###Whitespace
 * Use blank lines to group statements together where suited
-* Always use only one blank line
-* Never use spaces if there's parentheses between a keyword and a curly brace.
+* Always use only one blank line        
+* Never use a space between a keyword and an opening curly brace or between a closing parenthesis and an opening brace.
 
         // Wrong
         if (foo) {

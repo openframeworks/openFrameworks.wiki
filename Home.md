@@ -15,6 +15,7 @@ _These link to the github.com/openframeworks/ofsite wiki_
 
 * [[Documentation contribution overview|https://github.com/openframeworks/ofSite/wiki/Contributing-documentation]]
 * [[Adding yourself to the community page|https://github.com/openframeworks/ofSite/wiki/community]]
+* [[How to build the OF website|https://github.com/openframeworks/ofSite/blob/master/readme.md]]
 
 ### Miscellaneous
 

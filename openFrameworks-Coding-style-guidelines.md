@@ -1,4 +1,4 @@
-_This is a preliminary page for formulating coding style guidelines for openFrameworks, to give a homogeneous look to our source files, and make reading/understanding/developing code for oF easier. It will be improved in the coming weeks, and its final form will define the code style all oF contributors should abide by._
+_This is a preliminary page for formulating coding style guidelines for openFrameworks, to give a homogeneous look to our source files, and make reading/understanding/developing code for oF easier. It will be improved still, and its final form will define the code style all oF contributors should abide by._
 
 The main entry point for the discussion is this thread on the forums: http://forum.openframeworks.cc/index.php/topic,6891.0.html, please discuss there.
 
@@ -14,7 +14,7 @@ A detailed policy on how and when code compliance checks should happen will be o
 
 # Tools
 
-Feedback regarding the performance/suitability of these tools is welcome!
+_Feedback regarding the performance/suitability of these tools is welcome!_
 
 [AStyle](http://astyle.sourceforge.net/) is an automatic tool for code formatting. It supports a wide variety of style ootb, and I (bb) think it's quite easy to assemble a config file for AStyle usage.
 ## XCode
@@ -22,10 +22,9 @@ It seems XCode is worst off, only thing I could find is rudimentary AStyle suppo
 ## Code::Blocks
 There's an AStyle [http://wiki.codeblocks.org/index.php?title=Source_Code_Formatter_plugin](plugin) for code::blocks. 
 ## Eclipse
-Eclipse has an automatic source formatter which can be configured in detail. A K&R template is included ootb, and bilderbuchi will produce an importable settings file detailing the chosen oF code style.
+Eclipse has an automatic source formatter which can be configured in detail. An importable settings file detailing the OF style can be found [[here|OF-codestyle-Eclipse-Indigo.xml]].
 ## Visual Studio
-?
-
+???
 
 # Other code styles
 

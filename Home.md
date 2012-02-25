@@ -11,7 +11,7 @@ This wiki on github focuses on information related to repository work.
 
 ### OF Site pages
 
-_(These link to the github.com/openframeworks/ofsite wiki) _
+_These link to the github.com/openframeworks/ofsite wiki_
 
 * [[Documentation contribution overview|https://github.com/openframeworks/ofSite/wiki/Contributing-documentation]]
 * [[Adding yourself to the community page|https://github.com/openframeworks/ofSite/wiki/community]]

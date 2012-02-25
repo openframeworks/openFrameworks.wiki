@@ -158,7 +158,7 @@
         };
         
         // Correct
-        class moo {
+        class moo{
             public:
                 // stuff
         };

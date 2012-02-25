@@ -8,15 +8,15 @@ Contribution to openFrameworks has been historically restricted to the core deve
 
 The administrators of the repository are comprised of the core developers and the section leaders. The current section leaders are:
 
-3d leader: [Elliot Woods](https://github.com/elliotwoods/)
-Sound leader: [Damian Stewart](https://github.com/damiannz)
-Typography leader: [Steve Varga](https://github.com/vtron)
-Hardware leader: [Josh Noble](https://github.com/joshuajnoble/)
-Video leader: [James George](https://github.com/obviousjim/)
-iOS leader: [Lukasz Karluk](https://github.com/julapy/)
-Internals/app leader: [Philip Whitfield](https://github.com/underdoeg/)
-GitHub leader: [Christoph Buchner](https://github.com/bilderbuchi)
-Tutorials/documentation co-leaders: [Diederick Huijbers](https://github.com/roxlu/) and [Jeff Crouse](https://github.com/jefftimesten/)
+* 3d leader: [Elliot Woods](https://github.com/elliotwoods/)
+* Sound leader: [Damian Stewart](https://github.com/damiannz)
+* Typography leader: [Steve Varga](https://github.com/vtron)
+* Hardware leader: [Josh Noble](https://github.com/joshuajnoble/)
+* Video leader: [James George](https://github.com/obviousjim/)
+* iOS leader: [Lukasz Karluk](https://github.com/julapy/)
+* Internals/app leader: [Philip Whitfield](https://github.com/underdoeg/)
+* GitHub leader: [Christoph Buchner](https://github.com/bilderbuchi)
+* Tutorials/documentation co-leaders: [Diederick Huijbers](https://github.com/roxlu/) and [Jeff Crouse](https://github.com/jefftimesten/)
 
 The section leaders have a number of responsibilities and freedoms:
 

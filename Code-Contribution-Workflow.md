@@ -29,7 +29,7 @@ The goal of the section leader is to try to help gather the right people togethe
 1. what sample code in this topic exists?
 1. what kind of building blocks in OF would help out addons in this topic or cut down on repetition?
 1. what longer term structural changes would be useful or beneficial?
-1. what other approaches to this topic exist, and what are there strengths and weaknesses?
+1. what other approaches to this topic exist, and what are their strengths and weaknesses?
 
 ### Workflow
 

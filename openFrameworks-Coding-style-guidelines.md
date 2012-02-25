@@ -92,11 +92,11 @@
         }
         
         // Correct
-        if(foo) {
+        if(foo){
             // do something
         }
         
-        for(int i = 0; i < 10; ++i) {
+        for(int i = 0; i < 10; ++i){
             // do something
         }
 * For pointers or references, always use a single space between the type and `*` or `&`, and a space between the `*` or `&` and the variable name.

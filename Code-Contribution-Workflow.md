@@ -44,4 +44,4 @@ The section leaders have a number of *responsibilities* and *freedoms*:
 * Approved features, submitted as pull requests, will be reviewed by the core before being merged.
 * All development should be in forks, and submitted as a pull request, except the most minimal bug fix merges.
 
-Section leaders should follow the [[openFrameworks git workflow]], the [[openFrameworks Coding style guidelines]] and the [[Issue-and-pull-request-management-details]] document.
+Section leaders should follow the [[openFrameworks git workflow]], the [[openFrameworks Coding style guidelines]] and the [[Issue and pull request management details]] document.

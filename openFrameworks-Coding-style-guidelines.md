@@ -1,4 +1,4 @@
-_This page details the code style guidelines for openFrameworks, to give a homogeneous look to our source files, and make reading/understanding/developing code for OF easier. All OF contributors should abide by this code style._
+_This page details the code style guidelines for openFrameworks. A common code style gives a homogeneous look to our source files, and makes reading/understanding/developing code for OF easier. All OF contributors should abide by this code style._
 
 # OF code style
 The page [[oF-code-style]] contains the **OF code style specification**. It's based on the Qt code style, but has been modified for openFrameworks' needs.

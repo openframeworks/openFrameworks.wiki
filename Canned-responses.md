@@ -4,7 +4,7 @@ It may help you save time when dealing with issue reports.
 
 **Old Bug**
  
-This bug is quite old. Is this issue still relevant in the current version of oF?
+This bug is quite old. Is this issue still relevant in the current version of OF?
 
 **Not described well**
 
@@ -48,3 +48,15 @@ Thanks for the bug report. This particular bug has already been reported into ou
 
 Thanks for taking the time to report this bug.
 This particular bug has already been reported into our bug tracking system, but the maintainers need more information to fix the bug. Could you please answer the questions in the other report in order to help the developers?
+
+**PR is malformed**
+
+Thanks for taking time making your pull request. Unfortunately, your pull request is not configured correctly. Please make sure that
+
+1. the PR target is `develop`: On top it should say
+
+> \<username\> wants someone to merge \<N\> commits into `openframeworks:develop` from `<username>:PR-branch`
+
+2. the PR contains only the changes you want merged. Check the "Commits" and "Diff" tabs for unintended changes, like project files, OS-specific files like thumbnails, etc.
+
+3. the PR contains (typically) only changes in connection with one bug/feature. If you have several different things you want merged, separate them into different PRs.

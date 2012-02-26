@@ -13,8 +13,10 @@ A detailed policy on how and when code compliance checks should happen will be o
 # Tools
 
 _Feedback regarding the performance/suitability of these tools is welcome!_
-
+## AStyle
 [AStyle](http://astyle.sourceforge.net/) is an automatic tool for code formatting. It supports a wide variety of style ootb, but its controls are not very granular.
+## Uncrustify
+[Uncrustify](http://uncrustify.sourceforge.net/) is another highly configurable, easily modifiable source code beautifier. It offers more options than AStyle, and will be the basic tool for OF code formatting by means of a script users can run.
 ## XCode
 It seems XCode is worst off, only thing I could find is rudimentary AStyle support: http://eatmyrandom.blogspot.com/2011/03/xcode-astyle-part-2-for-xcode-4x.html
 ## Code::Blocks
@@ -28,11 +30,8 @@ Eclipse has an automatic source formatter which can be configured in detail. An 
 
 There are a few sources which served as a basis for how the oF code style looks like: 
 
-The [K&R Java style](http://en.wikipedia.org/wiki/Indent_style#K.26R_style), but this seems to cover mostly indentation, so it's not really complete.
+A [Pirate Pad document](http://piratepad.net/RejmoE8mhQ) made during ofdev-con in early 2011.
 
 The [Qt Coding Style](http://developer.qt.nokia.com/wiki/Qt_Coding_Style) is a comprehensive document detailing the coding style for Qt. Barring objections, this will be the base template which will be modified to suit the needs of the oF community.
 
-A [Pirate Pad document](http://piratepad.net/RejmoE8mhQ) made during ofdev-con in early 2011.
-
-
-
+The [K&R Java style](http://en.wikipedia.org/wiki/Indent_style#K.26R_style), but this seems to cover mostly indentation, so it's not really complete.

@@ -1,13 +1,11 @@
-_This is a preliminary page for formulating coding style guidelines for openFrameworks, to give a homogeneous look to our source files, and make reading/understanding/developing code for oF easier. It will be improved still, and its final form will define the code style all oF contributors should abide by._
+_This page details the code style guidelines for openFrameworks, to give a homogeneous look to our source files, and make reading/understanding/developing code for OF easier. All OF contributors should abide by this code style._
 
-The main entry point for the discussion is this thread on the forums: http://forum.openframeworks.cc/index.php/topic,6891.0.html, please discuss there.
-
-# Proposed oF code style
-[[oF-code-style]] contains the oF code style details. I't based on the Qt code style, but has been modified for openFrameworks' needs.
+# OF code style
+The page [[oF-code-style]] contains the **OF code style specification**. It's based on the Qt code style, but has been modified for openFrameworks' needs.
 
 # How to follow the guidelines
 
-This will be fleshed out in more detail, but there are several automatic tools available in the mainly used IDEs which can make it easier for developers to keep their code in compliance.
+There are several automatic tools available in the main IDEs, which can make it easier for developers to keep their code in compliance.
 However, keep in mind that automatic tools only go so far, and cannot check all the requirements.
 
 A detailed policy on how and when code compliance checks should happen will be outlined here.
@@ -16,13 +14,13 @@ A detailed policy on how and when code compliance checks should happen will be o
 
 _Feedback regarding the performance/suitability of these tools is welcome!_
 
-[AStyle](http://astyle.sourceforge.net/) is an automatic tool for code formatting. It supports a wide variety of style ootb, and I (bb) think it's quite easy to assemble a config file for AStyle usage.
+[AStyle](http://astyle.sourceforge.net/) is an automatic tool for code formatting. It supports a wide variety of style ootb, but its controls are not very granular.
 ## XCode
 It seems XCode is worst off, only thing I could find is rudimentary AStyle support: http://eatmyrandom.blogspot.com/2011/03/xcode-astyle-part-2-for-xcode-4x.html
 ## Code::Blocks
 There's an AStyle [http://wiki.codeblocks.org/index.php?title=Source_Code_Formatter_plugin](plugin) for code::blocks. 
 ## Eclipse
-Eclipse has an automatic source formatter which can be configured in detail. An importable settings file detailing the OF style can be found [[here|OF-codestyle-Eclipse-Indigo.xml]].
+Eclipse has an automatic source formatter which can be configured in detail. An importable settings file detailing the OF style can be found [[here|OF-codestyle-Eclipse-Indigo.xml]]. As far as I can tell, it can fulfill all requirements of the code style specification, except for preprocessor indentation.
 ## Visual Studio
 ???
 

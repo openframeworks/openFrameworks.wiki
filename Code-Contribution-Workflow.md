@@ -37,11 +37,13 @@ To that end, some questions they should consider:
 
 The section leaders have a number of *responsibilities* and *freedoms*:
 
-* All changes (bug fixes and feature requests) should first be submitted as issues. Pull requests for features developed without discussion or approval may not be considered. If you put "Closes #<issuenr>" in a commit message, the issue will be closed automatically as soon as that commit is merged in. Sadly, this doesn't work in pull request descriptions.
+* All changes (bug fixes and feature requests) should first be submitted as issues. Pull requests for features developed without discussion or approval may not be considered. 
+* If you put "Closes #<issuenr>" in a commit message, the issue will be closed automatically as soon as that commit is merged in. Sadly, this doesn't work in pull request descriptions.
 * Simple bug fixes may be merged by anyone.
 * Leaders should be active in commenting on, reviewing and analyzing any issues or pull requests that fall under their section.
 * Feature proposals will be collected, discussed and approved during a monthly IRC chat.
 * Approved features, submitted as pull requests, will be reviewed by the core before being merged.
 * All development should be in forks, and submitted as a pull request, except the most minimal bug fix merges.
+* If you merge a PR, scan the PR page for any mention of issues which are closed by the PR, and close them if appropriate. Automated closing only works in the commit message, see second bullet. 
 
 Section leaders should follow the [[openFrameworks git workflow]], the [[openFrameworks Coding style guidelines]] and the [[Issue and pull request management details]] document.

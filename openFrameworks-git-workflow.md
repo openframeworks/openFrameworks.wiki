@@ -18,13 +18,13 @@ A quick overview of the most important points (included oF-specific customizatio
 * `feature-*` and `bugfix-*` branches are branched off from current `openFrameworks/develop` by contributors. They only contain work on a certain feature or bug fix, respectively. They **don't** live in the openframeworks repository. Completed work is merged back into `openFrameworks/develop` from the newly created branch with a pull request.
 
 * **If you want to contribute to oF**, you typically do the following:
- * Make sure that the `develop` branch in your fork is in sync with `openFrameworks/develop`. Branch off from current `develop`, choosing a fitting name for the new branch (e.g. `feature-newEventModel`).
+ * Make sure that the `develop` branch in your fork is in sync with `openFrameworks/develop`. **Branch off from current `develop`**, choosing a fitting name for the new branch (e.g. `feature-newEventModel`).
 
- * Work on your contribution in the new branch. 
+ * Work on your contribution in the new branch. Test your changes to make sure they work and fix the bug.
 
  * When you're satisfied with your work, and there were commits on `openFrameworks/develop` in the meantime, merge `openframeworks/develop` into _your_ branch to ensure that your new work will apply cleanly onto `openFrameworks/develop`. 
 
- * Then, from the new branch, send a pull request against `openFrameworks/develop` (_not_ `master`).
+ * Then, from the new branch, send a **pull request against `openFrameworks/develop` (_not_ `master`)**. Describe the bug (e.g. by referring to an existing issue using the GH "#<issuenr> syntax), and indicate if you have tested the changes, and any other relevant details.
 
  * Collaborate with the devs on successfully integrating your work. If more work is needed, or there are open question about our changes, this will be discussed in the comment section of the pull request.
 

@@ -60,3 +60,5 @@ Thanks for taking time making your pull request. Unfortunately, your pull reques
 2. the PR contains only the changes you want merged. Check the "Commits" and "Diff" tabs for unintended changes, like project files, OS-specific files like thumbnails, etc.
 
 3. the PR contains (typically) only changes in connection with one bug/feature. If you have several different things you want merged, separate them into different PRs.
+
+More detailed information on how to contribute can be found in the section _How to contribute_ on the wiki page [[openFrameworks git workflow]]

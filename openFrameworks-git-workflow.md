@@ -31,6 +31,8 @@ If you want to contribute to OF, you typically do the following:
 
  * Work on your contribution in the new branch. **Test your changes** to make sure they work and fix the bug.
 
+* If your work fixes a certain bug which is in the issue tracker, be sure to include `fixes <issueNr>` or `closes <issueNr>` in one of the (probably the final) _commit messages_. Then said issue will be auto-closed as soon as the commit is merged. Sadly, including this in the PR description alone does _NOT_ work.
+
  * When you're satisfied with your work, and there were commits on `openFrameworks/develop` in the meantime, merge `openframeworks/develop` into _your_ branch to ensure that your new work will apply cleanly onto `openFrameworks/develop`. 
 
  * Then, from the new branch, send a **pull request against `openFrameworks/develop` (_not_ `master`, which is the default setting)**. Describe the bug (e.g. by referring to an existing issue using the GH `#<issuenr>` syntax), and indicate if you have tested the changes, and any other relevant details.

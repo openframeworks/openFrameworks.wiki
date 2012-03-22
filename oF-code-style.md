@@ -1,3 +1,4 @@
+
 ##The openFrameworks code style, modeled after the Qt style
 
 ###Indentation
@@ -353,30 +354,76 @@ eg:  `//TODO: fix this as its not returning a value`.
 
 ###Enums
 * If a function or method returns or takes as input an entry from a selection of options, use an enum instead of int. Make sure the function or method parameter is set to be of the `enumtype` and not `int`. 
-* If the enum is tightly tied to a particular class, declare the enum inside the class instead of repeating the class name in the enum name
 
         // We don't do this:
-        define OF_IMAGE_QUALITY_BEST 0
-        define OF_IMAGE_QUALITY_LOW 1
+        #define OF_IMAGE_QUALITY_BEST 0
+        #define OF_IMAGE_QUALITY_LOW 1
         
-        ofImage{
+        class ofImage{
+           
+           …
+           
            void setQuality(int quality);
+        
+           …
+          
         };
 
         //--------------------------------------------------
         // We do this:
+          
         enum ofImageQualityType{
-          OF_IMAGE_QUALITY_BEST,
-          OF_IMAGE_QUALITY_LOW
+           OF_IMAGE_QUALITY_BEST,
+           OF_IMAGE_QUALITY_LOW
         };
-
-        ofImage{
+          
+        class ofImage{
+          
+          …
+          
           void setQuality(ofImageQualityType qualityType);    // use this
+        
+          …
+          
         };
 
         void testApp::setup(){
+        
+          …
+          
           myImage.setQuality(OF_IMAGE_QUALITY_BEST);
+        
+          …
+          
         }
+
+* If the enum is tightly tied to a particular class, declare the enum inside the class instead of repeating the class name in the enum name. The above could be more succinctly implemented as this:
+
+        class ofImage{
+          
+          …
+          
+          enum QualityType{
+             QUALITY_BEST,
+             QUALITY_LOW
+          };
+          
+          void setQuality(QualityType qualityType);
+        
+          …
+          
+        };
+
+        void testApp::setup(){
+        
+          …
+          
+          myImage.setQuality(ofImage::QUALITY_BEST);
+        
+          …
+          
+        }
+	
 
 ##Finally - Important Considerations For Contributing Code. 
 

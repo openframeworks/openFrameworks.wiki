@@ -1,4 +1,3 @@
-
 ##The openFrameworks code style, modeled after the Qt style
 
 ###Indentation
@@ -305,7 +304,12 @@ Use for loops for simple cases and iterators for more complex iteration.
 Use vectors unless there is a strong reason not to. 
 
 ###Const correct / adding const
-We currently prefer not to have const added to old code. If adding it to new code, do it where it makes sense. 
+
+When developing new code, you are encouraged to use const arguments and const methods wherever possible with the exception of return types. If you need a const return type, you must also provide a non-const version.
+
+In general, do not create a situation that forces the user to be aware of const.
+
+We currently prefer that const is only added to existing code as needed, in accordance with the above guidelines. 
 
 ###Initialization lists
 We don't do this in the core. If you need it for initializing a reference then use it but otherwise do your initialization in the constructor. 

@@ -305,7 +305,7 @@ Use vectors unless there is a strong reason not to.
 
 ###Const correct / adding const
 
-When developing new code, you are encouraged to use const arguments and const methods wherever possible with the exception of return types. If you need a const return type, you must also provide a non-const version.
+When developing new code, you are encouraged to use const arguments and const methods wherever possible with the exception of return types. If you need a const return type, you must also provide a non-const version. From the user's perspective, we encourage const guarantees, but not const requirements.
 
 In general, do not create a situation that forces the user to be aware of const.
 

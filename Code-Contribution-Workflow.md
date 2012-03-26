@@ -46,4 +46,5 @@ The section leaders have a number of *responsibilities* and *freedoms*:
 * All development should be in forks, and submitted as a pull request, except the most minimal bug fix merges.
 * If you merge a PR, scan the PR page for any mention of **issues which are closed by the PR**, and **close them if appropriate**. Automated closing only works in the commit message, see second bullet. 
 
+### Resources/documents
 Section leaders should follow the [[openFrameworks git workflow]], the [[openFrameworks Coding style guidelines]] and the [[Issue and pull request management details]] document.

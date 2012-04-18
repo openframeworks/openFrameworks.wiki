@@ -31,6 +31,8 @@ and
 
 * **4. Use lipo to join the libs from lib/iPhoneOS and lib/iPhoneSimulator**
 
+run the following:
+
 	cd lib
 	lipo -c iPhoneOS/armv6/libPocoData.a iPhoneOS/armv7/libPocoData.a iPhoneSimulator/i386/libPocoData.a -o PocoData.a
 	lipo -c iPhoneOS/armv6/libPocoNet.a iPhoneOS/armv7/libPocoNet.a iPhoneSimulator/i386/libPocoNet.a -o PocoNet.a

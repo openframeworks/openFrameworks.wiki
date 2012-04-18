@@ -19,7 +19,7 @@
  * Change POCO_TARGET_OSARCH to i386
  * Close and Save the file.
 
-* **3. build Poco**
+**3. build Poco**
 
 cd back to the main folder and run these commands:
 

@@ -10,16 +10,16 @@
 
 ### iPhone:
 
-* Edit the file in build/config/iPhone
+* **1. Edit the file in build/config/iPhone**
   *  Uncomment out IPHONE_SDK_VERSION and set it equal to your SDK
   * **Note:** if you want to build for armv7 do: Set POCO_TARGET_OSARCH to be armv7
   *  Close and Save the file.
 
-* Edit the file in build/config/iPhoneSimulator
+* **2. Edit the file in build/config/iPhoneSimulator**
   * Change POCO_TARGET_OSARCH to i386
   * Close and Save the file.
 
-Then run
+* **3. cd back to the main folder and run these commands**
 	
 	./configure --no-tests --no-samples --static --omit=Data/MySQL --omit=Data/SQLite --omit=Data/ODBC --omit=NetSSL_OpenSSL --omit=Crypto --config=iPhone
 	make
@@ -28,3 +28,13 @@ and
 
 	./configure --no-tests --no-samples --static --omit=Data/MySQL --omit=Data/SQLite --omit=Data/ODBC --omit=NetSSL_OpenSSL --omit=Crypto --config=iPhoneSimulator
 	make
+
+* **4. Use lipo to join the libs from lib/iPhoneOS and lib/iPhoneSimulator**
+
+ 	cd lib
+	lipo -c iPhoneOS/armv6/libPocoData.a iPhoneOS/armv7/libPocoData.a iPhoneSimulator/i386/libPocoData.a -o PocoData.a
+ 	lipo -c iPhoneOS/armv6/libPocoNet.a iPhoneOS/armv7/libPocoNet.a iPhoneSimulator/i386/libPocoNet.a -o PocoNet.a
+ 	lipo -c iPhoneOS/armv6/libPocoUtil.a iPhoneOS/armv7/libPocoUtil.a iPhoneSimulator/i386/libPocoUtil.a -o PocoUtil.a
+ 	lipo -c iPhoneOS/armv6/libPocoXML.a iPhoneOS/armv7/libPocoXML.a iPhoneSimulator/i386/libPocoXML.a -o PocoXML.a
+ 	lipo -c iPhoneOS/armv6/libPocoZip.a iPhoneOS/armv7/libPocoZip.a iPhoneSimulator/i386/libPocoZip.a -o PocoZip.a
+

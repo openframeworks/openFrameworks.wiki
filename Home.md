@@ -8,6 +8,7 @@ This wiki on github focuses on information related to repository work.
 * an overview of the [[git workflow|openFrameworks git workflow]] used in developing OF.
 * OF [[code style guideline|openFrameworks Coding style guidelines]].
 * [[Code contribution workflow|Code Contribution Workflow]] for section leaders / developers 
+* [[Building-Libraries-for-OF | Building 3rd party libs ]] for section leaders / developers to keep track of compiling steps / flags etc.
 
 ### website 
 

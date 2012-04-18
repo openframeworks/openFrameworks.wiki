@@ -11,12 +11,17 @@
 ### iPhone:
 
 **1. Edit the file in build/config/iPhone**
+
 * Uncomment out IPHONE_SDK_VERSION and set it equal to your SDK
+
 * **Note:** if you want to build for armv7 do: Set POCO_TARGET_OSARCH to be armv7
+
 * Close and Save the file.
 
 **2. Edit the file in build/config/iPhoneSimulator**
+
 * Change POCO_TARGET_OSARCH to i386
+
 * Close and Save the file.
 
 **3. build Poco**

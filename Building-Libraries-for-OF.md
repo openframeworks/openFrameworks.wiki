@@ -21,7 +21,7 @@
 
 * **3. build Poco**
 cd back to the main folder and run these commands
-	
+
 	./configure --no-tests --no-samples --static --omit=Data/MySQL --omit=Data/SQLite --omit=Data/ODBC --omit=NetSSL_OpenSSL --omit=Crypto --config=iPhone
 	make
 

@@ -1,3 +1,22 @@
+## OpenCV
+
+### OS X, VS2010, Windows C::B
+
+1. Download the latest version from the [OpenCV SourceForge](http://sourceforge.net/projects/opencvlibrary/files/). OF 007 shipped with 2.2, as of this writing 2.3.1 has been tested with OF, and 2.4 looks promising.
+2. Unzip the files somewhere near your root. For this example I'll use `/OpenCV-2.3.1`. This helps make short paths when debug/error messages show up later.
+3. Start up [CMake](http://www.cmake.org/).
+4. For "where is the source code", use `/OpenCV-2.3.1` and "where to build the binaries" is `/OpenCV-2.3.1/build`
+5. Select the 'grouped' and 'advanced' checkboxes.
+6. Under "WITH", deselect everything.
+7. Under "USE", select everything.
+8. Under "BUILD", deselect `BUILD_SHARED_LIBS`. This will make static libraries. You can also deselect anything related to building test/example apps to speed up compilation.
+9. Under "CMAKE" you might consider adding "-funroll-loops" to `CMAKE_CXX_FLAGS_RELEASE` and `CMAKE_C_FLAGS_RELEASE` so they look like `-O3 -DNDEBUG -funroll-loops`. Change `CMAKE_BUILD_TYPE` to "Release".
+10. Hit "Configure" then after it's done hit "Generate". CMake will ask what kind of project files you want to generate. Select the one relevant to the platform you're building for.
+11. Open up the generated project file in `/OpenCV-2.3.1/build`.
+12. (OS X only) There is a conflict in `imgproc.hpp` where "check" is defined as a macro by OS X. Add the line `#undef check` to the top of `imgproc.hpp` to fix this.
+13. Build the libraries.
+14. (Optional) Use some crazy tricks to bundle them into a single library... more on that another time.
+
 ## POCO 
 ### OS X: 
 

@@ -1,5 +1,9 @@
 ## OpenCV
 
+### iOS
+Loads of opencv for ios tips here: http://computer-vision-talks.com/tag/opencv/ including premade builds.
+Also 2.3.1 build generator: https://github.com/stephanepechard/iphone_opencv_test
+
 ### OS X, VS2010, Windows C::B
 
 1. Download the latest version from the [OpenCV SourceForge](http://sourceforge.net/projects/opencvlibrary/files/). OF 007 shipped with 2.2, as of this writing 2.3.1 has been tested with OF, and 2.4 looks promising.

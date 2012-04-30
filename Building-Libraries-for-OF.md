@@ -1,8 +1,9 @@
 ## OpenCV
 
 ### iOS
-Loads of opencv for ios tips here: http://computer-vision-talks.com/tag/opencv/ including premade builds.
-Also 2.3.1 build generator: https://github.com/stephanepechard/iphone_opencv_test
+Great iOS build generator ( used for 0071 release ): https://github.com/stephanepechard/iphone_opencv_test
+
+Also load of opencv for ios tips here: http://computer-vision-talks.com/tag/opencv/ including premade builds.
 
 ### OS X, VS2010, Windows C::B
 

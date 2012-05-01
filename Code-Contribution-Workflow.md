@@ -36,7 +36,6 @@ To that end, some questions they should consider:
 ### Workflow
 
 The section leaders have a number of *responsibilities* and *freedoms*:
-* All Pull Requests should be submitted to the ***develop branch***. Do NOT submit PRs to Master branch. 
 * All changes (bug fixes and feature requests) should first be submitted as issues. Pull requests for features developed without discussion or approval may not be considered. 
 * If you put "Closes #<issuenr>" in a commit message, the issue will be closed automatically as soon as that commit is merged in. Sadly, this doesn't work in pull request descriptions.
 * Simple bug fixes may be merged by anyone.

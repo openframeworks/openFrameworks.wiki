@@ -1,3 +1,6 @@
+### Submitting 
+* All Pull Requests should be submitted to the ***develop branch***. Do NOT submit PRs to Master branch as they will be closed. 
+
 ### Labeling
 Incoming issues are labeled according to the existing and pretty complete label collection. Unfortunately, it's not possible to put labels on PRs, that's why it makes sense to have issues first.
 Labeling is used to categorize issues, and multiple labels can be used. IS the issue a bug or feature? In the core or an addon? Use OS- and IDE-specific labels, if an issue is restricted to a set of OSes or IDEs. Does the issue describe a small fix? etc. etc. 

@@ -47,11 +47,13 @@ If you want to contribute to OF, you typically do the following:
 
 [gitref.org](http://gitref.org/): Nice and concise reference of the essential functions of git. Takes about 30min to read through, you'll come out smarter at the end.
 
-[Pro Git](http://progit.org/): A book, also freely available on the homepage in html form. Deals with everything from git basics to advanced concepts.
+[git-scm.com/](http://git-scm.com/): A new central homepage for all things git. Contains git books, reference, downloads, information on GUIs, etc.
 
-[The git community book](http://book.git-scm.com/): This book has been built by dozens of people in the Git community, and is meant to help you learn how to use Git as quickly and easily as possible. 
+[The git community book on git-scm.com](http://git-scm.com/book/): This book is meant to help you learn how to use Git as quickly and easily as possible. The former git community book and the ProGit book have been merged into this one.
 
 [The oF git cheat sheet](http://piratepad.net/ofgitcheatsheet): A small list of helpful git commands put together by oF developers.
+
+[An interactive cheat sheet](http://ndpsoftware.com/git-cheatsheet.html#loc=index;): Shows/explains the most common commands for using git.
 
 [A git man pages mirror](http://schacon.github.com/git/git.html): The manual of git. Also available on your command line, but much more readable on the net. :D Bare-bones explanation of the details of command line git usage.
 

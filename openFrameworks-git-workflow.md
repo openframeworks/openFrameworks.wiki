@@ -39,6 +39,8 @@ If you want to contribute to OF, you typically do the following:
 
  * Collaborate with the devs on successfully integrating your work. If more work is needed, or there are open question about our changes, this will be discussed in the comment section of the pull request.
 
+### Format of commit messages:
+[This page](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html) contains some explanations about a good format for commit messages.
 
 ## General git resources:
 **If you have just discovered git**, or want to learn some tricks, there are a couple of resources you should look at (roughly in the order you should read them):

@@ -31,7 +31,11 @@ If you want to contribute to OF, you typically do the following:
 
  * Work on your contribution in the new branch. **Test your changes** to make sure they work and fix the bug.
 
-* If your work fixes a certain bug which is in the issue tracker, be sure to include `fixes <issueNr>` or `closes <issueNr>` in one of the (probably the final) _commit messages_. Then said issue will be auto-closed as soon as the commit is merged. Sadly, including this in the PR description alone does _NOT_ work.
+ * If your work fixes a certain bug which is in the issue tracker, be sure to include `fixes #<issueNr>` or `closes #<issueNr>` in one of the (probably the final) _commit messages_. Then said issue will be auto-closed as soon as the commit is merged. Sadly, including this in the PR description alone does _NOT_ work.
+
+ * When you commit your files and you find you can't do that without using `git add -f/--force`, this is because of the existing gitignore patterns. 
+Think about if those files really should be in the repo in the first place. Then, instead of force-adding files which really should be in the repo (i.e. incorrectly match a gitignore pattern), correct the gitignore pattern and commit normally, or at least ping the [github section leader](http://www.openframeworks.cc/about) about the necessary change so that he/she can take care of it.
+The benefits of keeping the gitignore structure in sync with files in the repo is that falsely committed files and/or files which are to be falsely committed are more easily spotted.
 
  * When you're satisfied with your work, and there were commits on `openFrameworks/develop` in the meantime, merge `openframeworks/develop` into _your_ branch to ensure that your new work will apply cleanly onto `openFrameworks/develop`. 
 

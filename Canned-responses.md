@@ -62,3 +62,8 @@ Thanks for taking time making your pull request. Unfortunately, your pull reques
 3. the PR contains (typically) only changes in connection with one bug/feature. If you have several different things you want merged, separate them into different PRs.
 
 More detailed information on how to contribute can be found in the section _How to contribute_ on the wiki page [[openFrameworks git workflow]]
+
+** Please send us your code contribution
+
+Do you have a patch and/or fix you can offer to OF? If yes, please either find an existing issue which fits the subjecto of the fix, or open a new issue at https://github.com/openframeworks/openFrameworks/issues/.
+Then, please submit a pull request with your changes. More infos regarding the proper workflow at https://github.com/openframeworks/openFrameworks/wiki/openFrameworks-git-workflow -> How to contribute

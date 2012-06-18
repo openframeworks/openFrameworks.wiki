@@ -13,7 +13,7 @@ Here's a detailed description of the labels' meanings:
 
 * **windows/linux/macOS/iOS/android** indicates the platform (blue-teal colors). Only used if the issue is limited to a subset of all platforms.
 
-* **critical** marks bugs which are much more important to fix than the average. (bright red)
+* **critical** marks bugs which are much more important to fix than the average, e.g. crashes. (bright red)
 
 * "action labels" are in greenish colors:
 

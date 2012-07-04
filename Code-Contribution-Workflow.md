@@ -27,7 +27,7 @@ To that end, some questions they should consider:
 
 The section leaders have a number of *responsibilities* and *freedoms*:
 * All changes (bug fixes and feature requests) should first be submitted as issues. Pull requests for features developed without discussion or approval may not be considered. 
-* If you put "Closes #<issuenr>" in a commit message, the issue will be closed automatically as soon as that commit is merged in. Sadly, this doesn't work in pull request descriptions.
+* If you put "Closes #<issuenr>" (or a [similar message](http://stackoverflow.com/a/6742691/599884)) in a commit message, the issue will be closed automatically as soon as that commit is merged in. Sadly, this doesn't work in pull request descriptions.
 * Simple bug fixes may be merged by anyone.
 * Leaders should be active in commenting on, reviewing and analyzing any issues or pull requests that fall under their section.
 * Feature proposals will be collected, discussed and approved during a monthly IRC chat.

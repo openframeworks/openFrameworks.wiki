@@ -49,6 +49,8 @@ The benefits of keeping the gitignore structure in sync with files in the repo i
 ## General git resources:
 **If you have just discovered git**, or want to learn some tricks, there are a couple of resources you should look at (roughly in the order you should read them):
 
+[The github trial site](http://try.github.com/): Gives you a nice tour of git. Get your feet wet without even installing software!
+
 [The github help page](http://help.github.com/): Deals with basis usage, concepts and terms of git and github. Good to get a first idea.
 
 [gitref.org](http://gitref.org/): Nice and concise reference of the essential functions of git. Takes about 30min to read through, you'll come out smarter at the end.

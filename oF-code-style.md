@@ -3,291 +3,317 @@
 ###Indentation
 * Use tabs for indentation and set your tab width to 4 spaces. Keep in mind the Github source code viewer uses a tab width of 8 spaces.
 * No variable and comment alignment since this is dependent on tab width
+```cpp
+// Wrong
+int    height;      // Comment A
+float  scaleFactor; // Comment B
+string name;        // Comment C
 
-         // Wrong
-        int    height;      // Comment A
-        float  scaleFactor; // Comment B
-        string name;        // Comment C
+// Correct
+int height; // Comment A
+float scaleFactor; // Comment B
+string name; // Comment C
+```
 
-         // Correct
-        int height; // Comment A
-        float scaleFactor; // Comment B
-        string name; // Comment C
 * Indent blocks inside preprocessor definitions
-        
-        // Wrong
-        #ifdef WIN32
-        #define IS_WIN32
-        #endif
-        
-        // Correct
-        #ifdef WIN32
-            #define IS_WIN32
-        #endif
+```cpp
+// Wrong
+#ifdef WIN32
+#define IS_WIN32
+#endif
+
+// Correct
+#ifdef WIN32
+    #define IS_WIN32
+#endif
+```
+
 * The `public`, `protected`, and `private` keywords should be indented inside the class with the function declarations indented as well.
-        
-        // Wrong
-        class myClass {
-        
-        public:
-            myClass();
-            
-            void aFunction();
-        };
-        
-        // Correct
-        class myClass {
-        
-            public:
-                myClass();
-                
-                void aFunction();
-        };
+```cpp        
+ // Wrong
+ class myClass {
+ 
+ public:
+     myClass();
+     
+     void aFunction();
+ };
+ 
+ // Correct
+ class myClass {
+ 
+     public:
+         myClass();
+         
+         void aFunction();
+ };
+```
 
 ###Declaring variables
 * Declare each variable on a separate line
 * Avoid short (e.g. `a`, `rbarr`, `nughdeget`) names whenever possible
 * Single character variable names are only okay for counters and temporaries, where the purpose of the variable is obvious
 * Wait when declaring a variable until it is needed
+```cpp
+// Wrong
+int a, b;
+char * c, * d;
 
-         // Wrong
-        int a, b;
-        char * c, * d;
-        
-         // Correct
-        int height;
-        int width;
-        char * nameOfThis;
-        char * nameOfThat;
+// Correct
+int height;
+int width;
+char * nameOfThis;
+char * nameOfThat;
+```
+ 
 * Variables and functions start with a lower-case letter. Each consecutive word in a variable’s name starts with an upper-case letter ([camel case](http://en.wikipedia.org/wiki/CamelCase)).
+```cpp
+// Wrong
+int thisisanimportantinteger;
 
-        // Wrong
-        int thisisanimportantinteger;
-        
-        // Correct
-        int thisIsAnImportantInteger;
+// Correct
+int thisIsAnImportantInteger;
+```
+
 * Avoid abbreviations
+```cpp
+// Wrong
+short Cntr;
+char ITEM_DELIM = '\t';
 
-         // Wrong
-        short Cntr;
-        char ITEM_DELIM = '\t';
-        
-         // Correct
-        short counter;
-        char itemDelimiter = '\t';
+// Correct
+short counter;
+char itemDelimiter = '\t';
+```
 
 ### Class Naming
 Class names start with "of" unless within a namespace, in which case they begin with an upper-case letter
-        
-         // Wrong
-         class OFCoolClass {
-         ...
+```cpp       
+// Wrong
+class OFCoolClass {
+...
 
-         // Wrong
-         namespace of {
-         class flonger {
-         ...
-         of::flonger myFlonger;
+// Wrong
+namespace of {
+class flonger {
+...
+of::flonger myFlonger;
 
-         // Correct
-         class ofCoolClass {
-         ...
+// Correct
+class ofCoolClass {
+...
 
-         // Correct
-         namespace of {
-         class Flonger {
-         ...
-         of::Flonger myFlonger;
+// Correct
+namespace of {
+class Flonger {
+...
+of::Flonger myFlonger;
+```
 
 ###Whitespace
 * Use blank lines to group statements together where suited
 * Always use only one blank line        
 * Never use a space between a keyword and an opening curly brace or between a closing parenthesis and an opening brace.
+```cpp
+// Wrong
+if (foo) {
+    // do something
+}
 
-        // Wrong
-        if (foo) {
-            // do something
-        }
-        
-        for ( int i = 0; i < 10; ++i ) {
-            // do something
-        }
-        
-        // Correct
-        if(foo){
-            // do something
-        }
-        
-        for(int i = 0; i < 10; ++i){
-            // do something
-        }
+for ( int i = 0; i < 10; ++i ) {
+    // do something
+}
+
+// Correct
+if(foo){
+    // do something
+}
+
+for(int i = 0; i < 10; ++i){
+    // do something
+}
+```
+
 * For pointers or references, always use a single space between the type and `*` or `&`, and a space between the `*` or `&` and the variable name.
+```cpp
+// Wrong
+char* x;
+const QString &myString;
+const char* const y = "hello";
 
-        // Wrong
-        char* x;
-        const QString &myString;
-        const char* const y = "hello";
-        
-        // Correct
-        char * x;
-        const QString & myString;
-        const char * const y = "hello";
+// Correct
+char * x;
+const QString & myString;
+const char * const y = "hello";
+```
+
 * Surround binary operators with spaces
-        
-        // Wrong
-        int a = b+c;
-        
-        // Correct
-        int a = b + c;
-* No space after a cast
+```cpp    
+// Wrong
+int a = b+c;
 
-         // Wrong
-        char* blockOfMemory = (char* ) malloc(data.size());
-        
-         // Correct
-        char * blockOfMemory = (char *)(malloc(data.size()));
+// Correct
+int a = b + c;
+```
+
+* No space after a cast
+```cpp
+// Wrong
+char* blockOfMemory = (char* ) malloc(data.size());
+
+// Correct
+char * blockOfMemory = (char *)(malloc(data.size()));
+```
 
 ###Braces
 * As a base rule, the left curly brace goes on the same line as the start of the statement. Do this with function implementations and class declarations. **No Exceptions**
+```cpp
+// Wrong
+if (codec)
+{
+    // do something
+} 
 
-         // Wrong
-        if (codec)
-        {
-            // do something
-        } 
-        
-        // Correct
-        if(codec){
-            // do something
-        }
+// Correct
+if(codec){
+    // do something
+}
 
-        // Wrong
-        static void foo(int g)
-        {
-            qDebug("foo: %i", g);
-        }
+// Wrong
+static void foo(int g)
+{
+    qDebug("foo: %i", g);
+}
 
-        // Correct
-        static void foo(int g){
-            qDebug("foo: %i", g);
-        }
+// Correct
+static void foo(int g){
+    qDebug("foo: %i", g);
+}
 
-        // Wrong
-        class Moo
-        {
-            public:
-                // stuff
-        };
-        
-        // Correct
-        class moo{
-            public:
-                // stuff
-        };
+// Wrong
+class Moo
+{
+    public:
+        // stuff
+};
+
+// Correct
+class moo{
+    public:
+        // stuff
+};
+```
+
 * Always use curly braces for all conditional statements and single line statements. 
+```cpp
+// Wrong
+if (address.isEmpty())
+	return false;
 
-        // Wrong
-        if (address.isEmpty())
-        	return false;
-        
-        // Correct
-        if(address.isEmpty()){
-        	return false;
-        }
+// Correct
+if(address.isEmpty()){
+	return false;
+}
 
-        // Wrong
-        for (int i = 0; i < 10; ++i)
-        	qDebug("%i", i);     
-        
-         // Correct
-        for(int i = 0; i < 10; ++i){
-        	qDebug("%i", i);
-        }
+// Wrong
+for (int i = 0; i < 10; ++i)
+	qDebug("%i", i);     
 
+// Correct
+for(int i = 0; i < 10; ++i){
+	qDebug("%i", i);
+}
+```
 
 ###Parentheses
 * Use parentheses to group expressions:
+```cpp
+// Wrong
+if(a && b || c){
+    // do something
+}
 
-         // Wrong
-        if(a && b || c){
-            // do something
-        }
-        
-         // Correct
-        if((a && b) || c){
-            // do something
-        }
-        
-         // Wrong
-        int d = a + b / c;
-        
-         // Correct
-        int d = (a + b) / c;
+// Correct
+if((a && b) || c){
+    // do something
+}
+
+// Wrong
+int d = a + b / c;
+
+// Correct
+int d = (a + b) / c;
+```
 
 ###Switch statements
 * The case labels are indented from the switch statement
 * Every case must have a break (or return) statement at the end or a comment to indicate that there’s intentionally no break, unless another case follows immediately.
-
-        switch(myEnum){
-            case Value1:
-                doSomething();
-                break;
-            case Value2:
-            case Value3:
-                doSomethingElse();
-                // fall through
-            default:
-                defaultHandling();
-            break;
-        }
+```cpp
+switch(myEnum){
+    case Value1:
+        doSomething();
+        break;
+    case Value2:
+    case Value3:
+        doSomethingElse();
+        // fall through
+    default:
+        defaultHandling();
+    break;
+}
+```
 
 ###Line breaks
 * Keep lines shorter than 100 characters; insert breaks if necessary.
 * Braces go at the end of a broken line; operators start at the beginning of the new line. An operator at the end of the line is easy to not see if your editor is too narrow. Indent each line one indent inside the conditional statement
+```cpp
+// Wrong
+if (longExpression +
+	otherLongExpression +
+	otherOtherLongExpression){
+	// do something
+}
 
-         // Wrong
-        if (longExpression +
-        	otherLongExpression +
-        	otherOtherLongExpression){
-        	// do something
-        }
-        
-         // Correct
-        if(longExpression
-            + otherLongExpression
-        	+ otherOtherLongExpression){
-            // do something
-        }
+// Correct
+if(longExpression
+    + otherLongExpression
+	+ otherOtherLongExpression){
+    // do something
+}
+```
 
 ###Comments
 * Comments have a space after the '//'
+```cpp
+// Wrong
+//this is a comment
 
-        // Wrong
-        //this is a comment
-        
-        // Correct
-        // this is a comment   
+// Correct
+// this is a comment
+```
+
 * **Do not** use multi-line comments. Yes, they save time, but make it a pain to comment out large sections of code when debugging.
+```cpp
+// Wrong
+/*
+   Yo.
+    
+   This is
+   a multiline comment.
+    
+   Peace.
+*/
 
-        // Wrong
-        /*
-            Yo.
-            
-            This is
-            a multiline comment.
-            
-            Peace.
-         */
-         
-         // Correct
-         //
-         // Yo.
-         //
-         // This is
-         // a multiline comment.
-         //
-         // Peace.
-         //
+// Correct
+//
+// Yo.
+//
+// This is not
+// a multiline comment.
+//
+// Peace.
+//
+```
 
 ##Important OF-specific considerations
 
@@ -303,14 +329,16 @@ We prefer clear code to clever code - ideally it can be both.
 ###Logging
 * Never use printf or cout, use ofLog.
 * Warnings, Errors, FatalErrors, and Verbose log level messages must have the name of the calling module (basically class name) in their header. This way users have more info as to where the issue may be happening.
-        
-        // ie inside ofImage.cpp
-        
-        // Wrong
-        ofLog(OF_LOG_WARNING, "couldn't load image");
+```cpp    
+// ie inside ofImage.cpp
 
-        // Correct
-        ofLog(OF_LOG_WARNING, "ofImage: couldn't load image"); 
+// Wrong
+ofLog(OF_LOG_WARNING, "couldn't load image");
+
+// Correct
+ofLog(OF_LOG_WARNING, "ofImage: couldn't load image");
+```
+
 * Notice level messages may or may not have the module header, depending on usage. Use your best judgement.
 
 ###Ternary operators 
@@ -344,7 +372,7 @@ We don't do this in the core. If you need it for initializing a reference then u
 Please don't use assert. We will find you and and make you pay!  :)  
 
 ###Exceptions
-Please don't use exceptions. Print a warning or an error and clean things up instead. If you are using a library that uses exceptions, make sure to catch and print the errors so excepetions are not thrown in user code.
+Please don't use exceptions. Print a warning or an error and clean things up instead. If you are using a library that uses exceptions, make sure to catch and print the errors so exceptions are not thrown in user code.
 
 ###Constructors that take arguments
 * Only do this if there is another way to set the starting params of a class. 
@@ -352,8 +380,8 @@ Please don't use exceptions. Print a warning or an error and clean things up ins
 * For classes like ofPoint constructor args make sense but also provide a set() method which does the same thing. 
 
 ###//TODO:
-Please use `//TODO:` comments if you find something that needs fixing later.
-eg:  `//TODO: fix this as its not returning a value`.  
+Please use `// TODO:` comments if you find something that needs fixing later.
+eg:  `// TODO: fix this as its not returning a value`.  
 
 ###Class method order
 * We try and order the methods and member variables in the header file in the order that they should be used, and from least-technical to most-technical. For example: 
@@ -380,76 +408,77 @@ eg:  `//TODO: fix this as its not returning a value`.
 
 ###Enums
 * If a function or method returns or takes as input an entry from a selection of options, use an enum instead of int. Make sure the function or method parameter is set to be of the `enumtype` and not `int`. 
+```cpp
+// We don't do this:
+#define OF_IMAGE_QUALITY_BEST 0
+#define OF_IMAGE_QUALITY_LOW 1
 
-        // We don't do this:
-        #define OF_IMAGE_QUALITY_BEST 0
-        #define OF_IMAGE_QUALITY_LOW 1
-        
-        class ofImage{
-           
-           …
-           
-           void setQuality(int quality);
-        
-           …
-          
-        };
+class ofImage{
+ 
+  …
+  
+  void setQuality(int quality);
 
-        //--------------------------------------------------
-        // We do this:
-          
-        enum ofImageQualityType{
-           OF_IMAGE_QUALITY_BEST,
-           OF_IMAGE_QUALITY_LOW
-        };
-          
-        class ofImage{
-          
-          …
-          
-          void setQuality(ofImageQualityType qualityType);    // use this
-        
-          …
-          
-        };
+  …
+ 
+};
 
-        void testApp::setup(){
-        
-          …
-          
-          myImage.setQuality(OF_IMAGE_QUALITY_BEST);
-        
-          …
-          
-        }
+//--------------------------------------------------
+// We do this:
+ 
+enum ofImageQualityType{
+  OF_IMAGE_QUALITY_BEST,
+  OF_IMAGE_QUALITY_LOW
+};
+ 
+class ofImage{
+ 
+ …
+ 
+ void setQuality(ofImageQualityType qualityType);    // use this
+
+ …
+ 
+};
+
+void testApp::setup(){
+
+ …
+ 
+ myImage.setQuality(OF_IMAGE_QUALITY_BEST);
+
+ …
+ 
+}
+```
 
 * If the enum is tightly tied to a particular class, declare the enum inside the class instead of repeating the class name in the enum name. The above could be more succinctly implemented as this:
+```cpp
+class ofImage{
+  
+  …
+  
+  enum QualityType{
+     QUALITY_BEST,
+     QUALITY_LOW
+  };
+  
+  void setQuality(QualityType qualityType);
 
-        class ofImage{
-          
-          …
-          
-          enum QualityType{
-             QUALITY_BEST,
-             QUALITY_LOW
-          };
-          
-          void setQuality(QualityType qualityType);
-        
-          …
-          
-        };
+  …
+  
+};
 
-        void testApp::setup(){
-        
-          …
-          
-          myImage.setQuality(ofImage::QUALITY_BEST);
-        
-          …
-          
-        }
-	
+void testApp::setup(){
+
+  …
+  
+  myImage.setQuality(ofImage::QUALITY_BEST);
+
+  …
+  
+}
+```
 
 ##Finally - Important Considerations For Contributing Code. 
 

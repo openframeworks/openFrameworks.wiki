@@ -75,7 +75,29 @@
          // Correct
         short counter;
         char itemDelimiter = '\t';
-* Classes NEVER start with an upper-case letter. This shouldn't be a problem as everything starts with an "of".
+
+### Class Naming
+Class names start with "of" unless within a namespace, in which case they begin with an upper-case letter
+        
+         // Wrong
+         class OFCoolClass {
+         ...
+
+         // Wrong
+         namespace of {
+         class flonger {
+         ...
+         of::flonger myFlonger;
+
+         // Correct
+         class ofCoolClass {
+         ...
+
+         // Correct
+         namespace of {
+         class Flonger {
+         ...
+         of::Flonger myFlonger;
 
 ###Whitespace
 * Use blank lines to group statements together where suited

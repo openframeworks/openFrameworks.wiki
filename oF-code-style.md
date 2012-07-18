@@ -87,7 +87,7 @@ char itemDelimiter = '\t';
 ```
 
 ### Class Naming
-Class names start with "of" unless within a namespace, in which case they begin with an upper-case letter
+OF Core class names start with "of" unless within a namespace, in which case they begin with an upper-case letter. Addon authors are encouraged to use the "ofx" prefix.
 ```cpp       
 // Wrong
 class OFCoolClass {

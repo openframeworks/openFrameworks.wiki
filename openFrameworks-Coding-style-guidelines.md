@@ -15,7 +15,7 @@ A detailed policy on how and when code compliance checks should happen will be o
 _Feedback regarding the performance/suitability of these tools is welcome!_
 ## Uncrustify
 [Uncrustify](http://uncrustify.sourceforge.net/) is a highly configurable, easily modifiable source code beautifier. It offers more options than AStyle, and is the basic tool for OF code formatting by means of a script users can run.
-A configuration file and associated information to use uncrustify can be found in `openFrameworks/scripts/dev/style´ _(only in the develop branch for now)_.
+A configuration file, formatting scripts, and associated information to use uncrustify can be found in [the scripts/dev/style folder](https://github.com/openframeworks/openFrameworks/tree/master/scripts/dev/style).
 ## AStyle
 [AStyle](http://astyle.sourceforge.net/) is an automatic tool for code formatting. It supports a wide variety of style ootb, but its controls are not very granular.
 ## XCode

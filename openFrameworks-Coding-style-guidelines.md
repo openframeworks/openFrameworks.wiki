@@ -14,18 +14,19 @@ A detailed policy on how and when code compliance checks should happen will be o
 
 _Feedback regarding the performance/suitability of these tools is welcome!_
 ## Uncrustify
-[Uncrustify](http://uncrustify.sourceforge.net/) is a highly configurable, easily modifiable source code beautifier. It offers more options than AStyle, and is the basic tool for OF code formatting by means of a script users can run.
+[Uncrustify](http://uncrustify.sourceforge.net/) is a highly configurable, easily modifiable source code beautifier. It offers more options than AStyle, and is **the basic tool for OF code formatting** by means of a script users can run.
 A configuration file, formatting scripts, and associated information to use uncrustify can be found in [the scripts/dev/style folder](https://github.com/openframeworks/openFrameworks/tree/master/scripts/dev/style).
-## AStyle
-[AStyle](http://astyle.sourceforge.net/) is an automatic tool for code formatting. It supports a wide variety of style ootb, but its controls are not very granular.
 ## XCode
-It seems XCode is worst off, only thing I could find is rudimentary AStyle support: http://eatmyrandom.blogspot.com/2011/03/xcode-astyle-part-2-for-xcode-4x.html
-## Code::Blocks
-There's an AStyle [http://wiki.codeblocks.org/index.php?title=Source_Code_Formatter_plugin](plugin) for code::blocks. 
+You could maybe use [Uncrustify Automator Services](https://github.com/tonyarnold/Xcode-4-Uncrustify-Automator-Services) to leverage the existing uncrustify config in XCode4. This is untested, though, please report back if try it out!
+There's also rudimentary AStyle support: http://eatmyrandom.blogspot.com/2011/03/xcode-astyle-part-2-for-xcode-4x.html
 ## Eclipse
 Eclipse has an automatic source formatter which can be configured in detail. An importable settings file detailing the OF style can be found [[here|OF-codestyle-Eclipse-Indigo.xml]]. It can fulfill most of the requirements of the code style specification, except for preprocessor indentation.
+## Code::Blocks
+There's an AStyle [http://wiki.codeblocks.org/index.php?title=Source_Code_Formatter_plugin](plugin) for code::blocks. 
 ## Visual Studio
 ???
+## AStyle
+[AStyle](http://astyle.sourceforge.net/) is an automatic tool for code formatting. It supports a wide variety of style ootb, but its controls are not very granular.
 
 # Other code styles
 

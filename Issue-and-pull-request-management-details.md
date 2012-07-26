@@ -27,6 +27,10 @@ Here's a detailed description of the labels' meanings:
 
 * **section-something** labels designate that issues belong to certain sections. The respective section leaders are the primary point of contact for those.
 
+* **project-generator** labels all issues relevant for the OF project generator (black)
+
+* **automation** marks issues connected to OF automation which makes development easier - release packaging, automated testing, build/continuous integration servers, etc. _While the project generator is also an automation mechanism, it is excluded here, and should be marked by its own label_ (dark grey)
+
 ### Milestones
 Where applicable, issues and PRs are also assigned to specific *release targets* with *Milestones* according to the [[Roadmap]] document and further considerations/common sense.
 

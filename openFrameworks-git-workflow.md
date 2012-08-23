@@ -17,7 +17,7 @@ A quick overview of the most important points (included oF-specific customizatio
 
 * `feature-*` and `bugfix-*` branches are branched off from current `openFrameworks/develop` by contributors. They only contain work on a certain feature or bug fix, respectively. They **don't** live in the openframeworks repository. Completed work is merged back into `openFrameworks/develop` from the newly created branch with a pull request.
 
-* Integrators, when possible, merge with the `--no-ff` option (or using the Merge button in the github web interface) to create a new commit even in fast-forward merges, to improve the information in the git history about the newly merged branch. After merging, confirm that any connected and solved issues are closed in the issue tracker.
+* Integrators, when possible, merge with the `--no-ff` option (or using the Merge button in the github web interface) to create a new commit even in fast-forward merges, to improve the information in the git history about the newly merged branch. **After merging, confirm that any connected and solved issues are closed in the issue tracker.**
 
 * `release-*` branches support preparation of a new production release. They allow for last-minute dotting of i’s and crossing t’s, and minor bug-fixing.
 
@@ -27,15 +27,24 @@ A quick overview of the most important points (included oF-specific customizatio
 ## How to contribute
 If you want to contribute to OF, you typically do the following:
 
+ * Normally, changes/bugs/features are discussed in an issue in the issue tracker before submitting a pull request (PR), so if there's no issue open, make one, putting your changes to the OF community for discussion.
+Check that nobody else is working on the same issue (i.e. no open PRs) to minimize duplicated work.
+
  * Make sure that the `develop` branch in your fork is in sync with `openFrameworks/develop`. **Branch off from current `develop`**, choosing a fitting name for the new branch (e.g. `feature-newEventModel`).
 
- * Work on your contribution in the new branch. **Test your changes** to make sure they work and fix the bug.
+ * Work on your contribution in the new branch. Remember one rule of git: **Commit early, commit often!** Otherwise, it is very difficult for others to review what you have done. All logically separate chunks in your work should go into a separate commit, that way each snippet can be checked more easily. 
 
- * If your work fixes a certain bug which is in the issue tracker, be sure to include `fixes #<issueNr>` or `closes #<issueNr>` in one of the (probably the final) _commit messages_. Then said issue will be auto-closed as soon as the commit is merged. Sadly, including this in the PR description alone does _NOT_ work.
+ * While working, [write well-formatted commit messages](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html).
+
+ * If your work fixes a certain bug which is in the issue tracker, be sure to include `fixes #<issueNr>` or `closes #<issueNr>` in one of the (probably the final) _commit messages_. Then [said issue will be auto-closed](https://github.com/blog/831-issues-2-0-the-next-generation) as soon as the commit is merged. Sadly, including this in the PR description alone does _NOT_ work.
+
+ * Make sure your code conforms to the [[OF code style guideline|openFrameworks Coding style guidelines]]. Non-syntax-changing, whitespace-only changes ( code style) should always be in a separate commit, otherwise it's more difficult to isolate who has changed what in the code history. Choose a commit message like "Format following code style". If you only touched a small portion of a file, try not to change all the file by just running the code style script. (This will not be much of a problem soon, when we have made all of OF conform to the code style)
 
  * When you commit your files and you find you can't do that without using `git add -f/--force`, this is because of the existing gitignore patterns. 
-Think about if those files really should be in the repo in the first place. Then, instead of force-adding files which really should be in the repo (i.e. incorrectly match a gitignore pattern), correct the gitignore pattern and commit normally, or at least ping the [github section leader](http://www.openframeworks.cc/about) about the necessary change so that he/she can take care of it.
+**Think about if those files really should be in the repo** in the first place. Then, instead of force-adding files which really should be in the repo (i.e. incorrectly match a gitignore pattern), correct the gitignore pattern and commit normally, or at least ping the [github section leader](http://www.openframeworks.cc/about) about the necessary change so that he/she can take care of it.
 The benefits of keeping the gitignore structure in sync with files in the repo is that falsely committed files and/or files which are to be falsely committed are more easily spotted.
+
+ * **Test your changes** to make sure they work and fix the bug.
 
  * When you're satisfied with your work, and there were commits on `openFrameworks/develop` in the meantime, merge `openframeworks/develop` into _your_ branch to ensure that your new work will apply cleanly onto `openFrameworks/develop`. 
 
@@ -43,10 +52,12 @@ The benefits of keeping the gitignore structure in sync with files in the repo i
 
  * Collaborate with the devs on successfully integrating your work. If more work is needed, or there are open question about our changes, this will be discussed in the comment section of the pull request.
 
+## General git resources:
+
 ### Format of commit messages:
 [This page](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html) contains some explanations about a good format for commit messages.
 
-## General git resources:
+### Git docs
 **If you have just discovered git**, or want to learn some tricks, there are a couple of resources you should look at (roughly in the order you should read them):
 
 [The github trial site](http://try.github.com/): Gives you a nice tour of git. Get your feet wet without even installing software!

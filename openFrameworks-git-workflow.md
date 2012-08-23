@@ -79,3 +79,6 @@ The benefits of keeping the gitignore structure in sync with files in the repo i
 If you ever have a question about how to do things in git, it is often best to enter your question on [Stack overflow](http://www.stackoverflow.com). Most probably someone there has had your problem before. For example, [How do I make git ignore mode changes?](http://stackoverflow.com/search?q=How+do+I+make+git+ignore+mode+changes)
 
 There is also a great amount of articles, wiki pages, tutorials and blog posts about git, for example [git for the lazy](http://spheredev.org/wiki/Git_for_the_lazy) or [Git Immersion](http://library.edgecase.com/git_immersion/index.html).
+
+### Tips and Tricks
+* When comparing/analysing code, it's sometimes desirable to ignore whitespace/code style changes. You can do this when using git by using the `-w` option when doing `git diff` or most other relevant git commands. On the Github web interface, all you have to do is append `?w=1` to any relevant URL, and whitespace changes are ignored.

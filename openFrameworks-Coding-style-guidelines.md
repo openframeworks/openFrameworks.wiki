@@ -21,6 +21,7 @@ You could maybe use [Uncrustify Automator Services](https://github.com/tonyarnol
 There's also rudimentary AStyle support: http://eatmyrandom.blogspot.com/2011/03/xcode-astyle-part-2-for-xcode-4x.html
 ## Eclipse
 Eclipse has an automatic source formatter which can be configured in detail. An importable settings file detailing the OF style can be found [[here|OF-codestyle-Eclipse-Indigo.xml]]. It can fulfill most of the requirements of the code style specification, except for preprocessor indentation.
+This config file makes sure that any new code you write already gets formatted correctly, and additionally you can select code portions and only format those by clicking Source->Format.
 ## Code::Blocks
 There's an AStyle [http://wiki.codeblocks.org/index.php?title=Source_Code_Formatter_plugin](plugin) for code::blocks. 
 ## Visual Studio

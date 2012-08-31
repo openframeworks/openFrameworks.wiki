@@ -82,3 +82,6 @@ There is also a great amount of articles, wiki pages, tutorials and blog posts a
 
 ### Tips and Tricks
 * When comparing/analysing code, it's sometimes desirable to ignore whitespace/code style changes. You can do this when using git by using the `-w` option when doing `git diff` or most other relevant git commands. On the Github web interface, all you have to do is append `?w=1` to any relevant URL, and whitespace changes are ignored.
+
+* When you want to make checks on a submitted PR, it's often necessary to pull it into your repo. A wuick way to do this is by fetching the PR's branch without adding a remote you'll probably only need once:
+`git checkout develop`, `git fetch git://github.com/<username>/openFrameworks.git <branchname>`. Then merge into develop: `git merge FETCH_HEAD`. `FETCH_HEAD` is a ref which is automatically created when fetching. Now you can test the version just like it would get merged if you hit the "Merge" button.

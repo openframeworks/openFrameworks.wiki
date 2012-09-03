@@ -50,7 +50,7 @@ The benefits of keeping the gitignore structure in sync with files in the repo i
 
  * Then, from the new branch, send a **pull request against `openFrameworks/develop` (_not_ `master`, which is the default setting)**. Describe the bug (e.g. by referring to an existing issue using the GH `#<issuenr>` syntax), and indicate if you have tested the changes, and any other relevant details.
 
- * Collaborate with the devs on successfully integrating your work. If more work is needed, or there are open question about our changes, this will be discussed in the comment section of the pull request.
+ * Collaborate with the devs on successfully integrating your work. If more work is needed, or there are open question about our changes, this will be discussed in the comment section of the pull request. If you need to add more commits to your PR, just commit to your PR branch and push it to your repo, and the PR will automatically get amended/updated.
 
 ## General git resources:
 

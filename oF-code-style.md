@@ -87,27 +87,16 @@ char itemDelimiter = '\t';
 ```
 
 ### Class Naming
-OF Core class names start with "of" unless within a namespace, in which case they begin with an upper-case letter. Addon authors are encouraged to use the "ofx" prefix.
+OF Core class names start with "of". eg ofTexture.  Addon authors are encouraged to use the "ofx" prefix.
 ```cpp       
 // Wrong
 class OFCoolClass {
 ...
 
-// Wrong
-namespace of {
-class flonger {
-...
-of::flonger myFlonger;
-
 // Correct
 class ofCoolClass {
 ...
 
-// Correct
-namespace of {
-class Flonger {
-...
-of::Flonger myFlonger;
 ```
 
 ###Whitespace

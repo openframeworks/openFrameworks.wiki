@@ -1,4 +1,4 @@
-Suggested values: __(X)__=14, __(M)__=3 and __(N)__=14
+Suggested values: __(X)__=14, __(N)__=3 and __(M)__=14
 
 0. Someone submits a change for discussion:
   1. For small but clear changes, an issue is opened on GitHub describing the bug or feature.

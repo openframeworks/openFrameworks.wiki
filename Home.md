@@ -22,3 +22,7 @@ _These link to the github.com/openframeworks/ofsite wiki_
 ### Miscellaneous
 
 Some temporary pages are the [[Old Wiki Analysis]], the [[WWDC Detroit Syllabus Ideas]], and [[Tutorials, Examples and Documentation]].
+
+### Dev notes
+
+* [[Sound programming guide]]

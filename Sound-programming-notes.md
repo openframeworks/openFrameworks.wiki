@@ -22,4 +22,7 @@
 
 * implement FIFO in ofSoundStream so that audioOut can run on the main thread
 
+#### ofSoundFile
+
+* test streaming on iOS/OSX
 

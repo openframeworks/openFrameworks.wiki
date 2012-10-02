@@ -1,4 +1,4 @@
-# Notes
+# Subclassing
 
 ### subclassing ofBaseSoundStream
 

@@ -17,6 +17,9 @@
 
 * move ofMixer instance out of ofBasicSoundPlayer, make singleton _damian wip_
 * deal with singleton/root ofSoundStream instance: need some way of selecting the output at startup _damian wip_
+
+#### ofSoundStream
+
 * implement FIFO in ofSoundStream so that audioOut can run on the main thread
 
 

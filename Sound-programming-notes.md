@@ -2,6 +2,8 @@
 
 * ofSoundStream's isSetup() calls getNumInputChannels() and getNumOutputChannels() to determine if the system is setup or not. Make sure your subclass returns 0 for these immediately after construction.
 
+## subclassing ofBaseSoundOut
+
 ## ofSoundMixer
 
 * move instance out of ofBasicSoundPlayer, make singleton

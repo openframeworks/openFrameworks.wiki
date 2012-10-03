@@ -2,26 +2,54 @@
 
 #### subclassing ofBaseSoundStream
 
-* ofSoundStream's isSetup() calls getNumInputChannels() and getNumOutputChannels() to determine if the system is setup or not. Make sure your subclass returns 0 for these immediately after construction.
+* ofSoundStream's isSetup() calls getNumInputChannels() and getNumOutputChannels() to determine if the streaming system is setup or not. Make sure your subclass returns 0 for these immediately after construction.
 
 #### subclassing ofBaseSoundOutput/ implementing audioOut
 
-* Wait for the call to ofBaseSoundOutput::audioConnect() before setting up your internal buffers. Ensure you can cleanly tear down and setup again if audioConnect() is called twice with different settings.
-* Until we have an internal FIFO on the ofSoundStream, AudioOut is called on the sound card's timer thread, __not__ the main thread. Make sure your audioOut is threadsafe but DON'T do this by using standard mutexes etc. Don't block! Don't do file I/O! If you need to do a lot of work, do it in a different thread that writes to a lock-free FIFO and read from this FIFO in audioOut. See [Ross Bencina's guide](http://www.rossbencina.com/code/lockfree) for tips. 
-* audioOut()'s `float* output` comes pre-cleared: audioOut does not need to set to 0 if it doesn't render anything
+* Wait for the call to `buffersChanged()` before setting up your internal buffers. Ensure you can cleanly tear down and setup again if `buffersChanged()` is called twice with different settings.
+* Until we have an internal FIFO on the ofSoundStream, `audioOut` is called on the sound card's timer thread, __not__ the main thread. Make sure your audioOut is threadsafe but try not to do things that might block for a long time, like file I/O. If you need to do a lot of work, do it in a different thread that writes to a lock-free FIFO and read from this FIFO in audioOut. See [Ross Bencina's guide](http://www.rossbencina.com/code/lockfree) for tips. 
+* `audioOut()`'s `float* output` comes pre-cleared: `audioOut` does not need to set to 0 if it doesn't render anything
 
 
 ## Todo
 
+#### Testing
+
+_damian_ is developing on OSX
+* test iOS
+* test Linux
+* test Windows
+* test Android
+
 #### ofSoundMixer
 
-* ✓ move ofMixer instance out of ofBasicSoundPlayer, make singleton _damian_
-* deal with singleton/root ofSoundStream instance: need some way of selecting the output at startup _damian wip_
+* ✓ move ofMixer instance out of ofBasicSoundPlayer, make singleton
+* _damian wip_ deal with singleton/root ofSoundStream instance: need some way of selecting the output at startup
+
+#### ofBaseSoundStream, ofBaseSoundOutput subclasses
+
+* implement buffersChanged() method (called when buffer sizes changed, before audioOut is called: subclasses should overload this if they have an internal buffer that needs to be allocated to match the buffer size in audioOut()) _damian wip_
+* migrate all subclasses to use audioOut( ofSoundBuffer& buffer ) instead of audioOut( float*, int, int )
+* change all testApp (examples, templates, ...) to use audioOut( ofSoundBuffer& buffer )
+* refactor bufferSize->numFrames, nChannels->nChannelsPerFrame _damian wip_
 
 #### ofSoundStream
 
-* implement FIFO in ofSoundStream so that audioOut can run on the main thread
+* implement FIFO in ofSoundStream, default to calling audioOut on the main thread (increasing latency but making audio more robust and avoiding thread-safety issues)
+* allow users to switch audioOut calls from main thread to their own thread (for low-latency applications)
+
+#### ofSoundBuffer
+
+* refactor bufferSize->numFrames
+* inspection methods? ofSoundBuffer::drawSpectrum()?
+* FFT methods
 
 #### ofSoundFile
 
-* test streaming on iOS/OSX
+* test libaudiodecoder streaming on iOS/OSX
+* build libaudiodecoder on Windows, test
+
+#### ofVideoPlayer
+
+* optionally route audio from ofVideoPlayer through the system ofMixer
+

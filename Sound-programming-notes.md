@@ -62,3 +62,7 @@ _damian_ is developing on OSX
 #### ofVideoPlayer
 
 * optionally route audio from ofVideoPlayer through the system ofMixer
+
+#### ofBasicSoundPlayer 
+
+* allow audio output to be sent to a custom (non-system) ofSoundMixer instance

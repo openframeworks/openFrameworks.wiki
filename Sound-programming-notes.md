@@ -28,10 +28,10 @@ _damian_ is developing on OSX
 
 #### ofBaseSoundStream, ofBaseSoundOutput subclasses
 
-* implement buffersChanged() method (called when buffer sizes changed, before audioOut is called: subclasses should overload this if they have an internal buffer that needs to be allocated to match the buffer size in audioOut()) _damian wip_
+* _damian wip_ implement buffersChanged() method (called when buffer sizes changed, before audioOut is called: subclasses should overload this if they have an internal buffer that needs to be allocated to match the buffer size in audioOut()) 
 * migrate all subclasses to use audioOut( ofSoundBuffer& buffer ) instead of audioOut( float*, int, int )
 * change all testApp (examples, templates, ...) to use audioOut( ofSoundBuffer& buffer )
-* refactor bufferSize->numFrames, nChannels->nChannelsPerFrame _damian wip_
+* _damian wip_ refactor bufferSize->numFrames, nChannels->nChannelsPerFrame 
 
 #### ofSoundStream
 
@@ -52,4 +52,3 @@ _damian_ is developing on OSX
 #### ofVideoPlayer
 
 * optionally route audio from ofVideoPlayer through the system ofMixer
-

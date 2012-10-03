@@ -76,4 +76,4 @@ _damian_ is developing on OSX
 #### platform-specific
 
 * iphone sound player: read-back actual value of nFramesPerBuffer after setting it. ref (http://stackoverflow.com/questions/4863330/adjust-the-length-of-an-audiounit-buffer)
-* 
+* android sound player: refactor bufferSize->nFramesPerBuffer

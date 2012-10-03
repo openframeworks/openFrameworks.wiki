@@ -23,8 +23,8 @@ _damian_ is developing on OSX
 
 #### ofSoundMixer
 
-* ✓ move ofMixer instance out of ofBasicSoundPlayer, make singleton
-* _damian wip_ deal with singleton/root ofSoundStream instance: need some way of selecting the output at startup
+* ✓ _damian_ move ofMixer instance out of ofBasicSoundPlayer, make singleton
+* ✓ _damian_ deal with singleton/root ofSoundStream instance: need some way of selecting the output at startup
 
 #### ofBaseSoundStream, ofBaseSoundOutput subclasses
 

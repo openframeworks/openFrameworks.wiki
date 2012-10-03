@@ -74,7 +74,7 @@ _damian_ is developing on OSX
 #### ofBasicSoundPlayer 
 
 * allow audio output to be sent to a custom (non-system) ofSoundMixer instance
-    - issue: not a good idea for ofBaseSoundOutput instances to know which mixer they're on (what's the mixer scope?). so, better would be (user code): `oldMixer->removeOutput(myPlayer); newMixer->addOutput(myPlayer);`. but, ofSoundPlayer is not a subclass of ofBaseSoundOutput, only ofBasicSoundPlayer is. But, (eg) ofFmodSoundPlayer cannot inherit from ofBaseSoundOutput. Halp?
+    - issue: for ofBaseSoundOutput instances to know which mixer they're on, we'd need a doubly-linked structure (mixer->baseSoundOutput, baseSoundOutput->mixer and related connection/disconnection methods), this would allow `myPlayer.setMixer(newMixer)` and myPlayer would automatically disconnect from oldMixer. otherwise we're forced to do `oldMixer->removeOutput(myPlayer); newMixer->addOutput(myPlayer);`. But, ofSoundPlayer is not a subclass of ofBaseSoundOutput, only ofBasicSoundPlayer is. But, (eg) ofFmodSoundPlayer cannot inherit from ofBaseSoundOutput. Halp?
     - ref: https://github.com/damiannz/openFrameworks/commit/28b436962435337e12638c8c56fac81c2cee5fbb#commitcomment-1941021
 
 #### platform-specific

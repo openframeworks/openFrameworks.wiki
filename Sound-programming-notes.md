@@ -42,7 +42,7 @@ _damian_ is developing on OSX
 
 #### ofSoundStream
 
-* implement FIFO in ofSoundStream, default to calling audioOut on the main thread (increasing latency but making audio more robust and avoiding thread-safety issues)
+* implement FIFO in ofSoundStream, default to calling audioOut on the main thread (increasing latency but making audio more robust and avoiding thread-safety issues) ref (https://github.com/mohamed/lock-free-fifo)
     - you mean for calling audioOut/audioIn? seems weird sound always run in it's own thread, if the opengl thread takes slightly long to run you'll get buffer underuns really easy
         * (damian) right, the problem is there are thread safety issues, for example you can't just add/remove channels to a mixer without locking, and locking can potentially also cause underruns. also naive downstream users of the ofSoundStream api could very easily create weird audio artefacts or crashes if they for example resize or resample a buffer while it's being played.
 * allow users to switch audioOut calls from main thread to their own thread (for low-latency applications)
@@ -72,3 +72,8 @@ _damian_ is developing on OSX
 #### ofBasicSoundPlayer 
 
 * allow audio output to be sent to a custom (non-system) ofSoundMixer instance
+
+#### platform-specific
+
+* iphone sound player: read-back actual value of nFramesPerBuffer after setting it. ref (http://stackoverflow.com/questions/4863330/adjust-the-length-of-an-audiounit-buffer)
+* 

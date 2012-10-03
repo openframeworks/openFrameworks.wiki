@@ -56,7 +56,7 @@ _damian_ is developing on OSX
 
 #### ofSoundBuffer
 
-* refactor bufferSize->numFrames
+* ✓ _damian_ refactor bufferSize->nFrames
 * inspection methods? ofSoundBuffer::drawSpectrum()?
    - seems too much to me
 * FFT methods

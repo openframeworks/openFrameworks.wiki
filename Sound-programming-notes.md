@@ -26,6 +26,8 @@ _damian_ is developing on OSX
 * ✓ _damian_ move ofMixer instance out of ofBasicSoundPlayer, make singleton
 * ✓ _damian_ deal with singleton/root ofSoundStream instance: need some way of selecting the output at startup
 
+   -(arturo) i would try to avoid singletons they give lots of headaches, instead every ofSoundStream should create it's own mixer then you can chain other mixers if needed. that way you can add more than one out to a soundstream transparently and it'll add them to it's internal mixer
+
 #### ofBaseSoundStream, ofBaseSoundOutput subclasses
 
 * _damian wip_ implement buffersChanged() method (called when buffer sizes changed, before audioOut is called: subclasses should overload this if they have an internal buffer that needs to be allocated to match the buffer size in audioOut()) 

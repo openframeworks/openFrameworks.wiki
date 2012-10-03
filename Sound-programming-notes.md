@@ -32,20 +32,25 @@ _damian_ is developing on OSX
 
 * _damian wip_ implement buffersChanged() method (called when buffer sizes changed, before audioOut is called: subclasses should overload this if they have an internal buffer that needs to be allocated to match the buffer size in audioOut()) 
 * migrate all subclasses to use audioOut( ofSoundBuffer& buffer ) instead of audioOut( float*, int, int )
+    - this might need tickCount as an additional parameter, it could even be in the sound buffer as something that only soundstream can set (friend?) and others can read
 * change all testApp (examples, templates, ...) to use audioOut( ofSoundBuffer& buffer )
 * _damian wip_ refactor bufferSize->numFrames, nChannels->nChannelsPerFrame 
 
 #### ofSoundStream
 
 * implement FIFO in ofSoundStream, default to calling audioOut on the main thread (increasing latency but making audio more robust and avoiding thread-safety issues)
+    - you mean for calling audioOut/audioIn? seems weird sound always run in it's own thread, if the opengl thread takes slightly long to run you'll get buffer underuns really easy
 * allow users to switch audioOut calls from main thread to their own thread (for low-latency applications)
 * allow separate input and output device IDs
+     - this is already there creating 2 soundstreams but i think the default should be the same device, if you want to do something where you get the input process it and output it having separate devices can be a headache that's why rtaudio or portaudio open in and out in the same call
 
 #### ofSoundBuffer
 
 * refactor bufferSize->numFrames
 * inspection methods? ofSoundBuffer::drawSpectrum()?
+   - seems too much to me
 * FFT methods
+   - there's fft implementation using kiss in ofOpenALSoundPlayer we should refactor it
 
 #### ofSoundFile
 

@@ -37,6 +37,7 @@ _damian_ is developing on OSX
 
 * implement FIFO in ofSoundStream, default to calling audioOut on the main thread (increasing latency but making audio more robust and avoiding thread-safety issues)
 * allow users to switch audioOut calls from main thread to their own thread (for low-latency applications)
+* allow separate input and output device IDs
 
 #### ofSoundBuffer
 

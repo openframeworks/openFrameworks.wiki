@@ -13,6 +13,8 @@
 
 ## Todo
 
+✓ = done
+
 #### Testing
 
 _damian_ is developing on OSX
@@ -38,7 +40,7 @@ _damian_ is developing on OSX
 * migrate all subclasses to use audioOut( ofSoundBuffer& buffer ) instead of audioOut( float*, int, int )
     - this might need tickCount as an additional parameter, it could even be in the sound buffer as something that only soundstream can set (friend?) and others can read
 * change all testApp (examples, templates, ...) to use audioOut( ofSoundBuffer& buffer )
-* _damian wip_ refactor bufferSize->numFrames, nChannels->nChannelsPerFrame 
+* ✓ _damian_ refactor bufferSize->numFrames, nChannels->nChannelsPerFrame 
 
 #### ofSoundStream
 

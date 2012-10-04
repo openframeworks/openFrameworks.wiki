@@ -62,6 +62,7 @@ _damian_ is developing on OSX
    - seems too much to me
 * FFT methods
    - there's fft implementation using kiss in ofOpenALSoundPlayer we should refactor it
+* ability to lock a buffer's size and format parameters? eg for audioOut() where we don't want subclasses resizing the buffer or changing channel count
 
 #### ofSoundFile
 

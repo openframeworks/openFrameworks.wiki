@@ -25,4 +25,4 @@ Some temporary pages are the [[Old Wiki Analysis]], the [[WWDC Detroit Syllabus 
 
 ### Dev notes
 
-* [[Sound programming guide]]
+* [[Sound programming notes]]

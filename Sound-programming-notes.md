@@ -4,7 +4,7 @@
 
 * ofSoundStream's isSetup() calls getNumInputChannels() and getNumOutputChannels() to determine if the streaming system is setup or not. Make sure your subclass returns 0 for these immediately after construction.
 * Always call audioIn/audioOut(ofSoundBuffer), not the other audioIn/audioOut methods. 
-    - Call `applySoundStreamOriginInfo()` with the input and output buffers before calling audioIn/audioOut.
+    - Call `ofBaseSoundStream::applySoundStreamOriginInfo()` with the input and output buffers before calling audioIn/audioOut.
     - Clear the output buffer before calling audioOut.
 * Set tickCount to 0 on setup and increment once per callback call.
 

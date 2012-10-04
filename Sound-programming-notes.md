@@ -3,6 +3,7 @@
 #### subclassing ofBaseSoundStream
 
 * ofSoundStream's isSetup() calls getNumInputChannels() and getNumOutputChannels() to determine if the streaming system is setup or not. Make sure your subclass returns 0 for these immediately after construction.
+* A lot of automatic initialisation has been added to various things, and the order of initialisation is now more flexible. This could result in repeated calls to your `close()` and `setup()` methods than in older versions of oF. Make sure you can cleanly tear everything down on `close()` and set it all up again immediately afterwards on setup(). If you can't do this be VERY NOISY about it in the logs: lots of `ofLogError()` methods or even an assertion or two, just to let the developer know they should be more careful. For an end-user there's nothing worse than no sound output and no log messages, simply because one function was called after another one.
 * Always call audioIn/audioOut(ofSoundBuffer), not the other audioIn/audioOut methods. 
     - Call `ofBaseSoundStream::applySoundStreamOriginInfo()` with the input and output buffers before calling audioIn/audioOut.
     - Clear the output buffer before calling audioOut.

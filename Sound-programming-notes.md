@@ -1,4 +1,4 @@
-## Terms
+## Terminology
 
 * _bufferSize_ is now usually[1] called __numFrames__ or __nFrames__. when writing code be very aware of the difference between _frames_ and _samples_. There's a short explanation of the difference at the top of ofSoundBuffer.h. Whenever you're talking about the size or length of a chunk of audio, be explicit somehow whether you're talking about _frames_ or _samples_. Check the internals of the ofSoundBuffer class for examples. 
     - [1] on ofBaseSoundStream it's called numFramesPerBuffer.

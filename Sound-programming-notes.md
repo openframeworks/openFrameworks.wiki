@@ -1,6 +1,6 @@
 ## Terms
 
-* _bufferSize_ is now usually[1] called __numFrames__ or __nFrames__. when writing code be very aware of the difference between _frames_ and _samples_. ofSoundBuffer.h explains the difference between _samples_ and _frames_.
+* _bufferSize_ is now usually[1] called __numFrames__ or __nFrames__. when writing code be very aware of the difference between _frames_ and _samples_. there's a short explanation of the difference at the top of ofSoundBuffer.h.
     - [1] on ofBaseSoundStream it's called numFramesPerBuffer.
 
 ## Subclassing

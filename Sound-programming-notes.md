@@ -38,7 +38,7 @@ _damian_ is developing on OSX
 #### ofBaseSoundStream, ofBaseSoundOutput subclasses
 
 * ✓ _damian_ implement buffersChanged() method (called when buffer sizes changed, before audioOut is called: subclasses should overload this if they have an internal buffer that needs to be allocated to match the buffer size in audioOut()) 
-* migrate all subclasses to use audioOut( ofSoundBuffer& buffer ) instead of audioOut( float*, int, int )
+* _damian wip_ migrate all subclasses to use audioOut( ofSoundBuffer& buffer ) instead of audioOut( float*, int, int )
     - this might need tickCount as an additional parameter, it could even be in the sound buffer as something that only soundstream can set (friend?) and others can read
 * change all testApp (examples, templates, ...) to use audioOut( ofSoundBuffer& buffer )
 * ✓ _damian_ refactor bufferSize->nFrames 

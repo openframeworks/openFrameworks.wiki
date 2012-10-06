@@ -10,7 +10,7 @@ At the moment in the code we have an ofMixer that accepts multiple sources, an o
 
 We have the following requirements:
 
-1. We want to be change the output of the ofSoundPlayer so that it passes through the ofSoundDelay.
+1. We want to be able to change the output of the ofSoundPlayer so that it passes through the ofSoundDelay.
 2. We want to be able to achieve (1) by calling a function on the ofSoundPlayer.
 
 Note in the diagram above, the ofSoundPlayer does not have a pointer to the ofMixer, therefore we can immediately say that (2) is impossible. As was pointed out [here](https://github.com/damiannz/openFrameworks/commit/28b436962435337e12638c8c56fac81c2cee5fbb#commitcomment-1943391), to allow (2) we need a doubly linked structure: the ofMixer needs a pointer to the ofSoundPlayer and the ofSoundPlayer needs a pointer to the ofMixer.

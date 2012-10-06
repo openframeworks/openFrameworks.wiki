@@ -21,6 +21,9 @@
 * Until we have an internal FIFO on the ofSoundStream, `audioOut` is called on the sound card's timer thread, __not__ the main thread. Make sure your audioOut is threadsafe but try not to do things that might block for a long time, like file I/O. If you need to do a lot of work, do it in a different thread that writes to a lock-free FIFO and read from this FIFO in audioOut. See [Ross Bencina's guide](http://www.rossbencina.com/code/lockfree) for tips. 
 * `audioOut()`'s `float* output` comes pre-cleared: `audioOut` does not need to set to 0 if it doesn't render anything
 
+## Design
+
+* [[Sound programming design]]
 
 ## Todo
 

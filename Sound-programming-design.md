@@ -23,7 +23,7 @@ Here's my proposal for dealing with both of these problems:
 
 ![proposal-classes](http://i1304.photobucket.com/albums/s530/damian0815/proposal-classes_zpsa2468b6e.jpg)
 
-We have added a base class `ofSoundSink` which holds an array of pointers to sound sources. (A class should subclass `ofSoundSink` when it intends to get sound data from another object using `audioOut()`). To achieve (2) above we added a couple of features to `ofBaseSoundOutput` so that it now holds an array of pointers back to the `ofSoundSink` instance. We have also renamed `ofBaseSoundOutput` to `ofBaseSoundSource` to better match the `ofSoundSink` name.
+We have added a base class `ofSoundSink` which holds an array of pointers to sound sources. (A class should subclass `ofSoundSink` when it intends to get sound data from another object using `audioOut()`). To achieve (2) above we added a couple of features to `ofBaseSoundOutput` so that it now holds an array of pointers back to `ofSoundSink` instance. We have also renamed `ofBaseSoundOutput` to `ofBaseSoundSource` to better match the `ofSoundSink` name. Now all of the classes that inherit from `ofBaseSoundSource` get a `sinks` array, and all of the classes that inherit from `ofBaseSoundSink` get a `sources` array.
 
 With this structure, here's what our original scenario above looks like:
 

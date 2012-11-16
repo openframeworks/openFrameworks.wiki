@@ -27,9 +27,9 @@ Add the changelog in `OF/changes.txt`, commit to `develop`. _(Christoph: I have 
 
 * Push `master` and `develop` to the OF repo, using the `--tags` option to also push the tag you just created.
 
-* Generate the packages _(Arturo - can we have a non-ssh way to do this?)_ 
+* **Site:** Generate the packages _(Arturo - can we have a non-ssh way to do this?)_ 
 
-* Change the version number of the current release on the OF Site at: https://github.com/openframeworks/ofSite/blob/master/_version.py
+* **Site:** Change the version number of the current release on the OF Site at: https://github.com/openframeworks/ofSite/blob/master/_version.py
 
 * Write an announcement mail to the developer mailing list, listing the version number, release commit and date, relevant changes.
 

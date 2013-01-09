@@ -26,3 +26,4 @@ Some temporary pages are the [[Old Wiki Analysis]], the [[WWDC Detroit Syllabus 
 ### Dev notes
 
 * [[Sound programming notes]]
+* [[Moving binaries out of the repo]]

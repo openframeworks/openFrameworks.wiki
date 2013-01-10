@@ -121,7 +121,7 @@ Write some scripts/stuff for git to work with and locally cache externally hoste
 Leverage git magic (clean/smudge filters, binary gitattributes,etc) to
 accomplish something like git-annex and git-media do (this was kinda where those two came from)
 
-[zsync](http://zsync.moria.org.uk/) could be a useful tool - like rsync over http, focused on distributing one file to many users, no server-side process necessary. Maybe if we go artifact-repo, then host binaries in ofSite, pull with zsync?
+[zsync](http://zsync.moria.org.uk/) could be a useful tool - like rsync over http, focused on distributing one file to many users, no server-side process necessary. Maybe if we go artifact-repo, then host binaries in ofSite, pull with zsync? sources are ~250KB
 
 #### +
 * could maybe be kept as a script-only solution using only git, so no

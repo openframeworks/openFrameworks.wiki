@@ -10,7 +10,7 @@ and *on a checkout users also have to pull all those old binary files down, too*
 * [http://naleid.com/blog/2012/01/17/finding-and-purging-big-files-from-git-history/]()
 * Investigate more artifact repositories than Maven
 
-# General impact
+# General repercussions
 * Now that github closed down the Downloads button, we'd have to host binaries ourselves (with costs and uptime/maintenance concerns). 
 * people would need internet to get OF to run. This basically moves OF away from the DVCS way, into a centralised structure. Also, it's probably not a good idea at workshops. Local cache/downloadable binary-zip-to-go would avoid this problem.
 * the problem with any git-external solution is that all our users would have to use/install it too, but maybe one of those is suitable for us, and easily integrable.

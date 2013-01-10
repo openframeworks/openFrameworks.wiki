@@ -109,16 +109,19 @@ one we can put on our own server(s).
 
 #### ~
 * maybe too "enterprise-y"
+* maybe zsync (see below) could be useful here
 
 ### Maven
 * XML file for metadata
 * IDE plugins probably available
 * Integrates into build process? make?
 
-## go more bare-metal with git
+## write ourselves, go more bare-metal with git
 Write some scripts/stuff for git to work with and locally cache externally hosted binaries.
 Leverage git magic (clean/smudge filters, binary gitattributes,etc) to
 accomplish something like git-annex and git-media do (this was kinda where those two came from)
+
+[zsync](http://zsync.moria.org.uk/) could be a useful tool - like rsync over http, focused on distributing one file to many users, no server-side process necessary. Maybe if we go artifact-repo, then host binaries in ofSite, pull with zsync?
 
 #### +
 * could maybe be kept as a script-only solution using only git, so no

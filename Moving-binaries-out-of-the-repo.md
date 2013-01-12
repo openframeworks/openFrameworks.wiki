@@ -176,7 +176,24 @@ the better option.
 * kyle: make a branch without root (i.e. without common history), git filter-branch it, then remove old develop and master
 * this is probably `git checkout --orphan` (see [http://stackoverflow.com/questions/6900103/why-cant-i-push-from-a-shallow-clone]())
 * maybe useful: `git replace`
-* Apparently git-annex can do this: [http://git-annex.branchable.com/tips/How_to_retroactively_annex_a_file_already_in_a_git_repo/]]: `git filter-branch --tree-filter 'for FILE in *.lib *.a *.dll;do if [ -f "$FILE" ] && [ ! -L "$FILE" ];then git rm --cached "$FILE";git annex add "$FILE";ln -sf `readlink "$FILE"|sed -e "s:^../../::"` "$FILE";fi;done' --tag-name-filter cat -- --all`
+
+### Strip out with git-annex 
+Apparently git-annex can do this: [http://git-annex.branchable.com/tips/How_to_retroactively_annex_a_file_already_in_a_git_repo/]]: `git filter-branch --tree-filter 'for FILE in file1 file2 file3;do if [ -f "$FILE" ] && [ ! -L "$FILE" ];then git rm --cached "$FILE";git annex add "$FILE";ln -sf `readlink "$FILE"|sed -e "s:^../../::"` "$FILE";fi;done' --tag-name-filter cat -- --all`
+
+Not as easy as it sounds, though. 
+First you have to enumerate all the commits in the repo with `git rev-list` (~5400). 
+Then use `git show` to find all the libraries (.dll, .a, .lib)in those commit points. That's about 655 unique binary library locations. 
+All that takes a couple of minutes. I (bilderbuchi) got a script.
+
+Then you feed those library paths into the above command, and sit back. Basically it rewrites all the history, touching every commit, and replacing libraries by symlinks to libraries in a git-annex folder. 
+On my dual-core,spinning-disk laptop, after about 1hr runtime I was through 435/5400 revisions, with about 400MB in that storage folder.
+
+Then it tails off, presumably cause the number of libraries becomes larger. 
+After around 40hrs runtime I had only reached 2000/5600 commits, and gave up. 
+Most of the time is apparently spent re-writing the git history for every commit, less on the annex part.
+
+Probably a more powerful (single-core performance) computer with an SSD could make a substantial difference. 
+Also, not all is clear yet, I currently have more objects in my storage folder than I expected.
 
 --------------------------------------------
 ## Comments

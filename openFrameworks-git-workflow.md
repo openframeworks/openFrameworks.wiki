@@ -85,3 +85,5 @@ There is also a great amount of articles, wiki pages, tutorials and blog posts a
 
 * When you want to make tests on a submitted PR, it's often necessary to pull it into your repo. A quick way to do this is by fetching the PR's branch without adding a remote you'll probably only need once:
 `git checkout develop`, `git fetch git://github.com/<username>/openFrameworks.git <branchname>`. Then merge into develop: `git merge FETCH_HEAD`. `FETCH_HEAD` is a ref which is automatically created when fetching. Now you can test the version just like it would get merged if you hit the "Merge" button.
+
+* Another way to quickly check out *pull requests* is `git fetch upstream pull/7324/head:pr-7324`, where `upstream` is the OF repo remote, `pull/7324/head` is the remote pull request, and `pr-7324` is the local pull-request branch.

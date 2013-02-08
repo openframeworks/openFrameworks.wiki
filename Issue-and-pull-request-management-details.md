@@ -33,6 +33,8 @@ Here's a detailed description of the labels' meanings:
 
 ### Milestones
 Where applicable, issues and PRs are also assigned to specific *release targets* with *Milestones* according to the [[Roadmap]] document and further considerations/common sense.
+Assigning an issue/PR to a release milestone does _not_ mean that the issue can't be fixed/merged before that release, but that the _release_ should not happen until all its assigned issues have been solved.
+With limited developer resources this often means, though, that development effort should _typically_ concentrate on the issues assigned to the next milestone.
 
 ### Issue tracker website
 It is possible to *refine the issue list* on github by clicking on the labels on the left hand side to show only issues having a certain set of labels. This is also reflected in the URL, so it's easy to automate if you want.

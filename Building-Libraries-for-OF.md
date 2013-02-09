@@ -21,6 +21,7 @@ Also load of opencv for ios tips here: http://computer-vision-talks.com/tag/open
 12. (OS X only) There is a conflict in `imgproc.hpp` where "check" is defined as a macro by OS X. Add the line `#undef check` to the top of `imgproc.hpp` to fix this.
 13. Build the libraries.
 14. (Optional) Use some crazy tricks to bundle them into a single library... more on that another time.
+
 **NOTES for MINGW:** 
 - disable SSE / SSE 2
 - uncheck precompiled headers

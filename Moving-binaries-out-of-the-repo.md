@@ -205,7 +205,7 @@ A quick preliminary analysis with git-fat shows the following:
 * Tearing out all library files above 1M in size, over the whole repo history (process described in the Readme!) results in 
    - slimmmed_OF: 329M (without stripped library files)
    - git-fat-storage: 2,1G (which contains all the libraries)
-   - slimmed-OF_pulled: <to be done> (after pulling libraries of current commit) 
+   - slimmed-OF_pulled: 800MB without `.git/fat` which contains the binary objects (after pulling libraries of current commit) 
 
 This was all a pretty quick job, so treat the results with caution.
 

@@ -11,10 +11,11 @@ and *on a checkout users also have to pull all those old binary files down, too*
 * Investigate more artifact repositories than Maven
 * Investigate [git-fat](https://github.com/jedbrown/git-fat) - similar but less feature-complete than `git-annex`, but on ~500 lines of Python and apparently simple to use. Maybe this can be used/adapted...
 
-# General repercussions
+# General notes
 * Now that github closed down the Downloads button, we'd have to host binaries ourselves (with costs and uptime/maintenance concerns). 
 * people would need internet to get OF to run. This basically moves OF away from the DVCS way, into a centralised structure. Also, it's probably not a good idea at workshops. Local cache/downloadable binary-zip-to-go would avoid this problem.
 * the problem with any git-external solution is that all our users would have to use/install it too, but maybe one of those is suitable for us, and easily integrable.
+* *Space savings*: See section for git-fat below
 
 # Approaches under consideration 
 
@@ -197,6 +198,16 @@ Most of the time is apparently spent re-writing the git history for every commit
 
 Probably a more powerful (single-core performance) computer with an SSD could make a substantial difference. 
 Also, not all is clear yet, I currently have more objects in my storage folder than I expected.
+
+### Strip out with git-fat 
+A quick preliminary analysis with git-fat shows the following:
+* Base OF (freshly cloned) size (using `du -hs`): 1,4G
+* Tearing out all library files above 1M in size, over the whole repo history (process described in the Readme!) results in 
+   - slimmmed_OF: 329M (without stripped library files)
+   - git-fat-storage: 2,1G (which contains all the libraries)
+   - slimmed-OF_pulled: <to be done> (after pulling libraries of current commit) 
+
+This was all a pretty quick job, so treat the results with caution.
 
 --------------------------------------------
 ## Comments

@@ -134,7 +134,7 @@ already exists than writing our own tool.
 ## some other, yet unidentified solution. 
 Apparently there has been talk on the git mailing list to build some mechanism for handling the present problem: [http://git.661346.n2.nabble.com/Fwd-Git-and-Large-Binaries-A-Proposed-Solution-td5948908.html](), [https://github.com/peff/git/wiki/SoC-2012-Ideas]()
 
-I'm currently trying to reach the git devs about this.
+I'm currently trying to reach the git devs about this. (Update: Never got a response)
 
 #### +
 * This would be the best solution

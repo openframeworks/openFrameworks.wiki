@@ -148,7 +148,7 @@ I'm currently trying to reach the git devs about this. (Update: Never got a resp
 * AFAIK, no significant work on this has been done, so any feature would take a long time until it trickles down to everyone (i.e. Github, OF-devs, OF-users)
 
 #### Binary files we should ignore
-`*.a`, `*.lib`, `*.dll`
+`*.a`, `*.lib`, `*.dll`, `*.so*`
 
 --------------------------------------------
 # Possible approaches to cleaning binaries out of git

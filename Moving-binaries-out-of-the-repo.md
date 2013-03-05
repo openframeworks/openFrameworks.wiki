@@ -9,6 +9,7 @@ and *on a checkout users also have to pull all those old binary files down, too*
 * git clean/smudge filters?
 * [http://naleid.com/blog/2012/01/17/finding-and-purging-big-files-from-git-history/]()
 * Investigate more artifact repositories than Maven
+* Investigate [git-fat](https://github.com/jedbrown/git-fat) - similar but less feature-complete than `git-annex`, but on ~500 lines of Python and apparently simple to use. Maybe this can be used/adapted...
 
 # General repercussions
 * Now that github closed down the Downloads button, we'd have to host binaries ourselves (with costs and uptime/maintenance concerns). 

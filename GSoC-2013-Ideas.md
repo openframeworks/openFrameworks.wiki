@@ -1,7 +1,6 @@
-This page to collects ideas for suggested openFrameworks student projects for participation in [Google Summer of Code 2013](http://www.google-melange.com/gsoc/homepage/google/gsoc2013)
+**This page to collects ideas for suggested openFrameworks student projects for participation in [Google Summer of Code 2013](http://www.google-melange.com/gsoc/homepage/google/gsoc2013)**
 
 From the [FAQ](http://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2013/help_page#3._What_is_an_Ideas_list): 
-
 This list is meant to introduce contributors to our project's needs and to provide inspiration to would-be student applicants. It is useful to classify each idea as specifically as possible, e.g. "must know Python" or "easier project; good for a student with more limited experience with C++." 
 
 Keep in mind that this ideas list should be a starting point for student proposals - some of the best student projects are those that greatly expanded on a proposed idea or were blue-sky proposals not mentioned on the ideas list at all.
@@ -14,4 +13,21 @@ If you're active in the openFrameworks community and have an idea that you would
 
 If you're a prospective GSoC student, read through the ideas and see if any interest you. But note that these are ideas, not project proposals; they may need details filled in or expanded to make a good project. Find an area that interests you and start a discussion on the [oF mailing list](http://dev.openframeworks.cc/listinfo.cgi/of-dev-openframeworks.cc), even if it's just by asking more about the topic. A good proposal will be clear about the problem to be solved, the history of work in that area, and the specifics of the approach that the GSoC project will take. You can find some of those answers by reading the code and the issue tracker and searching the list archives, but discussing the idea with interested developers is a great way for both the student and mentor to reach an understanding of exactly what is to be accomplished.
 
+# Ideas:
 
+
+## Sample idea
+
+**Brief Description:** Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras magna mi, accumsan non dignissim et, congue et orci. Integer nibh lorem, pulvinar ut aliquam in, congue vitae nulla. Aenean suscipit est in ligula tincidunt iaculis. Sed augue sem, eleifend id aliquam ut, ultricies ac ante.
+ 
+**Expected results:**
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras magna mi, accumsan non dignissim et, congue et orci. Integer nibh lorem, pulvinar ut aliquam in, congue vitae nulla. Aenean suscipit est in ligula tincidunt iaculis. Sed augue sem, eleifend id aliquam ut, ultricies ac ante. 
+
+**Prerequisites:** Languages, toolkit knowledge, etc.
+
+**Skill level:** low/medium/high
+
+**Proposed by:** *(optional, if != mentor)*
+
+**Mentor:** John S. Doe

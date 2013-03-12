@@ -44,6 +44,8 @@ See #1068 for some discussion and some preliminary work with `cpptest` on the to
 ## Sample idea
 
 **Brief Description:** Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras magna mi, accumsan non dignissim et, congue et orci. Integer nibh lorem, pulvinar ut aliquam in, congue vitae nulla. Aenean suscipit est in ligula tincidunt iaculis. Sed augue sem, eleifend id aliquam ut, ultricies ac ante.
+
+*Google points to [this huge list](http://community.kde.org/GSoC/2011/Ideas) as an example collection.*
  
 **Expected results:**
 

@@ -17,6 +17,29 @@ If you're a prospective GSoC student, read through the ideas and see if any inte
 
 # Ideas:
 
+## (DRAFT) Testing framework for openFrameworks
+
+_TODO_: check if this is eligible if someone has already started some work on this.
+
+**Brief Description:** Come up with and implement a good and comprehensive automated testing system for oF.
+This is an effort which would greatly help OF development (as we could continually check PRs for breakage), but is of sufficient size and complexity to not be done in a week or so.  
+
+The challenge lies in both that OF, running on 5+ OSes, is heavily cross-platform (so it's tricky to get good coverage), and that much of the output of OF (sound, images, videos, network communication) is not easily testable with traditional (unit) tests.
+See #1068 for some discussion and some preliminary work with `cpptest` on the topic.
+
+**Expected results:**
+
+* An automated testing script/program (preferable using an established testing framework) which can be run either manually on multiple platforms or during a run of [the build server](http://videosynthesis.net/oftesting/), and is easily extensible.
+* Written tests for a significant/meaningful portion of the OF codebase.
+
+**Prerequisites:** Knowledge of software testings will certainly be useful. Language will probably be C++, or maybe Python?
+
+**Skill level:** medium/high?
+
+**Proposed by:** Christoph Buchner (bilderbuchi)
+
+**Mentor:** N.N.
+
 
 ## Sample idea
 

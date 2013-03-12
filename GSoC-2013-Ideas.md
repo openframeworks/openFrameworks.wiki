@@ -32,4 +32,4 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras magna mi, accumsan
 
 **Proposed by:** *(optional, if != mentor)*
 
-**Mentor:** John S. Doe
+**Mentor:** N.N. or John S. Doe

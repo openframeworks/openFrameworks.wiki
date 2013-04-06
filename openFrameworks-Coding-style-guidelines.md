@@ -23,18 +23,15 @@ There's also rudimentary AStyle support: http://eatmyrandom.blogspot.com/2011/03
 Eclipse has an automatic source formatter which can be configured in detail. An importable settings file detailing the OF style can be found [[here|OF-codestyle-Eclipse-Indigo.xml]]. It can fulfill most of the requirements of the code style specification, except for preprocessor indentation.
 This config file makes sure that any new code you write already gets formatted correctly, and additionally you can select code portions and only format those by clicking Source->Format.
 ## Code::Blocks
-There's an AStyle [http://wiki.codeblocks.org/index.php?title=Source_Code_Formatter_plugin](plugin) for code::blocks. 
+There's an [AStylePlugin](http://wiki.codeblocks.org/index.php?title=Source_Code_Formatter_plugin) for code::blocks. 
 ## Visual Studio
-???
+If you have a supported version of Visual Studio, there is an [AStyle Extension](http://visualstudiogallery.msdn.microsoft.com/2f3f04cd-2866-4e47-a671-d1cc9cc3fb02).
 ## AStyle
 [AStyle](http://astyle.sourceforge.net/) is an automatic tool for code formatting. It supports a wide variety of style ootb, but its controls are not very granular.
 
 # Other code styles
 
 There are a few sources which served as a basis for how the oF code style looks like: 
-
-A [Pirate Pad document](http://piratepad.net/RejmoE8mhQ) made during ofdev-con in early 2011.
-
-The [Qt Coding Style](http://developer.qt.nokia.com/wiki/Qt_Coding_Style) is a comprehensive document detailing the coding style for Qt. Barring objections, this will be the base template which will be modified to suit the needs of the oF community.
-
-The [K&R Java style](http://en.wikipedia.org/wiki/Indent_style#K.26R_style), but this seems to cover mostly indentation, so it's not really complete.
+* A [Pirate Pad document](http://piratepad.net/RejmoE8mhQ) made during ofdev-con in early 2011. 
+* The [Qt Coding Style](http://developer.qt.nokia.com/wiki/Qt_Coding_Style) is a comprehensive document detailing the coding style for Qt. Barring objections, this will be the base template which will be modified to suit the needs of the oF community. 
+* The [K&R Java style](http://en.wikipedia.org/wiki/Indent_style#K.26R_style), but this seems to cover mostly indentation, so it's not really complete.

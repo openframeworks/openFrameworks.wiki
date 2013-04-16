@@ -71,7 +71,7 @@ Then, please submit a pull request with your changes. More infos regarding the p
 
 **Respond with poetry**
 
-You could also respond with something a bit more poetic, if you're so inclined. For example, this limerick is courtesy of @thiagohersan:
+You could also respond with something a bit more poetic, if you're so inclined. :-P For example, this limerick is courtesy of @thiagohersan:
 
 claiming his code would go faster
 and avoid certain runtime disaster

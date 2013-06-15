@@ -2,12 +2,15 @@
 
 ### OS X
 
-```
-compiled using these flags: 
- 
-# cmake ../ -DGLFW_USE_CHDIR=0 -DGLFW_USE_MENUBAR=1 -DBUILD_SHARED_LIBS=0 -DGLFW_BUILD_EXAMPLES=0 -DGLFW_BUILD_TESTS=0 -DGLFW_BUILD_UNIVERSAL=0 -DCMAKE_OSX_ARCHITECTURES=i386 -DCMAKE_{C,CXX}_FLAGS=-m32
- 
-# make -j
+* download [glfw](http://sourceforge.net/projects/glfw/files/glfw/3.0/glfw-3.0.zip/download)
+* unzip it
+
+``` 
+> cd glfw-3.0
+> mkdir build
+> cd build
+> cmake ../ -DGLFW_USE_CHDIR=0 -DGLFW_USE_MENUBAR=1 -DBUILD_SHARED_LIBS=0 -DGLFW_BUILD_EXAMPLES=0 -DGLFW_BUILD_TESTS=0 -DGLFW_BUILD_UNIVERSAL=0 -DCMAKE_OSX_ARCHITECTURES=i386 -DCMAKE_{C,CXX}_FLAGS=-m32
+> make -j
 ```
 
 ## OpenCV

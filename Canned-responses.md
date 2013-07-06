@@ -73,8 +73,8 @@ Then, please submit a pull request with your changes. More infos regarding the p
 
 You could also respond with something a bit more poetic, if you're so inclined. :-P For example, this limerick is courtesy of @thiagohersan:
 
-claiming his code would go faster
-and avoid certain runtime disaster
-he forked and compared
-a pull was prepared
-but, doh... he did it against master
+    claiming his code would go faster
+    and avoid certain runtime disaster
+    he forked and compared
+    a pull was prepared
+    but, doh... he did it against master

@@ -1,6 +1,6 @@
 The sources for the website and documentation are [here](https://github.com/openframeworks/ofSite)
 
-To edit them, fork that repository to your own account. The actual documents are in markdown format inside the _docs folder.
+To edit them, fork that repository to your own account. The actual documents are in markdown format inside the _documentation folder.
 
 To edit them you'll need to follow these guidelines:
 

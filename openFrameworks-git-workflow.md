@@ -87,3 +87,5 @@ There is also a great amount of articles, wiki pages, tutorials and blog posts a
 `git checkout develop`, `git fetch git://github.com/<username>/openFrameworks.git <branchname>`. Then merge into develop: `git merge FETCH_HEAD`. `FETCH_HEAD` is a ref which is automatically created when fetching. Now you can test the version just like it would get merged if you hit the "Merge" button.
 
 * Another way to quickly check out *pull requests* is `git fetch upstream pull/7324/head:pr-7324`, where `upstream` is the OF repo remote, `pull/7324/head` is the remote pull request, and `pr-7324` is the local pull-request branch.
+
+* Show files which are in the repo, but should actually be ignored, i.e. they match a gitignore pattern and have probably been force-added: `git ls-files -i --exclude-standard`. Great for tweaking/cleaning up the gitignore rules.

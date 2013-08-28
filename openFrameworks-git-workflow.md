@@ -9,13 +9,13 @@ The git workflow for openFrameworks is based on [this excellent article](http://
 
 A quick overview of the most important points (included oF-specific customizations):
 
-* The `master` branch contains the latest released, stable and tested version, and is only committed into on release of a new version.
+* The `stable` branch contains the latest released, stable and tested version, and is only committed into on release of a new version.
 
-* The `develop` branch is where development/integration of external contributions happen. If you submit pull requests, submit against `develop`.
+* The `master` branch is where development/integration of external contributions happen. If you submit pull requests, branch off from and submit against `master`.
 
-* `master` and `develop` are the only permanent branches in the repository.
+* `stable` and `master` are the only permanent branches in the repository.
 
-* `feature-*` and `bugfix-*` branches are branched off from current `openFrameworks/develop` by contributors. They only contain work on a certain feature or bug fix, respectively. They **don't** live in the openframeworks repository. Completed work is merged back into `openFrameworks/develop` from the newly created branch with a pull request.
+* `feature-*` and `bugfix-*` branches are branched off from current `openFrameworks/master` by contributors. They only contain work on a certain feature or bug fix, respectively. They **don't** live in the openframeworks repository. Completed work is merged back into `openFrameworks/master` from the newly created branch with a pull request.
 
 * Integrators, when possible, merge with the `--no-ff` option (or using the Merge button in the github web interface) to create a new commit even in fast-forward merges, to improve the information in the git history about the newly merged branch. **After merging, confirm that any connected and solved issues are closed in the issue tracker.**
 
@@ -30,7 +30,7 @@ If you want to contribute to OF, you typically do the following:
  * Normally, changes/bugs/features are discussed in an issue in the issue tracker before submitting a pull request (PR), so if there's no issue open, make one, putting your changes to the OF community for discussion.
 Check that nobody else is working on the same issue (i.e. no open PRs) to minimize duplicated work.
 
- * Make sure that the `develop` branch in your fork is in sync with `openFrameworks/develop`. **Branch off from current `develop`**, choosing a fitting name for the new branch (e.g. `feature-newEventModel`).
+ * Make sure that the `master` branch in your fork is in sync with `openFrameworks/master`. **Branch off from current `master`**, choosing a fitting name for the new branch (e.g. `feature-newEventModel`).
 
  * Work on your contribution in the new branch. Remember one rule of git: **Commit early, commit often!** Otherwise, it is very difficult for others to review what you have done. All logically separate chunks in your work should go into a separate commit, that way each snippet can be checked more easily. 
 
@@ -46,9 +46,9 @@ The benefits of keeping the gitignore structure in sync with files in the repo i
 
  * **Test your changes** to make sure they work and fix the bug.
 
- * When you're satisfied with your work, and there were commits on `openFrameworks/develop` in the meantime, merge `openframeworks/develop` into _your_ branch to ensure that your new work will apply cleanly onto `openFrameworks/develop`. 
+ * When you're satisfied with your work, and there were commits on `openFrameworks/master` in the meantime, merge `openframeworks/master` into _your_ branch to ensure that your new work will apply cleanly onto `openFrameworks/master`. 
 
- * Then, from the new branch, send a **pull request against `openFrameworks/develop` (_not_ `master`, which is the default setting)**. Describe the bug (e.g. by referring to an existing issue using the GH `#<issuenr>` syntax), and indicate if you have tested the changes, and any other relevant details.
+ * Then, from the new branch, send a **pull request against `openFrameworks/master`**. Describe the bug (e.g. by referring to an existing issue using the GH `#<issuenr>` syntax), and indicate if you have tested the changes, and any other relevant details.
 
  * Collaborate with the devs on successfully integrating your work. If more work is needed, or there are open question about our changes, this will be discussed in the comment section of the pull request. If you need to add more commits to your PR, just commit to your PR branch and push it to your repo, and the PR will automatically get amended/updated.
 
@@ -84,7 +84,7 @@ There is also a great amount of articles, wiki pages, tutorials and blog posts a
 * When comparing/analysing code, it's sometimes desirable to ignore whitespace/code style changes. You can do this when using git by using the `-w` option when doing `git diff` or most other relevant git commands. On the Github web interface, all you have to do is append `?w=1` to any relevant URL, and whitespace changes are ignored.
 
 * When you want to make tests on a submitted PR, it's often necessary to pull it into your repo. A quick way to do this is by fetching the PR's branch without adding a remote you'll probably only need once:
-`git checkout develop`, `git fetch git://github.com/<username>/openFrameworks.git <branchname>`. Then merge into develop: `git merge FETCH_HEAD`. `FETCH_HEAD` is a ref which is automatically created when fetching. Now you can test the version just like it would get merged if you hit the "Merge" button.
+`git checkout master`, `git fetch git://github.com/<username>/openFrameworks.git <branchname>`. Then merge into master: `git merge FETCH_HEAD`. `FETCH_HEAD` is a ref which is automatically created when fetching. Now you can test the version just like it would get merged if you hit the "Merge" button.
 
 * Another way to quickly check out *pull requests* is `git fetch upstream pull/7324/head:pr-7324`, where `upstream` is the OF repo remote, `pull/7324/head` is the remote pull request, and `pr-7324` is the local pull-request branch.
 

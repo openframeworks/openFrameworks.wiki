@@ -1,9 +1,9 @@
 ### Submitting 
-* All Pull Requests should be submitted to the ***develop branch***. Do NOT submit PRs to Master branch as they will be closed. 
+* All Pull Requests should be submitted to the ***master branch***.
 
 ### Labeling
 Incoming issues are labeled according to the existing and pretty complete label collection. Unfortunately, it's not possible to put labels on PRs, that's why it makes sense to have issues first.
-Labeling is used to categorize issues, and multiple labels can be used. IS the issue a bug or feature? In the core or an addon? Use OS- and IDE-specific labels, if an issue is restricted to a set of OSes or IDEs. Does the issue describe a small fix? etc. etc. 
+Labeling is used to categorize issues, and multiple labels can be used. Is the issue a bug or feature? In the core or an addon? Use OS- and IDE-specific labels, if an issue is restricted to a set of OSes or IDEs. Does the issue describe a small fix? etc. etc. 
 Labels are also used to assign issues to certain sections via the section-xxx labels (except for iOS and documentation/examples, which already existed).
 Here's a detailed description of the labels' meanings:
 
@@ -35,6 +35,9 @@ Here's a detailed description of the labels' meanings:
 Where applicable, issues and PRs are also assigned to specific *release targets* with *Milestones* according to the [[Roadmap]] document and further considerations/common sense.
 Assigning an issue/PR to a release milestone does _not_ mean that the issue can't be fixed/merged before that release, but that the _release_ should not happen until all its assigned issues have been solved.
 With limited developer resources this often means, though, that development effort should _typically_ concentrate on the issues assigned to the next milestone.
+
+Once a *milestone* becomes the *current*/upcoming one, *only critical issues* should be added to it. 
+This will helps us keep releases at a reasonable size, and avoids feature creep.
 
 ### Issue tracker website
 It is possible to *refine the issue list* on github by clicking on the labels on the left hand side to show only issues having a certain set of labels. This is also reflected in the URL, so it's easy to automate if you want.

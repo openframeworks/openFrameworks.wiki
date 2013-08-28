@@ -1,7 +1,7 @@
-### Submitting 
-* All Pull Requests should be submitted to the ***master branch***.
+### Submitting pull requests
+For specifics concerning pull request submission, see [this wiki page](openFrameworks-git-workflow)
 
-### Labeling
+### Issue labeling
 Incoming issues are labeled according to the existing and pretty complete label collection. Unfortunately, it's not possible to put labels on PRs, that's why it makes sense to have issues first.
 Labeling is used to categorize issues, and multiple labels can be used. Is the issue a bug or feature? In the core or an addon? Use OS- and IDE-specific labels, if an issue is restricted to a set of OSes or IDEs. Does the issue describe a small fix? etc. etc. 
 Labels are also used to assign issues to certain sections via the section-xxx labels (except for iOS and documentation/examples, which already existed).

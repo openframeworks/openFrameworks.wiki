@@ -48,6 +48,8 @@ The benefits of keeping the gitignore structure in sync with files in the repo i
 
  * When you're satisfied with your work, and there were commits on `openFrameworks/master` in the meantime, merge `openframeworks/master` into _your_ branch to ensure that your new work will apply cleanly onto `openFrameworks/master`. 
 
+ * If your changes are such that they need to be reported in the release changelog, you must add the relevant information to `CHANGELOG.md`. This will help us avoid the changelog preparation bottleneck that always happens before a release. Use previous entry as a guide for style/indentation/etc.
+
  * Then, from the new branch, send a **pull request against `openFrameworks/master`**. Describe the bug (e.g. by referring to an existing issue using the GH `#<issuenr>` syntax), and indicate if you have tested the changes, and any other relevant details.
 
  * Collaborate with the devs on successfully integrating your work. If more work is needed, or there are open question about our changes, this will be discussed in the comment section of the pull request. If you need to add more commits to your PR, just commit to your PR branch and push it to your repo, and the PR will automatically get amended/updated.

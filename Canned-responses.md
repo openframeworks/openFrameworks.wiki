@@ -39,7 +39,7 @@ Thank you for taking the time to report this bug and helping to make openFramewo
 
 Thank you for taking the time to report this bug and helping to make openFrameworks better. We are sorry that we do not always have the capacity to look at all reported bugs in a timely manner. There have been many changes in openFrameworks since that time you reported the bug and your problem may have been fixed with some of the updates. It would help us a lot if you could test it on the current version of openFrameworks. Please report back or close this bug when you have tested it.
 
-**Fixed in `develop` while still existing in a previous release**
+**Fixed in `master` while still existing in a previous release**
 
 Thank you for taking the time to report this bug and helping to make openFrameworks better. However, this is being closed because the bug has been fixed in the latest development version of openFrameworks. You can either wait for the next release or work with the `develop` branch.
 
@@ -52,17 +52,22 @@ This particular bug has already been reported into our bug tracking system, but 
 
 **PR is malformed**
 
-Thanks for taking time making your pull request. Unfortunately, your pull request is not configured correctly. Please make sure that
+Thanks for taking the time to make your pull request. Unfortunately, your pull request is not configured correctly. Please make sure that
 
-1. the PR target is `develop`: On top it should say
+1. the PR target is `master`: On top it should say
 
-> \<username\> wants someone to merge \<N\> commits into `openframeworks:develop` from `<username>:PR-branch`
+> \<username\> wants someone to merge \<N\> commits into `openframeworks:master` from `<username>:PR-branch`
 
 2. the PR contains only the changes you want merged. Check the "Commits" and "Diff" tabs for unintended changes, like project files, OS-specific files like thumbnails, etc.
 
 3. the PR contains (typically) only changes in connection with one bug/feature. If you have several different things you want merged, separate them into different PRs.
 
 More detailed information on how to contribute can be found in the section _How to contribute_ on the wiki page [[openFrameworks git workflow]]
+
+**Changelog entry is missing** 
+
+Thanks for taking the time to make your pull request. 
+All pull requests that contain changes that need to be in the changelog must include edits to `CHANGELOG.md`. This will help us avoid the changelog preparation bottleneck that always happens before a release. Use previous entries as a guide for style/indentation/etc.
 
 **Please send us your code contribution**
 

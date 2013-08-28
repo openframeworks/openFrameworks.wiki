@@ -19,10 +19,9 @@ A quick overview of the most important points (included oF-specific customizatio
 
 * Integrators, when possible, merge with the `--no-ff` option (or using the Merge button in the github web interface) to create a new commit even in fast-forward merges, to improve the information in the git history about the newly merged branch. **After merging, confirm that any connected and solved issues are closed in the issue tracker.**
 
-* `release-*` branches support preparation of a new production release. They allow for last-minute dotting of i’s and crossing t’s, and minor bug-fixing.
+* `hotfix-*` branches are created when a critical bug in a released version must be resolved immediately. They are branched off from `stable` instead of `master` when necessary to avoid polluting the release fix with any features/fixes for the next milestone, which potentially have already been merged into `master`.
 
-* `hotfix-*` branches are created when a critical bug in a production version must be resolved immediately,
-
+* `release-*` branches support preparation of a new production release if needed. They allow for last-minute dotting of i’s and crossing t’s, and minor bug-fixing.
 
 ## How to contribute
 If you want to contribute to OF, you typically do the following:

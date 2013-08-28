@@ -14,6 +14,7 @@ So there are three possibilities:
   2. the PR is submitted to develop
   3. the PR only has commits specific to the relevant issue
   4. the PR has necessary information in the description, including how it was tested and how others can test it.
+  5. if the PR content is such that a changelog entry is necessary, **make sure any relevant information has been added to `CHANGELOG.md`**.
 4. Other team members start PR-specific discussion. Discussion at this point is comprised of:
   1. reviewing the code for any obvious problems
   2. providing feedback about personal experience with this topic

@@ -1,5 +1,5 @@
 ### Submitting pull requests
-For specifics concerning pull request submission, see [this wiki page](openFrameworks-git-workflow)
+For specifics concerning pull request submission, see [this wiki page](openFrameworks-git-workflow).
 
 ### Issue labeling
 Incoming issues are labeled according to the existing and pretty complete label collection. Unfortunately, it's not possible to put labels on PRs, that's why it makes sense to have issues first.

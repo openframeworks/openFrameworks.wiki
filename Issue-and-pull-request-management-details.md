@@ -36,7 +36,7 @@ Where applicable, issues and PRs are also assigned to specific *release targets*
 Assigning an issue/PR to a release milestone does _not_ mean that the issue can't be fixed/merged before that release, but that the _release_ should not happen until all its assigned issues have been solved.
 With limited developer resources this often means, though, that development effort should _typically_ concentrate on the issues assigned to the next milestone.
 
-Once a *milestone* becomes the *current*/upcoming one, *only critical issues* should be added to it. 
+Once a *milestone* becomes the *current*/upcoming one, *only critical and regression issues* should be added to it. 
 This will helps us keep releases at a reasonable size, and avoids feature creep.
 
 ### Issue tracker website

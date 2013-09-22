@@ -16,7 +16,7 @@ Pretty much everything can be improved here.
 
 What kinds of tutorials are needed or need to be improved? There is a lot of stuff on the old wiki (analyzed at [[Old-Wiki-Analysis]]) and interlaced throughout the list below.
 
-### Posible tutorials order from cero knowledge to advance stuff
+### Possible tutorials order from zero knowledge to advance stuff
 
 1. BootCamp (All this could be some small and friendly videos... some of this things are already on the openFrameworks Vimeo account but seem unaccessible from openframeworks.cc )
    - I´m going to a OF Workshop, What I need to do before going?: downloading oF, installing IDE, installing dependences, compiling the core. (May be: installing macport, git-core, python stuff for project generation ??) ( http://wiki.openframeworks.cc/index.php?title=OF_Start_Up_Guide https://docs.google.com/document/d/1J20kpNou9SANkKy89jx-qBVEnNH6ciQjIOgxMxDvfNY/edit?hl=es http://www.betasix.net/install-openframeworks-codeblocks-in-linux/ http://web.onassar.com/blog/2011/05/08/getting-openframeworks-to-work-on-osx-command-line/ )

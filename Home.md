@@ -11,14 +11,6 @@ This wiki on github focuses on information related to repository work.
 * [[Pull Request Review Procedure]].
 * [[Building 3rd party libs | Building-Libraries-for-OF ]] for section leaders / developers to keep track of compiling steps / flags etc.
 
-### website 
-
-_These link to the github.com/openframeworks/ofsite wiki_
-
-* [[Documentation contribution overview|http://www.openframeworks.cc/tutorials/developers/003_contributing_to_the_documentation.html]]
-* [[Adding yourself to the community page|https://github.com/openframeworks/ofSite/wiki/community]]
-* [[How to build the OF website|https://github.com/openframeworks/ofSite/blob/master/readme.md]]
-
 ### Miscellaneous
 
 Some temporary pages are the [[Old Wiki Analysis]], the [[WWDC Detroit Syllabus Ideas]], and [[Tutorials, Examples and Documentation]].

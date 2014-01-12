@@ -7,6 +7,12 @@ Keep in mind that this ideas list should be a starting point for student proposa
 
 If openFrameworks plans to provide a proposal template for the students, it would be good to include/link to it here.
 
+***
+
+If you're interested in being a mentor, add your name here. If there is a specific project you'd like to mentor, add the project in the ideas section. Otherwise, list any general areas of projects you'd be interested in mentoring.
+
+# Mentors:
+
 
 ***
 

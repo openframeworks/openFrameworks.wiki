@@ -13,6 +13,7 @@ If you're interested in being a mentor, add your name here. If there is a specif
 
 # Mentors:
 
+* add your name here!
 
 ***
 

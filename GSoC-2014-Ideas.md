@@ -1,4 +1,4 @@
-**This page to collects ideas for suggested openFrameworks student projects for participation in [Google Summer of Code 2013](http://www.google-melange.com/gsoc/homepage/google/gsoc2013)**
+**This page to collects ideas for suggested openFrameworks student projects for participation in [Google Summer of Code 2014](http://www.google-melange.com/gsoc/homepage/google/gsoc2014)**
 
 From the [GSoC FAQ](http://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2013/help_page#3._What_is_an_Ideas_list): 
 This list is meant to introduce contributors to our project's needs and to provide inspiration to would-be student applicants. It is useful to classify each idea as specifically as possible, e.g. "must know Python" or "easier project; good for a student with more limited experience with C++." 

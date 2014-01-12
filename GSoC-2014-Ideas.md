@@ -1,6 +1,6 @@
 **This page to collects ideas for suggested openFrameworks student projects for participation in [Google Summer of Code 2014](http://www.google-melange.com/gsoc/homepage/google/gsoc2014)**
 
-From the [GSoC FAQ](http://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2013/help_page#3._What_is_an_Ideas_list): 
+From the [GSoC FAQ](http://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2014/help_page#3._What_is_an_Ideas_list): 
 This list is meant to introduce contributors to our project's needs and to provide inspiration to would-be student applicants. It is useful to classify each idea as specifically as possible, e.g. "must know Python" or "easier project; good for a student with more limited experience with C++." 
 
 Keep in mind that this ideas list should be a starting point for student proposals - some of the best student projects are those that greatly expanded on a proposed idea or were blue-sky proposals not mentioned on the ideas list at all.

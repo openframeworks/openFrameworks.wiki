@@ -15,6 +15,8 @@ If you're interested in being a mentor, add your name here. If there is a specif
 
 * add your name here (with topic ares you could mentor)!
 
+* Christopher Baker @bakercp ofSketch, Typography, Networking, Raspberry Pi, Internationalization, etc.
+
 ***
 
 If you're active in the openFrameworks community and have an idea that you would feel comfortable mentoring, feel free to add it. If you have an idea but need to find a suitable mentor, please bring it up on the [oF mailing list](http://dev.openframeworks.cc/listinfo.cgi/of-dev-openframeworks.cc); others can help you develop the idea and may volunteer to mentor.

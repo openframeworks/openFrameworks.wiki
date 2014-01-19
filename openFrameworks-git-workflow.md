@@ -90,3 +90,5 @@ There is also a great amount of articles, wiki pages, tutorials and blog posts a
 * Another way to quickly check out *pull requests* is `git fetch upstream pull/7324/head:pr-7324`, where `upstream` is the OF repo remote, `pull/7324/head` is the remote pull request, and `pr-7324` is the local pull-request branch.
 
 * Show files which are in the repo, but should actually be ignored, i.e. they match a gitignore pattern and have probably been force-added: `git ls-files -i --exclude-standard`. Great for tweaking/cleaning up the gitignore rules.
+
+* Should you encounter strange problems where files are shown as modified but you can't see how, the culprit is probably line endings. We have recently added a `.gitattributes` file to deal with this problem, but it might be that problems crop up when syncing with upstream. One way to deal with this is to wipe out your working tree and restore the files from the repo, as described [here](https://help.github.com/articles/dealing-with-line-endings#re-normalizing-a-repository). Make sure you've committed any work before you do this, or it will be lost.

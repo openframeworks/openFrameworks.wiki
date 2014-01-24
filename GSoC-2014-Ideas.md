@@ -58,9 +58,13 @@ See #1068 for some discussion and some preliminary work with `cpptest` on the to
 1. Describe your organization.
 2. Why is your organization applying to participate in Google Summer of Code 2014? What do you hope to gain by participating?
 3. Has your organization participated in past Google Summer of Codes? (yes/no)
+    * no
 4. If you answered “yes” to the question above, please summarize your involvement and the successes and challenges of your participation. Please also list your pass/fail rate for each year.
+    * n/a
 5. If your organization has not previously participated in Google Summer of Code, have you applied in the past? If so, for what year(s)?
+    * no
 6. What Open Source Initiative approved license(s) does your project use?
+    * MIT license http://openframeworks.cc/about/license.html
 7. What is the URL for your Ideas list? **This is the most important part of your proposal. Please make sure we can access it and it is complete when you submit this proposal. “Placeholder” or inaccessible ideas pages will be grounds for an automatic rejection for participation in Google Summer of Code 2014.**
 8. What is the main development mailing list for your organization?
     * of-dev@dev.openframeworks.cc

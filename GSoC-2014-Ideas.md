@@ -13,7 +13,7 @@ If you're interested in being a mentor, add your name here. If there is a specif
 
 # Mentors:
 
-* add your name here (with topic ares you could mentor)!
+* Add your name here (with topic ares you could mentor)!
 
 * Christopher Baker @bakercp ofSketch, Typography, Networking, Raspberry Pi, Internationalization, etc.
 * Zach Lieberman
@@ -63,6 +63,7 @@ See #1068 for some discussion and some preliminary work with `cpptest` on the to
 6. What Open Source Initiative approved license(s) does your project use?
 7. What is the URL for your Ideas list? **This is the most important part of your proposal. Please make sure we can access it and it is complete when you submit this proposal. “Placeholder” or inaccessible ideas pages will be grounds for an automatic rejection for participation in Google Summer of Code 2014.**
 8. What is the main development mailing list for your organization?
+    * of-dev@dev.openframeworks.cc
 9. What is the main IRC channel for your organization?
 10. Who will be your backup organization administrator?
 11. What criteria did you use to select the mentors? Please be as specific as possible.

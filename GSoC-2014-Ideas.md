@@ -83,21 +83,24 @@ If you're interested in being a mentor, add your name here. If there is a specif
     * no
 6. What Open Source Initiative approved license(s) does your project use?
     * MIT license http://openframeworks.cc/about/license.html
-7. What is the URL for your Ideas list? **This is the most important part of your proposal. Please make sure we can access it and it is complete when you submit this proposal. “Placeholder” or inaccessible ideas pages will be grounds for an automatic rejection for participation in Google Summer of Code 2014.**
+7. What is the URL for your Ideas list? This is the most important part of your proposal. Please make sure we can access it and it is complete when you submit this proposal. “Placeholder” or inaccessible ideas pages will be grounds for an automatic rejection for participation in Google Summer of Code 2014.
     * https://github.com/openframeworks/openFrameworks/wiki/GSoC-2014-Ideas
 8. What is the main development mailing list for your organization?
     * of-dev@dev.openframeworks.cc
 9. What is the main IRC channel for your organization?
     * #openframeworks (freenode)
-10. Who will be your backup organization administrator?
+10. Who will be your organization administrators?
+    * Lauren McCarthy
     * Caitlin Morris
     * Christopher Baker
 11. What criteria did you use to select the mentors? Please be as specific as possible.
 12. What is your plan for dealing with disappearing students? Please be as specific as possible.
 13. What is your plan for dealing with disappearing mentors? Please be as specific as possible.
 14. What steps will you take to encourage students to interact with your project's community before, during and after the program?
+    * Students will not work on their projects in isolation. Ideally, they will already be a part of the OF community and thus have reason to see the project through to a shareable result. They will also be integrated into the smaller of-dev community via the mailing list, IRC, meetups, etc. They will share regular progress updates with the of-dev mailing list and receive discussion and feedback from the group.
 15. Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
     * Processing Foundation will vouch
 16. Are you an established or larger organization who would like to vouch for a new organization applying this year? If so, please list their name(s) here.
     * no
 17. What will you do to encourage that your accepted students stick with the project after Google Summer of Code concludes?
+    * As mentioned above, students will be fully integrated into the of-dev and larger OF community during the period of their projects. It is our hope that this experience will encourage them to continue participating and contributing, whether this is by continuing to develop the same project or working on some other aspect of OF development and outreach. We also play to feature the results of their projects very publicly on the OF blog and social media, building support and recognition for their efforts.

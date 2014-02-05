@@ -28,7 +28,9 @@ A good proposal will be clear about the problem to be solved, the history of wor
 
 ## Apothecary: library dependency potion handler
 
-Dan Wilcox created an OpenFrameworks library apothecary that mixes formulas and potions to build and update the C/C++ lib dependencies. It could use some updating and extending of functionality.
+Dan Wilcox created an OpenFrameworks library apothecary that mixes formulas and potions to build and update the C/C++ lib dependencies. It's basically a simple build system using Bash scripting inspired by Homebrew. Individual libraries are separated into formula scripts which abstract the download, build, copy, and clean actions to increase flexibility and maintainability. The main apothecary script processes these formulas, runs the appropriate actions, and puts things "in the right place".
+
+It could use some updating and extending of functionality, adding more scripts for support of more platforms.
 
 https://github.com/danomatika/apothecary
 

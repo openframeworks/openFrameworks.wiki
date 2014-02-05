@@ -9,6 +9,7 @@ Read through the ideas and see if any interest you. But note that these are idea
 A good proposal will be clear about the problem to be solved, the history of work in that area, and the specifics of the approach that the GSoC project will take. You can find some of those answers by reading the code and the issue tracker and searching the list archives, but discussing the idea with interested developers is a great way for both the student and mentor to reach an understanding of exactly what is to be accomplished.
 *(Content adapted from [git's excellent GSoC 2013 list](https://github.com/trast/git/wiki/SoC-2013-Ideas))*
 
+***
 # Ideas:
 
 ## ofxaddons.com
@@ -17,14 +18,13 @@ A good proposal will be clear about the problem to be solved, the history of wor
 
 **Prerequisites:** Web development, frontend is built with HTML/CSS/JavaScript, backend is written in Ruby.
 
-***
+
 ## openFrameworks project generator
 
 **Brief Description:** A redesign for the OF Project Generator was recently proposed that simplifies the process, handles more use cases, and is more informative about what the process of preprocessing, compiling, and linking actually involves. This project would involve reviewing and tweaking the proposed design and implementing the functionality. It would be composed of two parts, a back-end app (with command line control) and a GUI app.
 
 ![](http://kikko.fr/share/of-ycam/of_project_generator-v2.png)
 
-***
 
 ## Apothecary: library dependency potion handler
 
@@ -32,7 +32,6 @@ Dan Wilcox created an OpenFrameworks library apothecary that mixes formulas and 
 
 https://github.com/danomatika/apothecary
 
-***
 ## Testing framework for openFrameworks
 
 **Brief Description:** Come up with and implement a good and comprehensive automated testing system for oF.
@@ -54,7 +53,6 @@ See [issue #1068](https://github.com/openframeworks/openFrameworks/issues/1068) 
 
 **Mentor:** N.N.
 
-***
 
 ## OF 1.0 Roadmap
 
@@ -63,9 +61,9 @@ https://docs.google.com/document/d/1GjgjQZCHTcOD3cT9OFSl0AZ1nhfYwwvxTl5L4OJE6qA/
 
 ***
 
-If you're interested in being a mentor, add your name here. If there is a specific project you'd like to mentor, add the project in the ideas section. Otherwise, list any general areas of projects you'd be interested in mentoring.
-
 # Mentors:
+
+If you're interested in being a mentor, add your name here. If there is a specific project you'd like to mentor, add the project in the ideas section. Otherwise, list any general areas of projects you'd be interested in mentoring.
 
 * Christopher Baker @bakercp ofSketch, Typography, Networking, Raspberry Pi, Internationalization, etc.
 * Zach Lieberman

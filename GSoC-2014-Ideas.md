@@ -30,6 +30,14 @@ A good proposal will be clear about the problem to be solved, the history of wor
 ![](http://kikko.fr/share/of-ycam/of_project_generator-v2.png)
 
 ***
+
+## Apothecary: library dependency potion handler
+
+Dan Wilcox created an OpenFrameworks library apothecary that mixes formulas and potions to build and update the C/C++ lib dependencies. It could use some updating and extending of functionality.
+
+https://github.com/danomatika/apothecary
+
+***
 ## Testing framework for openFrameworks
 
 **Brief Description:** Come up with and implement a good and comprehensive automated testing system for oF.
@@ -51,10 +59,12 @@ See [issue #1068](https://github.com/openframeworks/openFrameworks/issues/1068) 
 
 **Mentor:** N.N.
 
-
 ***
 
-Also, check out the [Towards 1.0 Roadmap](https://docs.google.com/document/d/1GjgjQZCHTcOD3cT9OFSl0AZ1nhfYwwvxTl5L4OJE6qA/pub), many more ideas here that could be fashioned into a project proposal.
+## OF 1.0 Roadmap
+
+Last summer, a roadmap for working toward OF 1.0 release was created, spanning all areas from core functionality, extensions, to community. It contains many more ideas, big and small, that could be fashioned into a project proposal.
+https://docs.google.com/document/d/1GjgjQZCHTcOD3cT9OFSl0AZ1nhfYwwvxTl5L4OJE6qA/pub
 
 ***
 

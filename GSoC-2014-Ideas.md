@@ -88,7 +88,7 @@ If you're interested in being a mentor, add your name here. If there is a specif
 7. What is the URL for your Ideas list? This is the most important part of your proposal. Please make sure we can access it and it is complete when you submit this proposal. “Placeholder” or inaccessible ideas pages will be grounds for an automatic rejection for participation in Google Summer of Code 2014.
     * https://github.com/openframeworks/openFrameworks/wiki/GSoC-2014-Ideas
 8. What is the main development mailing list for your organization?
-    * of-dev@dev.openframeworks.cc
+    * of-dev@dev.openframeworks.cc (Subscribe/archive page [here](http://dev.openframeworks.cc/listinfo.cgi/of-dev-openframeworks.cc))
 9. What is the main IRC channel for your organization?
     * #openframeworks (freenode)
 10. Who will be your organization administrators?

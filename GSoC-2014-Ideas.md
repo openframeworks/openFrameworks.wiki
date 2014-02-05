@@ -54,11 +54,13 @@ See [issue #1068](https://github.com/openframeworks/openFrameworks/issues/1068) 
 
 ***
 
+Also, check out the [Towards 1.0 Roadmap](https://docs.google.com/document/d/1GjgjQZCHTcOD3cT9OFSl0AZ1nhfYwwvxTl5L4OJE6qA/pub), many more ideas here that could be fashioned into a project proposal.
+
+***
+
 If you're interested in being a mentor, add your name here. If there is a specific project you'd like to mentor, add the project in the ideas section. Otherwise, list any general areas of projects you'd be interested in mentoring.
 
 # Mentors:
-
-* Add your name here (with topic ares you could mentor)!
 
 * Christopher Baker @bakercp ofSketch, Typography, Networking, Raspberry Pi, Internationalization, etc.
 * Zach Lieberman

@@ -35,7 +35,14 @@ If you're a prospective GSoC student, read through the ideas and see if any inte
 **Prerequisites:** Web development, frontend is built with HTML/CSS/JavaScript, backend is written in Ruby.
 
 ***
-## (DRAFT) Testing framework for openFrameworks
+## openFrameworks project generator
+
+**Brief Description:** A redesign for the OF Project Generator was recently proposed that simplifies the process, handles more use cases, and is more informative about what the process of preprocessing, compiling, and linking actually involves. This project would involve reviewing and tweaking the proposed design and implementing the functionality. It would be composed of two parts, a back-end app (with command line control) and a GUI app.
+
+![](http://kikko.fr/share/of-ycam/of_project_generator-v2.png)
+
+***
+## Testing framework for openFrameworks
 
 **Brief Description:** Come up with and implement a good and comprehensive automated testing system for oF.
 This is an effort which would greatly help OF development (as we could continually check PRs for breakage), but is of sufficient size and complexity to not be done in a week or so.  

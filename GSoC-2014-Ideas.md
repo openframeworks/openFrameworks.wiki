@@ -28,9 +28,14 @@ If you're a prospective GSoC student, read through the ideas and see if any inte
 
 # Ideas:
 
-## (DRAFT) Testing framework for openFrameworks
+## ofxaddons.com
 
-_TODO_: check if this is eligible if someone has already started some work on this.
+**Brief Description:** Updates to [ofxaddons.com](http://ofxaddons.com), the directory of extensions and libraries for the OpenFrameworks creative coding toolkit. This would involve discussion, conceptualization, design, and implementation of improved functionality and interface.
+
+**Prerequisites:** Web development, frontend is built with HTML/CSS/JavaScript, backend is written in Ruby.
+
+***
+## (DRAFT) Testing framework for openFrameworks
 
 **Brief Description:** Come up with and implement a good and comprehensive automated testing system for oF.
 This is an effort which would greatly help OF development (as we could continually check PRs for breakage), but is of sufficient size and complexity to not be done in a week or so.  

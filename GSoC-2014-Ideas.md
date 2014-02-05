@@ -9,18 +9,6 @@ If openFrameworks plans to provide a proposal template for the students, it woul
 
 ***
 
-If you're interested in being a mentor, add your name here. If there is a specific project you'd like to mentor, add the project in the ideas section. Otherwise, list any general areas of projects you'd be interested in mentoring.
-
-# Mentors:
-
-* Add your name here (with topic ares you could mentor)!
-
-* Christopher Baker @bakercp ofSketch, Typography, Networking, Raspberry Pi, Internationalization, etc.
-* Zach Lieberman
-* Also: of-dev list at large.
-
-***
-
 If you're active in the openFrameworks community and have an idea that you would feel comfortable mentoring, feel free to add it. If you have an idea but need to find a suitable mentor, please bring it up on the [oF mailing list](http://dev.openframeworks.cc/listinfo.cgi/of-dev-openframeworks.cc); others can help you develop the idea and may volunteer to mentor.
 
 If you're a prospective GSoC student, read through the ideas and see if any interest you. But note that these are ideas, not project proposals; they may need details filled in or expanded to make a good project. Find an area that interests you and start a discussion on the [oF mailing list](http://dev.openframeworks.cc/listinfo.cgi/of-dev-openframeworks.cc), even if it's just by asking more about the topic. A good proposal will be clear about the problem to be solved, the history of work in that area, and the specifics of the approach that the GSoC project will take. You can find some of those answers by reading the code and the issue tracker and searching the list archives, but discussing the idea with interested developers is a great way for both the student and mentor to reach an understanding of exactly what is to be accomplished.
@@ -62,6 +50,19 @@ See openframeworks/openFrameworks#1068 for some discussion and some preliminary 
 **Proposed by:** Christoph Buchner (bilderbuchi)
 
 **Mentor:** N.N.
+
+
+***
+
+If you're interested in being a mentor, add your name here. If there is a specific project you'd like to mentor, add the project in the ideas section. Otherwise, list any general areas of projects you'd be interested in mentoring.
+
+# Mentors:
+
+* Add your name here (with topic ares you could mentor)!
+
+* Christopher Baker @bakercp ofSketch, Typography, Networking, Raspberry Pi, Internationalization, etc.
+* Zach Lieberman
+* Also: of-dev list at large.
 
 ***
 

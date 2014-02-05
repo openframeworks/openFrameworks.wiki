@@ -12,7 +12,7 @@ A good proposal will be clear about the problem to be solved, the history of wor
 ***
 # Ideas:
 
-## ofxaddons.com
+### ofxaddons.com
 
 **Brief Description:** Updates to [ofxaddons.com](http://ofxaddons.com), the directory of extensions and libraries for the OpenFrameworks creative coding toolkit. This would involve discussion, conceptualization, design, and implementation of improved functionality and interface.
 

@@ -58,9 +58,9 @@ See [issue #1068](https://github.com/openframeworks/openFrameworks/issues/1068) 
 
 ## ofSketch
 
-![](https://www.evernote.com/shard/s94/sh/49525a73-babe-4df6-9035-3dbfd7192296/f9e26c3a1f0d7fb9a0c1d156d8499a9a)
+![](https://www.evernote.com/shard/s94/sh/49525a73-babe-4df6-9035-3dbfd7192296/f9e26c3a1f0d7fb9a0c1d156d8499a9a/res/34f8aece-5e9d-42f5-9600-4632883e2ce5/skitch.png)
 
-![](https://www.evernote.com/shard/s94/sh/5e9ec6bf-1c57-426a-a104-037c46db0dc0/61b939559a8f9ab213df27adb5c37be1)
+![](https://www.evernote.com/shard/s94/sh/5e9ec6bf-1c57-426a-a104-037c46db0dc0/61b939559a8f9ab213df27adb5c37be1/res/1eeb0a8c-1652-435f-9a94-fdcd6a60e82c/skitch.png)
 
 An early prototype video is [here](https://vimeo.com/75557811).
 

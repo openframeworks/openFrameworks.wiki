@@ -76,11 +76,6 @@ An early prototype video is [here](https://vimeo.com/75557811).
 
 **Mentor:** Christopher Baker (bakercp)
 
-## OF 1.0 Roadmap
-
-Last summer, a roadmap for working toward OF 1.0 release was created, spanning all areas from core functionality, extensions, to community. It contains many more ideas, big and small, that could be fashioned into a project proposal.
-https://docs.google.com/document/d/1GjgjQZCHTcOD3cT9OFSl0AZ1nhfYwwvxTl5L4OJE6qA/pub
-
 ***
 
 # Mentors:

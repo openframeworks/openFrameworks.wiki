@@ -56,6 +56,28 @@ See [issue #1068](https://github.com/openframeworks/openFrameworks/issues/1068) 
 **Mentor:** N.N.
 
 
+## ofSketch
+
+![](https://www.evernote.com/shard/s94/sh/49525a73-babe-4df6-9035-3dbfd7192296/f9e26c3a1f0d7fb9a0c1d156d8499a9a)
+
+![](https://www.evernote.com/shard/s94/sh/5e9ec6bf-1c57-426a-a104-037c46db0dc0/61b939559a8f9ab213df27adb5c37be1)
+
+An early prototype video is [here](https://vimeo.com/75557811).
+
+**Brief Description:** Further develop a browser-based Processing-like IDE for openFrameworks.  This IDE, modeled after the Processing IDE is meant to allow users to quickly test short sections of code and create sketches.  Ideally it will be well-integrated with the Project Generator (see above).
+
+**Expected results:**
+
+* A simple sketch-based openFrameworks IDE that runs in the web, allowing users to program quickly, access documentation and try their ideas quickly without the need to setup a complicated IDE like XCode.
+
+**Prerequisites:** Knowledge of web interface design will be useful, UI/UX experience will be very useful, and experience with the openFrameworks core will also be useful, but not required.
+
+**Skill level:** medium
+
+**Proposed by:** Christoph Baker (bakercp)
+
+**Mentor:** Christopher Baker (bakercp)
+
 ## OF 1.0 Roadmap
 
 Last summer, a roadmap for working toward OF 1.0 release was created, spanning all areas from core functionality, extensions, to community. It contains many more ideas, big and small, that could be fashioned into a project proposal.

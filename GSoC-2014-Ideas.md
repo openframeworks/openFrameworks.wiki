@@ -89,6 +89,8 @@ If you're interested in being a mentor, add your name here. If there is a specif
 
 * Christopher Baker ([openLab](http://olab.io), [SAIC](http://www.saic.edu/academics/departments/ats/)) 
 * Zach Lieberman
+* Patricio Gonzales Vivo (project generator)
+* Theo Watson (testing framework)
 * Also: of-dev list at large.
 
 ***

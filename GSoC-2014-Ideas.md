@@ -87,7 +87,7 @@ https://docs.google.com/document/d/1GjgjQZCHTcOD3cT9OFSl0AZ1nhfYwwvxTl5L4OJE6qA/
 
 If you're interested in being a mentor, add your name here. If there is a specific project you'd like to mentor, add the project in the ideas section. Otherwise, list any general areas of projects you'd be interested in mentoring.
 
-* Christopher Baker @bakercp ofSketch, Typography, Networking, Raspberry Pi, Internationalization, etc.
+* Christopher Baker ([openLab](http://olab.io), [SAIC](http://www.saic.edu/academics/departments/ats/)) 
 * Zach Lieberman
 * Also: of-dev list at large.
 
@@ -128,4 +128,4 @@ If you're interested in being a mentor, add your name here. If there is a specif
 16. Are you an established or larger organization who would like to vouch for a new organization applying this year? If so, please list their name(s) here.
     * no
 17. What will you do to encourage that your accepted students stick with the project after Google Summer of Code concludes?
-    * As mentioned above, students will be fully integrated into the of-dev and larger OF community during the period of their projects. It is our hope that this experience will encourage them to continue participating and contributing, whether this is by continuing to develop the same project or working on some other aspect of OF development and outreach. We also play to feature the results of their projects very publicly on the OF blog and social media, building support and recognition for their efforts.
+    * As mentioned above, students will be fully integrated into the of-dev and larger OF community during the period of their projects. It is our hope that this experience will encourage them to continue participating and contributing, whether this is by continuing to develop the same project or working on some other aspect of OF development and outreach. We also plan to feature the results of their projects very publicly on the OF blog and social media, building support and recognition for their efforts and creative potential.

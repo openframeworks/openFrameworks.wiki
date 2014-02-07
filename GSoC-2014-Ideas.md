@@ -23,8 +23,20 @@ A good proposal will be clear about the problem to be solved, the history of wor
 
 **Brief Description:** A redesign for the OF Project Generator was recently proposed that simplifies the process, handles more use cases, and is more informative about what the process of preprocessing, compiling, and linking actually involves. This project would involve reviewing and tweaking the proposed design and implementing the functionality. It would be composed of two parts, a back-end app (with command line control) and a GUI app.
 
+One of the largest challenges with getting beginners interested in C++ programming is dealing with different IDEs and making it easy to create new projects, modify existing projects, and deal with things like include paths, linking options and scripts to move resources around.  This project will help address that, to allow users to spend less time fixing compile issues and more time sketching in code. 
+
 ![](http://kikko.fr/share/of-ycam/of_project_generator-v2.png)
 
+
+Expected results:
+
+The creation of a library for parsing, modifying and saving project files for common IDEs.  A graphical front end specific to openFrameworks that extends the current project generator with a host of new options and improvements. 
+
+Skill level: medium?
+
+Proposed by: Zach Lieberman (ofZach)
+
+Mentor: Zach Lieberman
 
 ## Apothecary: library dependency potion handler
 

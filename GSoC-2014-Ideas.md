@@ -98,6 +98,7 @@ If you're interested in being a mentor, add your name here. If there is a specif
 * Zach Lieberman
 * Patricio Gonzales Vivo (project generator)
 * Theo Watson (testing framework)
+* Dan Wilcox
 * Also: of-dev list at large.
 
 ***

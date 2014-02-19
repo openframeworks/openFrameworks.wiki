@@ -118,38 +118,38 @@ If you're interested in being a mentor, add your name here. If there is a specif
 #Application questions
 
 1. Describe your organization.
-* openFrameworks is an open source C++ toolkit designed to assist the creative process by providing a simple and intuitive framework for experimentation. The code is written to be massively cross-compatible. Right now we support five operating systems (Windows, OSX, Linux, iOS, Android) and four IDEs (XCode, Code::Blocks, and Visual Studio and Eclipse). The API is designed to be minimal and easy to grasp. We are a diverse community of hackers, artists, designers, students, teachers from all over the world.
+     * openFrameworks is an open source C++ toolkit designed to assist the creative process by providing a simple and intuitive framework for experimentation. The code is written to be massively cross-compatible. Right now we support five operating systems (Windows, OSX, Linux, iOS, Android) and four IDEs (XCode, Code::Blocks, and Visual Studio and Eclipse). The API is designed to be minimal and easy to grasp. We are a diverse community of hackers, artists, designers, students, teachers from all over the world.
 2. Why is your organization applying to participate in Google Summer of Code 2014? What do you hope to gain by participating?
-* openFrameworks has long been associated with education, but we've never had sponsorship support for the project. Although it's not a teaching tool, per-se, it was designed to make programming in C++ easier for artists, designers and others who don't necessarily have a CS background or degree. We're an active community and would love to have stronger connections to students in the GSOC, and we've been heartened to see how beneficial it's been to Processing and other similar projects.
+     * openFrameworks has long been associated with education, but we've never had sponsorship support for the project. Although it's not a teaching tool, per-se, it was designed to make programming in C++ easier for artists, designers and others who don't necessarily have a CS background or degree. We're an active community and would love to have stronger connections to students in the GSOC, and we've been heartened to see how beneficial it's been to Processing and other similar projects.
 3. Has your organization participated in past Google Summer of Codes? (yes/no)
-* no
+     * no
 4. If you answered “yes” to the question above, please summarize your involvement and the successes and challenges of your participation. Please also list your pass/fail rate for each year.
-* n/a
+     * n/a
 5. If your organization has not previously participated in Google Summer of Code, have you applied in the past? If so, for what year(s)?
-* no
+     * no
 6. What Open Source Initiative approved license(s) does your project use?
-* MIT license http://openframeworks.cc/about/license.html
+     * MIT license http://openframeworks.cc/about/license.html
 7. What is the URL for your Ideas list? This is the most important part of your proposal. Please make sure we can access it and it is complete when you submit this proposal. “Placeholder” or inaccessible ideas pages will be grounds for an automatic rejection for participation in Google Summer of Code 2014.
-* https://github.com/openframeworks/openFrameworks/wiki/GSoC-2014-Ideas
+     * https://github.com/openframeworks/openFrameworks/wiki/GSoC-2014-Ideas
 8. What is the main development mailing list for your organization?
-* of-dev@dev.openframeworks.cc (Subscribe/archive page [here](http://dev.openframeworks.cc/listinfo.cgi/of-dev-openframeworks.cc))
+     * of-dev@dev.openframeworks.cc (Subscribe/archive page [here](http://dev.openframeworks.cc/listinfo.cgi/of-dev-openframeworks.cc))
 9. What is the main IRC channel for your organization?
-* #openframeworks (freenode)
+     * #openframeworks (freenode)
 10. Who will be your organization administrators?
-* Lauren McCarthy
-* Caitlin Morris
-* Christopher Baker
+     * Lauren McCarthy
+     * Caitlin Morris
+     * Christopher Baker
 11. What criteria did you use to select the mentors? Please be as specific as possible.
-* Mentors are all active contributing members of the of-dev mailing list and openFrameworks community as a whole. The selected mentors have teaching experience in a range of environments. All mentors have expressed a strong interest in contributing time for mentoring and have indicated that they are available throughout the mentoring timeline.
+     * Mentors are all active contributing members of the of-dev mailing list and openFrameworks community as a whole. The selected mentors have teaching experience in a range of environments. All mentors have expressed a strong interest in contributing time for mentoring and have indicated that they are available throughout the mentoring timeline.
 12. What is your plan for dealing with disappearing students? Please be as specific as possible.
-* Students will not work on their projects in isolation. Ideally, they will already be a part of the OF community and thus have reason to see the project through to a shareable result. They will also be integrated into the smaller of-dev community via the mailing list, IRC, meetups, etc. In addition to focused check-ins with their mentor, they will also share regular progress updates with the of-dev mailing list and receive further discussion and feedback from the group. These relationships will make students feel included and valued as part of the team and prevent them from disappearing. We also intend to work with students with whom the mentors have some prior connection (either from school or some external collaborations), so we can be confident in their accountability prior to beginning.
+     * Students will not work on their projects in isolation. Ideally, they will already be a part of the OF community and thus have reason to see the project through to a shareable result. They will also be integrated into the smaller of-dev community via the mailing list, IRC, meetups, etc. In addition to focused check-ins with their mentor, they will also share regular progress updates with the of-dev mailing list and receive further discussion and feedback from the group. These relationships will make students feel included and valued as part of the team and prevent them from disappearing. We also intend to work with students with whom the mentors have some prior connection (either from school or some external collaborations), so we can be confident in their accountability prior to beginning.
 13. What is your plan for dealing with disappearing mentors? Please be as specific as possible.
-* All mentors are highly active on the of-dev mailing list, which sees activity on a daily or near-daily basis. In case of a mentor being unresponsive, the organization administrators will reach out to the mentor through email, phone, and/or other networks. Other members of the mailing list have also indicated availability for support if mentors are in need of backup, discussion, or collaboration, or in case of emergency.
+     * All mentors are highly active on the of-dev mailing list, which sees activity on a daily or near-daily basis. In case of a mentor being unresponsive, the organization administrators will reach out to the mentor through email, phone, and/or other networks. Other members of the mailing list have also indicated availability for support if mentors are in need of backup, discussion, or collaboration, or in case of emergency.
 14. What steps will you take to encourage students to interact with your project's community before, during and after the program?
-* As students consider applying and develop their proposals, they are encouraged to join the of-dev mailing list and discuss their ideas and get feedback fleshing them out. Once accepted, they will give regular updates and discuss with mentors, the of-dev mailing list, and post on the OF blog to share with the entire community. At the conclusion, they will deploy their work and it will be shared with the community. Ideally, this might open conversations for future collaborations and contributions. Students could also serve as ambassadors in schools, helping to identify strong applicants for the following summer.
+     * As students consider applying and develop their proposals, they are encouraged to join the of-dev mailing list and discuss their ideas and get feedback fleshing them out. Once accepted, they will give regular updates and discuss with mentors, the of-dev mailing list, and post on the OF blog to share with the entire community. At the conclusion, they will deploy their work and it will be shared with the community. Ideally, this might open conversations for future collaborations and contributions. Students could also serve as ambassadors in schools, helping to identify strong applicants for the following summer.
 15. Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
-* Processing Foundation will vouch
+     * Processing Foundation will vouch
 16. Are you an established or larger organization who would like to vouch for a new organization applying this year? If so, please list their name(s) here.
-* no
+     * no
 17. What will you do to encourage that your accepted students stick with the project after Google Summer of Code concludes?
-* As mentioned above, students will be fully integrated into the of-dev and larger OF community during the period of their projects. It is our hope that this experience will encourage them to continue participating and contributing, whether this is by continuing to develop the same project or working on some other aspect of OF development and outreach. We also plan to feature the results of their projects very publicly on the OF blog and social media, building support and recognition for their efforts and creative potential.
+     * As mentioned above, students will be fully integrated into the of-dev and larger OF community during the period of their projects. It is our hope that this experience will encourage them to continue participating and contributing, whether this is by continuing to develop the same project or working on some other aspect of OF development and outreach. We also plan to feature the results of their projects very publicly on the OF blog and social media, building support and recognition for their efforts and creative potential.

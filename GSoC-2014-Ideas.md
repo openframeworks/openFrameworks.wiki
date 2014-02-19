@@ -4,7 +4,7 @@
 If you have an idea that you would feel comfortable mentoring, feel free to add it. If you have an idea but need to find a suitable mentor, please bring it up on the [oF mailing list](http://dev.openframeworks.cc/listinfo.cgi/of-dev-openframeworks.cc); others can help you develop the idea and may volunteer to mentor.
 
 **If you're a prospective GSoC student:**
-Read through the ideas and see if any interest you. But note that these are ideas, not project proposals; they may need details filled in or expanded to make a good project. Find an area that interests you and **start a discussion on the [oF mailing list](http://dev.openframeworks.cc/listinfo.cgi/of-dev-openframeworks.cc)**, even if it's just by asking more about the topic. Also, keep in mind that this list is just a starting point - some of the best projects are those that greatly expand on a proposed idea or are blue-sky proposals not mentioned on the ideas list at all.
+Read through the ideas and see if any interest you. But note that these are ideas, not project proposals; they may need details filled in or expanded to make a good project. Find an area that interests you and **start a discussion on the [oF-dev mailing list](http://dev.openframeworks.cc/listinfo.cgi/of-dev-openframeworks.cc)**, even if it's just by asking more about the topic. Also, keep in mind that this list is just a starting point - some of the best projects are those that greatly expand on a proposed idea or are blue-sky proposals not mentioned on the ideas list at all.
 
 A good proposal will be clear about the problem to be solved, the history of work in that area, and the specifics of the approach that the GSoC project will take. You can find some of those answers by reading the code and the issue tracker and searching the list archives, but discussing the idea with interested developers is a great way for both the student and mentor to reach an understanding of exactly what is to be accomplished.
 *(Content adapted from [git's excellent GSoC 2013 list](https://github.com/trast/git/wiki/SoC-2013-Ideas))*
@@ -18,9 +18,9 @@ A good proposal will be clear about the problem to be solved, the history of wor
 
 **Prerequisites:** Web development, frontend is built with HTML/CSS/JavaScript, backend is written in Ruby.
 
-Skill level: low/medium
+**Skill level:** low/medium
 
-Mentor: [Lauren McCarthy](mailto:laurmccarthy@gmail.com)
+**Mentor:** Write to the [oF-dev mailing list](http://dev.openframeworks.cc/listinfo.cgi/of-dev-openframeworks.cc).
 
 ## openFrameworks project generator
 
@@ -31,13 +31,13 @@ One of the largest challenges with getting beginners interested in C++ programmi
 ![](http://kikko.fr/share/of-ycam/of_project_generator-v2.png)
 
 
-Expected results:
+**Expected results:**
 
 The creation of a library for parsing, modifying and saving project files for common IDEs.  A graphical front end specific to openFrameworks that extends the current project generator with a host of new options and improvements. 
 
-Skill level: medium
+**Skill level:** medium
 
-Proposed by: Zach Lieberman (ofZach)
+**Proposed by:** Zach Lieberman (ofZach)
 
 Possible mentors: [Zach Lieberman](mailto:zachary.lieberman@gmail.com), [Patricio Gonzales Vivo](mailto:patriciogonzalezvivo@gmail.com)
 
@@ -55,8 +55,7 @@ https://github.com/danomatika/apothecary
 
 **Proposed by:** Zach Lieberman
 
-**Mentor:** Write to of-dev list.
-
+**Mentor:** Write to the [oF-dev mailing list](http://dev.openframeworks.cc/listinfo.cgi/of-dev-openframeworks.cc).
 
 ## Testing framework for openFrameworks
 

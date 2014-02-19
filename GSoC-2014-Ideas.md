@@ -4,7 +4,7 @@
 If you have an idea that you would feel comfortable mentoring, feel free to add it. If you have an idea but need to find a suitable mentor, please bring it up on the [oF mailing list](http://dev.openframeworks.cc/listinfo.cgi/of-dev-openframeworks.cc); others can help you develop the idea and may volunteer to mentor.
 
 **If you're a prospective GSoC student:**
-Read through the ideas and see if any interest you. But note that these are ideas, not project proposals; they may need details filled in or expanded to make a good project. Find an area that interests you and start a discussion on the [oF mailing list](http://dev.openframeworks.cc/listinfo.cgi/of-dev-openframeworks.cc), even if it's just by asking more about the topic. Also, keep in mind that this list is just a starting point - some of the best projects are those that greatly expand on a proposed idea or are blue-sky proposals not mentioned on the ideas list at all.
+Read through the ideas and see if any interest you. But note that these are ideas, not project proposals; they may need details filled in or expanded to make a good project. Find an area that interests you and **start a discussion on the [oF mailing list](http://dev.openframeworks.cc/listinfo.cgi/of-dev-openframeworks.cc)**, even if it's just by asking more about the topic. Also, keep in mind that this list is just a starting point - some of the best projects are those that greatly expand on a proposed idea or are blue-sky proposals not mentioned on the ideas list at all.
 
 A good proposal will be clear about the problem to be solved, the history of work in that area, and the specifics of the approach that the GSoC project will take. You can find some of those answers by reading the code and the issue tracker and searching the list archives, but discussing the idea with interested developers is a great way for both the student and mentor to reach an understanding of exactly what is to be accomplished.
 *(Content adapted from [git's excellent GSoC 2013 list](https://github.com/trast/git/wiki/SoC-2013-Ideas))*
@@ -18,6 +18,9 @@ A good proposal will be clear about the problem to be solved, the history of wor
 
 **Prerequisites:** Web development, frontend is built with HTML/CSS/JavaScript, backend is written in Ruby.
 
+Skill level: low/medium
+
+Mentor: [Lauren McCarthy](mailto:laurmccarthy@gmail.com)
 
 ## openFrameworks project generator
 
@@ -32,19 +35,28 @@ Expected results:
 
 The creation of a library for parsing, modifying and saving project files for common IDEs.  A graphical front end specific to openFrameworks that extends the current project generator with a host of new options and improvements. 
 
-Skill level: medium?
+Skill level: medium
 
 Proposed by: Zach Lieberman (ofZach)
 
-Mentor: Zach Lieberman
+Possible mentors: [Zach Lieberman](mailto:zachary.lieberman@gmail.com), [Patricio Gonzales Vivo](mailto:patriciogonzalezvivo@gmail.com)
 
 ## Apothecary: library dependency potion handler
 
-Dan Wilcox created an OpenFrameworks library apothecary that mixes formulas and potions to build and update the C/C++ lib dependencies. It's basically a simple build system using Bash scripting inspired by Homebrew. Individual libraries are separated into formula scripts which abstract the download, build, copy, and clean actions to increase flexibility and maintainability. The main apothecary script processes these formulas, runs the appropriate actions, and puts things "in the right place".
+**Brief Description:** Dan Wilcox created an OpenFrameworks library apothecary that mixes formulas and potions to build and update the C/C++ lib dependencies. It's basically a simple build system using Bash scripting inspired by Homebrew. Individual libraries are separated into formula scripts which abstract the download, build, copy, and clean actions to increase flexibility and maintainability. The main apothecary script processes these formulas, runs the appropriate actions, and puts things "in the right place".
 
 It could use some updating and extending of functionality, adding more scripts for support of more platforms.
 
 https://github.com/danomatika/apothecary
+
+**Prerequisites:** Knowledge of C/C++, Bash scripting.
+
+**Skill level:** medium/high
+
+**Proposed by:** Zach Lieberman
+
+**Mentor:** Write to of-dev list.
+
 
 ## Testing framework for openFrameworks
 
@@ -59,13 +71,13 @@ See [issue #1068](https://github.com/openframeworks/openFrameworks/issues/1068) 
 * An automated testing script/program (preferable using an established testing framework) which can be run either manually on multiple platforms or during a run of [the build server](http://videosynthesis.net/oftesting/), and is easily extensible.
 * Written tests for a significant/meaningful portion of the OF codebase.
 
-**Prerequisites:** Knowledge of software testing will certainly be useful. Language will probably be C++, or maybe Python?
+**Prerequisites:** Knowledge of software testing will certainly be useful. Language will probably be C++, or maybe Python.
 
-**Skill level:** medium/high?
+**Skill level:** medium/high
 
 **Proposed by:** Christoph Buchner (bilderbuchi)
 
-**Mentor:** N.N.
+**Mentor:** [Theo Watson](mailto:theo@openframeworks.cc)
 
 
 ## ofSketch
@@ -96,8 +108,8 @@ If you're interested in being a mentor, add your name here. If there is a specif
 
 * Christopher Baker ([openLab](http://olab.io), [SAIC](http://www.saic.edu/academics/departments/ats/)) 
 * Zach Lieberman
-* Patricio Gonzales Vivo (project generator)
-* Theo Watson (testing framework)
+* Patricio Gonzales Vivo 
+* Theo Watson
 * Dan Wilcox
 * Also: of-dev list at large.
 

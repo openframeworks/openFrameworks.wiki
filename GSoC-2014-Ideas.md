@@ -12,16 +12,6 @@ A good proposal will be clear about the problem to be solved, the history of wor
 ***
 # Ideas:
 
-## ofxaddons.com
-
-**Brief Description:** Updates to [ofxaddons.com](http://ofxaddons.com), the directory of extensions and libraries for the OpenFrameworks creative coding toolkit. This would involve discussion, conceptualization, design, and implementation of improved functionality and interface.
-
-**Prerequisites:** Web development, frontend is built with HTML/CSS/JavaScript, backend is written in Ruby.
-
-**Skill level:** low/medium
-
-**Mentor:** Write to the [oF-dev mailing list](http://dev.openframeworks.cc/listinfo.cgi/of-dev-openframeworks.cc).
-
 ## openFrameworks project generator
 
 **Brief Description:** A redesign for the OF Project Generator was recently proposed that simplifies the process, handles more use cases, and is more informative about what the process of preprocessing, compiling, and linking actually involves. This project would involve reviewing and tweaking the proposed design and implementing the functionality. It would be composed of two parts, a back-end app (with command line control) and a GUI app.
@@ -98,6 +88,16 @@ An early prototype video is [here](https://vimeo.com/75557811).
 **Proposed by:** Christoph Baker (bakercp)
 
 **Mentor:** Christopher Baker (bakercp)
+
+## ofxaddons.com
+
+**Brief Description:** Updates to [ofxaddons.com](http://ofxaddons.com), the directory of extensions and libraries for the OpenFrameworks creative coding toolkit. This would involve discussion, conceptualization, design, and implementation of improved functionality and interface.
+
+**Prerequisites:** Web development, frontend is built with HTML/CSS/JavaScript, backend is written in Ruby.
+
+**Skill level:** low/medium
+
+**Mentor:** Write to the [oF-dev mailing list](http://dev.openframeworks.cc/listinfo.cgi/of-dev-openframeworks.cc).
 
 ***
 

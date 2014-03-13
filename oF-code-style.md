@@ -31,7 +31,7 @@ string name; // Comment C
 * The `public`, `protected`, and `private` keywords should be indented inside the class with the function declarations indented as well.
 ```cpp        
  // Wrong
- class myClass {
+ class myClass{
  
  public:
      myClass();
@@ -40,7 +40,7 @@ string name; // Comment C
  };
  
  // Correct
- class myClass {
+ class myClass{
  
      public:
          myClass();
@@ -90,11 +90,11 @@ char itemDelimiter = '\t';
 OF Core class names start with "of". eg ofTexture.  Addon authors are encouraged to use the "ofx" prefix.
 ```cpp       
 // Wrong
-class OFCoolClass {
+class OFCoolClass{
 ...
 
 // Correct
-class ofCoolClass {
+class ofCoolClass{
 ...
 
 ```

@@ -1,8 +1,3 @@
-## Documentation Tips
-
-### Examples
-- [ofColor.h](https://github.com/openframeworks/openFrameworks/blob/feature-documentation/libs/openFrameworks/types/ofColor.h) and [ofColor.cpp](https://github.com/openframeworks/openFrameworks/blob/feature-documentation/libs/openFrameworks/types/ofColor.cpp)
-
 ## Doxygen Style Guidelines
 
 > Do not fix bugs in this branch.  If you find a bug, file an issue [here](https://github.com/openframeworks/openFrameworks/issues) and fix it in a separate pull pull request.
@@ -120,6 +115,9 @@ Other useful tags:
 `\sa` is the "see also" tag.  Useful for creating hyperlinks between documentation blocks.
 `\warning` For including "must not miss" warnings.  For example, if the user is required to free memory, etc.
 
+### Examples
+- [ofColor.h](https://github.com/openframeworks/openFrameworks/blob/feature-documentation/libs/openFrameworks/types/ofColor.h) and [ofColor.cpp](https://github.com/openframeworks/openFrameworks/blob/feature-documentation/libs/openFrameworks/types/ofColor.cpp)
+
 ## Setting Up Doxygen for Local Testing
 
 1. Download an executable doxygen binary for your platform.  Downloads for OSX, Windows and Linux can be downloaded [here](http://www.stack.nl/~dimitri/doxygen/download.html#srcbin).
@@ -128,8 +126,6 @@ Other useful tags:
 
 
 ![](https://www.evernote.com/shard/s94/sh/d39ce2ac-25f8-406b-bfee-fb0412d40ddd/0c3e46d4e558374075dd2af2d8d38d60/deep/0/Doxygen-GUI-frontend-(-Users-bakercp-Programming-c-cpp-of-my-openFrameworks_DOC-libs-openFrameworksCompiled-project-doxygen-Doxyfile).png)
-
-
 
 ## Submitting Documentation
 

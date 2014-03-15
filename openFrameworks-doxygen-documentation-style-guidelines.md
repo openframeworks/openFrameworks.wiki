@@ -13,7 +13,7 @@
 
 Summarize the purpose of the class in once sentence
 
-```c++
+```cpp
 /// \class ofClassName
 /// \brief A once sentence summary of the class' function.
 ///
@@ -49,13 +49,78 @@ Summarize the purpose of the class in once sentence
 ///
 /// [1]: http://en.wikipedia.org/wiki/Lerp_(computing) "Lerp"
 ///
+class ofClassName{
+public:  ...
+};
 ```
+
+### Document the Methods
+
+```cpp
+/// \brief A once sentence description of the function's purpose.
+///
+/// If needed, you can include markdown paragraphs with all of the features
+/// (tables, links, etc) mentioned in the class documentation notes above.
+/// Sometimes, it might be nice to include a simple one or two line code
+/// snippet if the method is complex.
+///
+/// \param param0 A description of parameter 0.
+/// \param param1 A description of parameter 1.
+/// \param param2 A description of parameter 2.
+/// \param param3 A description of parameter 3.
+/// \returns The meaning of the value returned.
+int myMethod(float param0,
+             float param1,
+             float param2,
+             float param3 = 44);
+
+```
+
+### Document the Member Variables
+```cpp
+float myVariable;  ///< \brief The purpose / meaning of this variable.
+
+float myVariable2;
+    ///< \brief The purpose / meaning of this variable.  If you need to take  
+    ///<        more room to talk about your variable, you can place it below  
+    ///<        the variable.  Attempt to keep it to 80 characters width.
+```
+
+### Document the Member Variables
+```cpp
+float myVariable;  ///< \brief The purpose / meaning of this variable.
+
+float myVariable2;
+    ///< \brief The purpose / meaning of this variable.  If you need to take  
+    ///<        more room to talk about your variable, you can place it below  
+    ///<        the variable.  Attempt to keep it to 80 characters width.
+```
+
+### Document Enumerations
+
+```cpp
+    /// \brief A one line description of the enum.
+    ///
+    /// An extended descripotion of where and why the eunmeration is used.
+    /// It can be multiple lines and may contain links to other classes using
+    /// a "see also" tag.
+    enum MyEnumeration
+    {
+        VALUE_0, ///< \brief A description of VALUE_0.
+        VALUE_1  ///< \brief A description of VALUE_1.
+    };
+```
+
+Other useful tags:
+
+`\sa` is the "see also" tag.  Useful for creating hyperlinks between documentation blocks.
+`\warning` For including "must not miss" warnings.  For example, if the user is required to free memory, etc.
 
 ## Setting Up Doxygen for Local Testing
 
 1. Download an executable doxygen binary for your platform.  Downloads for OSX, Windows and Linux can be downloaded [here](http://www.stack.nl/~dimitri/doxygen/download.html#srcbin).
 2. After downloading the app, open the openFrameworks local development doxygen config file located at `$OF_ROOT/libs/openFrameworksCompiled/project/doxygen/Doxyfile_dev`.
-3. Run the doxygen app to test your changes: 
+3. Run the doxygen app to test your changes:
 
 
 ![](https://www.evernote.com/shard/s94/sh/d39ce2ac-25f8-406b-bfee-fb0412d40ddd/0c3e46d4e558374075dd2af2d8d38d60/deep/0/Doxygen-GUI-frontend-(-Users-bakercp-Programming-c-cpp-of-my-openFrameworks_DOC-libs-openFrameworksCompiled-project-doxygen-Doxyfile).png)

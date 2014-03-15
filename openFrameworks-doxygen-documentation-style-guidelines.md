@@ -1,5 +1,3 @@
-## Documenting openFrameworks with Doxygen
-
 ## Documentation Tips
 
 ### Examples

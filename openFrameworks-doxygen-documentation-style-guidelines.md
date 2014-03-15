@@ -10,8 +10,6 @@ link to that function).
 
 ### Document the Class
 
-Summarize the purpose of the class in once sentence
-
 ```cpp
 /// \class ofClassName
 /// \brief A once sentence summary of the class' function.

@@ -1,9 +1,5 @@
 ## Documenting openFrameworks with Doxygen
 
-PROGRESS:
-
-<https://github.com/openframeworks/openFrameworks/wiki/openFrameworks-doxygen-progress>
-
 ## Documentation Tips
 
 ### Examples
@@ -11,7 +7,49 @@ PROGRESS:
 
 ## Doxygen Style Guidelines
 
-- forthcoming
+> Do not fix bugs in this branch.  If you find a bug, file an issue [here](https://github.com/openframeworks/openFrameworks/issues) and fix it in a separate pull pull request.
+
+### Document the Class
+
+Summarize the purpose of the class in once sentence
+
+```c++
+/// \class ofClassName
+/// \brief A once sentence summary of the class' function.
+///
+/// A set of paragraphs to summarize any important information about the class.
+/// this section should have hard line breaks at 80 characters.  To ensure that
+/// the documentation is readable in the source files themselves.
+///
+/// Brief code examples should be indented markdown style like this:
+///
+///     ofColor myColor(127, 0, 0, 127);
+///
+///     float brightness = myColor.getBrightness(); // returns 127.
+///     float scaleFactor = brightness / limit();   // returns 127 / 255.
+///
+///     ofColor myNormalizedColor = myColor / scaleFactor;
+///                                 // Divides the red, green and blue
+///                                 // components by the scale factor.
+///
+/// By styling code in that way, it will be rendered with syntax highlighting
+/// in the rendered doxygen document.
+///
+/// [Links][1] are also useful and should be used markdown reference
+/// style to keep everything neat and orderly.
+///
+/// Tables are very useful and every attempt should be made to keep the tables
+/// with in the 80 character width limit.
+///
+/// |   Typedef     |    PixelType     | Bit Depth | Min. Value | Max. Value  |
+/// | ------------- | ---------------- | --------- | ---------- | ----------- |
+/// | `ofColor`     | `unsigned char`  | 8         | 0          | 255         |
+/// | `ofShortColor`| `unsigned short` | 16        | 0          | 65535       |
+/// | `ofFloatColor`| `float`          | _varies_  | 0.0        | 1.0         |
+///
+/// [1]: http://en.wikipedia.org/wiki/Lerp_(computing) "Lerp"
+///
+```
 
 ## Setting Up Doxygen for Local Testing
 

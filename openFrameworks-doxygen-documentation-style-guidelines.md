@@ -1,5 +1,9 @@
 ## Documenting openFrameworks with Doxygen
 
+PROGRESS:
+
+<https://github.com/openframeworks/openFrameworks/wiki/openFrameworks-doxygen-progress>
+
 ## Documentation Tips
 
 ### Examples

@@ -9,6 +9,12 @@
 
 > Do not fix bugs in this branch.  If you find a bug, file an issue [here](https://github.com/openframeworks/openFrameworks/issues) and fix it in a separate pull pull request.
 
+- Attempt to keep documentation in the header files.
+- Use complete sentences, simple words and clear grammar.
+- Freely cross-reference other classes by simply writing their `class::method()`
+(e.g. including `ofRectangle::setFromCenter()` in your class description will
+link to that function).
+
 ### Document the Class
 
 Summarize the purpose of the class in once sentence

@@ -19,7 +19,8 @@ PROGRESS:
 2. After downloading the app, open the openFrameworks local development doxygen config file located at `$OF_ROOT/libs/openFrameworksCompiled/project/doxygen/Doxyfile_dev`.
 3. Run the doxygen app to test your changes: 
 
-![](https://www.evernote.com/shard/s94/sh/d39ce2ac-25f8-406b-bfee-fb0412d40ddd/0c3e46d4e558374075dd2af2d8d38d60/res/b6b58818-8ba1-48d9-ba98-f5b770488531/skitch.png)
+
+![](https://www.evernote.com/shard/s94/sh/d39ce2ac-25f8-406b-bfee-fb0412d40ddd/0c3e46d4e558374075dd2af2d8d38d60/deep/0/Doxygen-GUI-frontend-(-Users-bakercp-Programming-c-cpp-of-my-openFrameworks_DOC-libs-openFrameworksCompiled-project-doxygen-Doxyfile).png)
 
 
 

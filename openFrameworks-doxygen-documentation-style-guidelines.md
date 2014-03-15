@@ -1,6 +1,6 @@
 ## Doxygen Style Guidelines
 
-> Do not fix bugs in this branch.  If you find a bug, file an issue [here](https://github.com/openframeworks/openFrameworks/issues) and fix it in a separate pull pull request.
+> Do not fix bugs and document at the same time.  Even if the bug is minor, please keep those changes separate.  Code changes must be reviewed more carefully and slow down the document integration process.  If you find a bug, file an issue [here](https://github.com/openframeworks/openFrameworks/issues) and fix it in a separate pull pull request.
 
 - Attempt to keep documentation in the header files.
 - Use complete sentences, simple words and clear grammar.

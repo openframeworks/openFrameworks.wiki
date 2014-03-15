@@ -3,16 +3,17 @@
 ## Documentation Tips
 
 ### Examples
--
--
--
+- [ofColor.h](https://github.com/openframeworks/openFrameworks/blob/feature-documentation/libs/openFrameworks/types/ofColor.h) and [ofColor.cpp](https://github.com/openframeworks/openFrameworks/blob/feature-documentation/libs/openFrameworks/types/ofColor.cpp)
 
 ## Doxygen Style Guidelines
+
+- forthcoming
 
 ## Setting Up Doxygen for Local Testing
 
 1. Download an executable doxygen binary for your platform.  Downloads for OSX, Windows and Linux can be downloaded [here](http://www.stack.nl/~dimitri/doxygen/download.html#srcbin).
-2. In the downloaded 
+2. After downloading the app, open the openFrameworks doxygen config file located at `$OF_ROOT/libs/openFrameworksCompiled/project/doxygen/Doxyfile`.
+3. Run the doxygen app to test your changes: https://www.evernote.com/shard/s94/sh/d39ce2ac-25f8-406b-bfee-fb0412d40ddd/0c3e46d4e558374075dd2af2d8d38d60/res/b6b58818-8ba1-48d9-ba98-f5b770488531/skitch.png
 
 ## Submitting Documentation
 

@@ -31,6 +31,8 @@ Here's a detailed description of the labels' meanings:
 
 * **automation** marks issues connected to OF automation which makes development easier - release packaging, automated testing, build/continuous integration servers, etc. _While the project generator is also an automation mechanism, it is excluded here, and should be marked by its own label_ (dark grey)
 
+* **apothecary** marks issues concerning apothecary, our library upgrade and dependency handling script (light grey).
+
 ### Milestones
 Where applicable, issues and PRs are also assigned to specific *release targets* with *Milestones* according to the [[Roadmap]] document and further considerations/common sense.
 Assigning an issue/PR to a release milestone does _not_ mean that the issue can't be fixed/merged before that release, but that the _release_ should not happen until all its assigned issues have been solved.

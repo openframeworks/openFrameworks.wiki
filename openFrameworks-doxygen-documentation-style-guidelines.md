@@ -34,7 +34,7 @@ link to that function).
 /// ofColor myNormalizedColor = myColor / scaleFactor;
 ///                             // Divides the red, green and blue
 ///                             // components by the scale factor.
-/// ~~~~~{.cpp}
+/// ~~~~~
 ///
 /// By styling code in that way, it will be rendered with syntax highlighting
 /// in the rendered doxygen document.

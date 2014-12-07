@@ -115,7 +115,7 @@ float myVariable2;
     };
 ```
 
-### Named groupes
+### Named groups
 Group functions that have something in common like this:
 ```
 

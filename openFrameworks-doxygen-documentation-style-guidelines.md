@@ -25,14 +25,16 @@ link to that function).
 ///
 /// Brief code examples should be indented markdown style like this:
 ///
-///     ofColor myColor(127, 0, 0, 127);
+/// ~~~~~{.cpp}
+/// ofColor myColor(127, 0, 0, 127);
 ///
-///     float brightness = myColor.getBrightness(); // returns 127.
-///     float scaleFactor = brightness / limit();   // returns 127 / 255.
+/// float brightness = myColor.getBrightness(); // returns 127.
+/// float scaleFactor = brightness / limit();   // returns 127 / 255.
 ///
-///     ofColor myNormalizedColor = myColor / scaleFactor;
-///                                 // Divides the red, green and blue
-///                                 // components by the scale factor.
+/// ofColor myNormalizedColor = myColor / scaleFactor;
+///                             // Divides the red, green and blue
+///                             // components by the scale factor.
+/// ~~~~~{.cpp}
 ///
 /// By styling code in that way, it will be rendered with syntax highlighting
 /// in the rendered doxygen document.
@@ -113,7 +115,31 @@ float myVariable2;
     };
 ```
 
-Other useful tags:
+### Named groupes
+Group functions that have something in common like this:
+```
+
+/// \name Group 1
+/// \{
+
+void function1();
+void function2(); 
+
+/// \}
+
+/// \name Group 2
+/// \{
+
+void function3();
+void function4();
+
+/// \}
+```
+
+This improves the documentation a lot
+
+
+#### Other useful tags:
 
 `\sa` is the "see also" tag.  Useful for creating hyperlinks between documentation blocks.
 `\warning` For including "must not miss" warnings.  For example, if the user is required to free memory, etc.

@@ -24,6 +24,7 @@ Eclipse has an automatic source formatter which can be configured in detail. An 
 This config file makes sure that any new code you write already gets formatted correctly, and additionally you can select code portions and only format those by clicking Source->Format.
 ## Code::Blocks
 There's an [AStylePlugin](http://wiki.codeblocks.org/index.php?title=Source_Code_Formatter_plugin) for code::blocks. 
+It's also possible to use Uncrustify within codeblocks, a user has put together a helpful guide [here](http://forum.openframeworks.cc/t/step-by-step-guide-to-using-uncrustify-in-code-blocks/18206).
 ## Visual Studio
 If you have a supported version of Visual Studio, there is an [AStyle Extension](http://visualstudiogallery.msdn.microsoft.com/2f3f04cd-2866-4e47-a671-d1cc9cc3fb02).
 ## AStyle

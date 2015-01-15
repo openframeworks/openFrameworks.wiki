@@ -4,7 +4,6 @@ This wiki on github focuses on information related to repository work.
 
 ### openFrameworks repository
 
-* OF development [[roadmap|Roadmap]].
 * an overview of the [[git workflow|openFrameworks git workflow]] used in developing OF.
 * OF [[code style guideline|openFrameworks Coding style guidelines]].
 * OF [[Doxygen documentation guidelines|openFrameworks doxygen documentation style guidelines]].

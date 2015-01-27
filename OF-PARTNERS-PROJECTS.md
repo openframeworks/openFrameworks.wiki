@@ -18,3 +18,17 @@ Please follow the example below for each studio.  List the areas you might be in
 * Do we need to do all libs with apothecary for 0.9.0? 
 
 ***
+
+***
+
+### HELLICAR&LEWIS  
+
+**Tasks**
+* Post complete case study of Somatopia project to H&L Website ( medium ) 
+* Post complete case study of CAN project to H&L Website ( medium ) 
+* Once development starts in earnest on CAN (Community Noticeboard via oF and Node) more bugs will be filed
+
+**Questions** ( as examples in this case ) 
+* Who else is working on the RPi?
+
+***

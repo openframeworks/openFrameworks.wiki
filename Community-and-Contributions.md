@@ -1,4 +1,8 @@
-This is a work-in-progress attempt to document and explain how the openFrameworks community works in a way that helps the openFrameworks community function more smoothly and openly.
+This is a work-in-progress attempt to document and explain how the openFrameworks community works in a way that helps the openFrameworks community function more smoothly and openly. Related pages:
+
+* [Pull Request Reviews Procedure](https://github.com/openframeworks/openFrameworks/wiki/Pull-Request-Review-Procedure)
+* [Code Contribution Workflow](https://github.com/openframeworks/openFrameworks/wiki/Code-Contribution-Workflow)
+* [git workflow](https://github.com/openframeworks/openFrameworks/wiki/openFrameworks-git-workflow)
 
 ***
 

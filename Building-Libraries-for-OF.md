@@ -1,3 +1,5 @@
+This page has mostly been replaced by a more active kind of knowledge, embedded in the [Apothecary build formulas](https://github.com/openframeworks/openFrameworks/tree/master/scripts/apothecary). For example, here is the [GLFW formula](https://github.com/openframeworks/openFrameworks/blob/master/scripts/apothecary/formulas/glfw.sh). Once Apothecary is released with openFrameworks, this page should be removed.
+
 ## GLFW
 
 ### OS X

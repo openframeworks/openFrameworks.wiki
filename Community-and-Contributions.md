@@ -4,6 +4,14 @@ This is a work-in-progress attempt to document and explain how the openFramework
 * [Code Contribution Workflow](https://github.com/openframeworks/openFrameworks/wiki/Code-Contribution-Workflow)
 * [git workflow](https://github.com/openframeworks/openFrameworks/wiki/openFrameworks-git-workflow)
 
+Missing information:
+
+* What is expected of team contributors?
+* How do "projects" fit into this?
+* How do we treat each other to make sure everyone feels comfortable and respected?
+* What can we explain here to make new contributors feel welcome?
+
+CouchDB has some very clear [bylaws](http://couchdb.apache.org/bylaws.html#decisions) and CoC for describing their community.
 ***
 
 There are three categories of contributors in the openFrameworks community:

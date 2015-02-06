@@ -1,4 +1,8 @@
-after looking through all the links on the old wiki, here is everything, categorized, except for any of the workshops that start with "OF".
+Edit: Since switching to Rackspace servers in 2014, the old wiki was not migrated, and none of the links below are functional.
+
+***
+
+After looking through all the links on the old wiki, here is everything, categorized, except for any of the workshops that start with "OF".
 
 # guides / getting set up
 

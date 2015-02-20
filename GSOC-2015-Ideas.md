@@ -1,4 +1,4 @@
-This page to collects ideas for suggested openFrameworks student projects for participation in Google Summer of Code 2014
+This page to collects ideas for suggested openFrameworks student projects for participation in Google Summer of Code 2015
 
 If you're active in the openFrameworks community: If you have an idea that you would feel comfortable mentoring, feel free to add it. If you have an idea but need to find a suitable mentor, please bring it up on the oF mailing list; others can help you develop the idea and may volunteer to mentor.
 

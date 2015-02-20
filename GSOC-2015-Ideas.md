@@ -77,6 +77,14 @@ Additional development effort could also be used in exploring how dynamic librar
 - development of the ofPublish tool
 - initial proof of concept work on an examples site which collates community examples and helps you navigate them
 - proof of concept DLL / Dylib / .so pipeline for moving between different OF projects
+
+Prerequisites: Knowledge of C/C++, git
+
+Skill level: medium
+
+Proposed by: Kyle McDonald
+
+Possible mentors:  Kyle McDonald
  
 ## Installers
 
@@ -89,6 +97,13 @@ Additional development effort could also be used in exploring how dynamic librar
 - system level paths integration into project files, allowing for less breaking of projects as you move them around in your directory
 - provide system level (start menu, applications folder) integration of tools like the project generator, so that openframeworks becomes are more integrated part of the system
 
+Prerequisites: Knowledge of C/C++, Bash scripting, osx/win/linux
+
+Skill level: medium/high
+
+Proposed by: Zach Lieberman
+
+Possible mentors: Zach Lieberman /  Write to the [oF-dev mailing list](http://dev.openframeworks.cc/listinfo.cgi/of-dev-openframeworks.cc).
 
 ## Libraries management
 

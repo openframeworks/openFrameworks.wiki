@@ -48,7 +48,7 @@ Possible mentors: Christopher Baker
 
 ## Pixel density independence ##
 
-Pixel density independence deals with the issue of rendering OF content exactly the same across retina and non-retina devices, and across any other pixel scale modes which may emerge in the future. 
+**Brief Description:** Pixel density independence deals with the issue of rendering OF content exactly the same across retina and non-retina devices, and across any other pixel scale modes which may emerge in the future. 
 
 Currently on iOS devices and new-generation MacBook Pros, the retina feature means that 1 pixel on a non-retina device equals 4 pixels on a retina device under its default setting. Apple deal with different pixel densities by using ‘points’ for dimensions instead of pixels, so all calculations across non-retina and retina devices will be exactly the same and so will be the rendered content, irrespective of the different pixel dimensions. OF should implement the same strategy and deal with dimensions in terms of points, but also support the ability to work in pixels.
 

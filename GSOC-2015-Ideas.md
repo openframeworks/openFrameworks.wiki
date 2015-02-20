@@ -114,20 +114,21 @@ If you're interested in being a mentor, add your name here. If there is a specif
 
 #Application questions
 
-1. Describe your organization.
+**1. Describe your organization.**
      * openFrameworks is an open source C++ toolkit designed to assist the creative process by providing a simple and intuitive framework for experimentation. The code is written to be massively cross-compatible. Right now we support five operating systems (Windows, OSX, Linux, iOS, Android) and four IDEs (XCode, Code::Blocks, and Visual Studio and Eclipse). The API is designed to be minimal and easy to grasp. We are a diverse community of hackers, artists, designers, students, teachers from all over the world.
-2. Why is your organization applying to participate in Google Summer of Code 2014? What do you hope to gain by participating?
-     * openFrameworks has long been associated with education, but we've never had sponsorship support for the project. Although it's not a teaching tool, per-se, it was designed to make programming in C++ easier for artists, designers and others who don't necessarily have a CS background or degree. We're an active community and would love to have stronger connections to students in the GSOC, and we've been heartened to see how beneficial it's been to Processing and other similar projects.
+**2. Why is your organization applying to participate in Google Summer of Code 2015? What do you hope to gain by participating?**
+     * openFrameworks has long been associated with education, but we've never had formal sponsorship or serious support for the project. Although it's not a teaching tool, per-se, it was designed to make programming in C++ easier for artists, designers and others who don't necessarily have a CS background or degree. We're an active community and would love to have stronger connections to students in the GSOC, and we've been heartened to see how beneficial it's been to Processing and other similar projects.
 3. Has your organization participated in past Google Summer of Codes? (yes/no)
-     * no
+     Yes * 
+     (* we participated with one slot "donated" by processing.org (we were umbrella-ed under their application last year since our organization was not accepted)
 4. If you answered “yes” to the question above, please summarize your involvement and the successes and challenges of your participation. Please also list your pass/fail rate for each year.
-     * n/a
+     We had one student, Brandon Dorsey, work on the ofSketch project with great success (pass).  The progress was documented in this video: https://vimeo.com/97796242 and ofSketch has been used in multiple workshops and education contexts since the summer.   
 5. If your organization has not previously participated in Google Summer of Code, have you applied in the past? If so, for what year(s)?
-     * no
+     (we applied for 2014, were not accepted and were given a slot under processing / processing.org)
 6. What Open Source Initiative approved license(s) does your project use?
      * MIT license http://openframeworks.cc/about/license.html
 7. What is the URL for your Ideas list? This is the most important part of your proposal. Please make sure we can access it and it is complete when you submit this proposal. “Placeholder” or inaccessible ideas pages will be grounds for an automatic rejection for participation in Google Summer of Code 2014.
-     * https://github.com/openframeworks/openFrameworks/wiki/GSoC-2014-Ideas
+     * https://github.com/openframeworks/openFrameworks/wiki/GSOC-2015-Ideas
 8. What is the main development mailing list for your organization?
      * of-dev@dev.openframeworks.cc (Subscribe/archive page [here](http://dev.openframeworks.cc/listinfo.cgi/of-dev-openframeworks.cc))
 9. What is the main IRC channel for your organization?

@@ -65,13 +65,20 @@ We should be careful to take into account other platforms apart from apple, Andr
 
 Possible mentors: [Zach Lieberman](mailto:zachary.lieberman@gmail.com), [Patricio Gonzales Vivo](mailto:patriciogonzalezvivo@gmail.com)
 
-## Apothecary: library dependency potion handler
+## Libraries
 
-**Brief Description:** Dan Wilcox created an OpenFrameworks library apothecary that mixes formulas and potions to build and update the C/C++ lib dependencies. It's basically a simple build system using Bash scripting inspired by Homebrew. Individual libraries are separated into formula scripts which abstract the download, build, copy, and clean actions to increase flexibility and maintainability. The main apothecary script processes these formulas, runs the appropriate actions, and puts things "in the right place".
+**Brief Description:** openFrameworks at its core is a collection of outstanding 3rd parties libraries held together by a set of carefully designed bridge classes and functions that orchestrate novel interactions between these libraries and end user code.  The addition of 3rd party libraries adds features, but also makes compilation across platform and staying up-to-date quite challenging.  Thus, we must strike a balance between the number of 3rd party libraries shipped with the core and the features they offer.  In some cases the right solution is to extract portions of other generously licensed open source libraries with proper attribution.
 
-It's in need of updating and extending of functionality, adding more scripts for support of more platforms.   We're transitioning from 32 bit to 64 bit libraries and moving to embrace c++ 0x11, so there's a fair amount of work to be done to create a fully functional build system for core libraries and addons.
+Currently, libraries have to be hand built for the most part. This makes the process of upgrading versions of libraries slow. Also because we share header files between platforms, if a library upgrade is needed for one platform it means all other platforms need to upgrade.  This presents challenges when default packages (such as on Debian/Ubuntu) are well-behind the state of the art.
 
-https://github.com/danomatika/apothecary
+- Streamline 3rd party library upgrade process
+- Use / Improve Dan Wilcox's [https://github.com/danomatika/apothecary](Apothecary) system for quick and painless upgrades.
+- Consider ways we can reduce OF's dependency on 3rd party libraries. 
+- Further leverage existing libraries (e.g. Poco)
+- Host custom up-to-date ppas for Linux
+- Better leverage native shared libraries / features.
+- Upgrade all 3rd party libraries to latest versions.
+
 
 **Prerequisites:** Knowledge of C/C++, Bash scripting.
 

@@ -127,6 +127,7 @@ Read an introduction to the first version [here](http://openframeworks.cc/ofBook
 * Create the ofSketch "eject" button, allowing users to export their project to Xcode, Visual Studio, etc.
 * Add better support for ARM based platforms (Raspberry Pi 2, etc)
 * Deploy ofSketch using [Chromium Embedded Framework](https://code.google.com/p/chromiumembedded/) (CEF) or a similar system.
+* Integrate with [ofDoc](https://halfdanj.github.io/ofDocGenerator/).
 
 **Prerequisites:** Knowledge of web interface design will be useful, UI/UX experience will be very useful, and experience with the openFrameworks core will also be useful, but not required.
 

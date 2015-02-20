@@ -65,7 +65,7 @@ We should be careful to take into account other platforms apart from apple, Andr
 
 Possible mentors: [Zach Lieberman](mailto:zachary.lieberman@gmail.com), [Patricio Gonzales Vivo](mailto:patriciogonzalezvivo@gmail.com)
 
-## Libraries
+## Libraries management
 
 **Brief Description:** openFrameworks at its core is a collection of outstanding 3rd parties libraries held together by a set of carefully designed bridge classes and functions that orchestrate novel interactions between these libraries and end user code.  The addition of 3rd party libraries adds features, but also makes compilation across platform and staying up-to-date quite challenging.  Thus, we must strike a balance between the number of 3rd party libraries shipped with the core and the features they offer.  In some cases the right solution is to extract portions of other generously licensed open source libraries with proper attribution.
 

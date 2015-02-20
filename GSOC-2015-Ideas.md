@@ -22,7 +22,7 @@ One of the largest challenges with getting beginners interested in C++ programmi
 
 **Expected results:**
 
-The creation of a library for parsing, modifying and saving project files for common IDEs.  A graphical front end specific to openFrameworks that extends the current project generator with a host of new options and improvements.   We've been developing CEF wrappers for openframeworks which should greatly for this project and leads to very interesting potential tools.
+The creation of a library for parsing, modifying and saving project files for common IDEs.  A graphical front end specific to openFrameworks that extends the current project generator with a host of new options and improvements.   We've been developing CEF wrappers for openFrameworks that should be a great option for creating an easy-to-use GUI for the project generator.
 
 **Skill level:** medium
 
@@ -32,19 +32,19 @@ Possible mentors: [Zach Lieberman](mailto:zachary.lieberman@gmail.com), [Patrici
 
 ## Internationalization ##
 
-**Brief Description:** openFrameworks is an international project and must provide easy-to-use, standards-based international text / string support.  For this project, we will make default encoding for strings will be UTF-8 aware, ie all functions that receive std::string (e.g. ofToUpper()) will assume UTF-8 encoded text.   This can be accomplished through a library such as the International Components for Unicode (ICU) library, or through what POCO provides (Poco::UTF8::* functions for Unicode text transformations, digit information, UTF-8 codepoint traversal, etc).  
+**Brief Description:** openFrameworks is an international project and must provide easy-to-use, standards-based international text / string support.  For this project, we will make default encoding for strings  UTF-8 aware, i.e. all functions that receive `std::string` (e.g. `ofToUpper()`) will assume UTF-8 encoded text. This can be accomplished using the updated Unicode support provided in POCO 1.6+ provides (`Poco::UTF8::*` functions for Unicode text transformations, digit information, UTF-8 codepoint traversal, etc).  
 
 **Expected results:**
 
-- Full Unicode integration
+- Full Unicode integration and support
 - Initial Implementation of UTF-8 compatible StringUtils
-- Existing ofUtils string utilities (e.g. ofToUpper()) will point to StringUtils impl.
+- Existing `ofUtils` string utilities (e.g. `ofToUpper()`) will point to StringUtils impl.
 
 **Skill level:** medium
 
-**Proposed by:** Christopher Baker
+**Proposed by:** Christopher Baker [@bakercp](https://github.com/bakercp)
 
-Possible mentors: Christopher Baker
+Possible mentors: Christopher Baker [@bakercp](https://github.com/bakercp)
 
 ## Pixel density independence ##
 

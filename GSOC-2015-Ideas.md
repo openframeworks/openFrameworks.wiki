@@ -65,6 +65,31 @@ We should be careful to take into account other platforms apart from apple, Andr
 
 Possible mentors: [Zach Lieberman](mailto:zachary.lieberman@gmail.com), [Patricio Gonzales Vivo](mailto:patriciogonzalezvivo@gmail.com)
 
+## Examples and tutorials publishing pipeline
+
+**Brief Description:** openFrameworks has always had as it's core the methodology of showing by usage, and we've shipped the project with over 100 examples which has served us well.  We think it's time to modernize this and include more examples from the community as well as update the existing examples to show newer modern conventions of using OF.  We are also interested in finding a simple mechanism for helping people post examples and collating them in a site similar to ofxAddons.   We have initial sketches for a publishing tool that would take screenshots or video of an application, add example code to a repo and provide a few simple forms to fill out for posting an example.  The goal would be to make publishing and collecting OF examples as simple as calling a function `ofPublish()` or using a small tool that ships with openframeworks.  These examples would be easily identifiable and collated on a larger site that helps people find, favorite and share interesting example projects. 
+
+Additional development effort could also be used in exploring how dynamic libraries such as DLLs and Dylibs could be used to help make openframeworks examples easier to load and unload.  For example, projects like [VAMP](http://www.vamp-plugins.org/) use a plugin model and easily allow you to move between different authors code.  
+
+**Expected results:**
+
+- updates to examples included with the openframeworks release
+- development of the ofPublish tool
+- initial proof of concept work on an examples site which collates community examples and helps you navigate them
+- proof of concept DLL / Dylib / .so pipeline for moving between different OF projects
+ 
+## Installers
+
+**Brief Description:** openframeworks has never had any installers (besides the Linux branch) as part of it's pipeline and several of the steps involved with installing openframeworks are easy to make mistakes on.  For example, the codeblocks install on windows has very specific steps and having an installer would greatly improve peoples experience with openframeworks.  In addition, we could see installers being an important part of any package management pipeline and/or helping us create system wide path variables that help mitigate some of the fragile-ness of our directory structure approach (ie, relative paths) to includes and linking.  
+
+**Expected results:**
+
+- installer pipeline for openframeworks for all major desktop platforms
+- a common architecture for cross platform management of OF installs
+- system level paths integration into project files, allowing for less breaking of projects as you move them around in your directory
+- provide system level (start menu, applications folder) integration of tools like the project generator, so that openframeworks becomes are more integrated part of the system
+
+
 ## Libraries management
 
 **Brief Description:** openFrameworks at its core is a collection of outstanding 3rd parties libraries held together by a set of carefully designed bridge classes and functions that orchestrate novel interactions between these libraries and end user code.  The addition of 3rd party libraries adds features, but also makes compilation across platform and staying up-to-date quite challenging.  Thus, we must strike a balance between the number of 3rd party libraries shipped with the core and the features they offer.  In some cases the right solution is to extract portions of other generously licensed open source libraries with proper attribution.

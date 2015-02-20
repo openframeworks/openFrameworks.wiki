@@ -48,7 +48,7 @@ Possible mentors: Christopher Baker [@bakercp](https://github.com/bakercp)
 
 ## Pixel density independence ##
 
-**Brief Description:** Pixel density independence deals with the issue of rendering OF content exactly the same across retina and non-retina devices, and across any other pixel scale modes which may emerge in the future.
+**Brief Description:** Pixel density independence deals with the issue of rendering OF content exactly the same across displays with varying pixel densities.  This includes seamless support for retina and non-retina devices and across any other pixel scale modes which may emerge in the future (e.g. [ldpi, mdpi, hdpi, xhdpi, etc](  https://en.wikipedia.org/wiki/Pixel_density#Named_pixel_densities)).
 
 Currently on iOS devices and new-generation MacBook Pros, the retina feature means that 1 pixel on a non-retina device equals 4 pixels on a retina device under its default setting. Apple deal with different pixel densities by using ‘points’ for dimensions instead of pixels, so all calculations across non-retina and retina devices will be exactly the same and so will be the rendered content, irrespective of the different pixel dimensions. OF should implement the same strategy and deal with dimensions in terms of points, but also support the ability to work in pixels.
 
@@ -69,16 +69,16 @@ Possible mentors: [Zach Lieberman](mailto:zachary.lieberman@gmail.com), [Patrici
 
 **Brief Description:** openFrameworks at its core is a collection of outstanding 3rd parties libraries held together by a set of carefully designed bridge classes and functions that orchestrate novel interactions between these libraries and end user code.  The addition of 3rd party libraries adds features, but also makes compilation across platform and staying up-to-date quite challenging.  Thus, we must strike a balance between the number of 3rd party libraries shipped with the core and the features they offer.  In some cases the right solution is to extract portions of other generously licensed open source libraries with proper attribution.
 
-Currently, libraries have to be hand built for the most part. This makes the process of upgrading versions of libraries slow. Also because we share header files between platforms, if a library upgrade is needed for one platform it means all other platforms need to upgrade.  This presents challenges when default packages (such as on Debian/Ubuntu) are well-behind the state of the art.
+Currently, we are transitioning from hand-built libraries a home-grown scripting system called [Apothecary](https://github.com/openframeworks/openFrameworks/tree/master/scripts/apothecary).  Much has been accomplished in preparation for the next OF release, but there is still quite a bit of work needed to streamline this process across platforms.
 
 - Streamline 3rd party library upgrade process
-- Use / Improve Dan Wilcox's [https://github.com/danomatika/apothecary](Apothecary) system for quick and painless upgrades.
+- Use / Improve [Apothecary](https://github.com/openframeworks/openFrameworks/tree/master/scripts/apothecary).
+- Write and update Apothecary "Formulas" to automatically generate static 3rd party libraries for distribution.
 - Consider ways we can reduce OF's dependency on 3rd party libraries.
 - Further leverage existing libraries (e.g. Poco)
 - Host custom up-to-date ppas for Linux
 - Better leverage native shared libraries / features.
 - Upgrade all 3rd party libraries to latest versions.
-
 
 **Prerequisites:** Knowledge of C/C++, Bash scripting.
 

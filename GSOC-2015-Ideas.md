@@ -1,6 +1,6 @@
-**This page to collects ideas for suggested openFrameworks student projects for participation in [Google Summer of Code 2014](http://www.google-melange.com/gsoc/homepage/google/gsoc2014)**
+**This page to collects ideas for suggested openFrameworks student projects for participation in [Google Summer of Code 2015](http://www.google-melange.com/gsoc/homepage/google/gsoc2015)**
 
-**If you're active in the openFrameworks community:** 
+**If you're active in the openFrameworks community:**
 If you have an idea that you would feel comfortable mentoring, feel free to add it. If you have an idea but need to find a suitable mentor, please bring it up on the [oF mailing list](http://dev.openframeworks.cc/listinfo.cgi/of-dev-openframeworks.cc); others can help you develop the idea and may volunteer to mentor.
 
 **If you're a prospective GSoC student:**
@@ -16,13 +16,13 @@ A good proposal will be clear about the problem to be solved, the history of wor
 
 **Brief Description:** A redesign for the OF Project Generator was recently proposed that simplifies the process, handles more use cases, and is more informative about what the process of preprocessing, compiling, and linking actually involves. This project would involve reviewing and tweaking the proposed design and implementing the functionality. It would be composed of two parts, a back-end app (with command line control) and a GUI app.
 
-One of the largest challenges with getting beginners interested in C++ programming is dealing with different IDEs and making it easy to create new projects, modify existing projects, and deal with things like include paths, linking options and scripts to move resources around.  This project will help address that, to allow users to spend less time fixing compile issues and more time sketching in code. 
+One of the largest challenges with getting beginners interested in C++ programming is dealing with different IDEs and making it easy to create new projects, modify existing projects, and deal with things like include paths, linking options and scripts to move resources around.  This project will help address that, to allow users to spend less time fixing compile issues and more time sketching in code.
 
 ![](http://kikko.fr/share/of-ycam/of_project_generator-v2.png)
 
 **Expected results:**
 
-The creation of a library for parsing, modifying and saving project files for common IDEs.  A graphical front end specific to openFrameworks that extends the current project generator with a host of new options and improvements.   We've been developing CEF wrappers for openframeworks which should greatly for this project and leads to very interesting potential tools. 
+The creation of a library for parsing, modifying and saving project files for common IDEs.  A graphical front end specific to openFrameworks that extends the current project generator with a host of new options and improvements.   We've been developing CEF wrappers for openframeworks which should greatly for this project and leads to very interesting potential tools.
 
 **Skill level:** medium
 
@@ -48,7 +48,7 @@ Possible mentors: Christopher Baker
 
 ## Pixel density independence ##
 
-**Brief Description:** Pixel density independence deals with the issue of rendering OF content exactly the same across retina and non-retina devices, and across any other pixel scale modes which may emerge in the future. 
+**Brief Description:** Pixel density independence deals with the issue of rendering OF content exactly the same across retina and non-retina devices, and across any other pixel scale modes which may emerge in the future.
 
 Currently on iOS devices and new-generation MacBook Pros, the retina feature means that 1 pixel on a non-retina device equals 4 pixels on a retina device under its default setting. Apple deal with different pixel densities by using ‘points’ for dimensions instead of pixels, so all calculations across non-retina and retina devices will be exactly the same and so will be the rendered content, irrespective of the different pixel dimensions. OF should implement the same strategy and deal with dimensions in terms of points, but also support the ability to work in pixels.
 
@@ -59,7 +59,7 @@ We should be careful to take into account other platforms apart from apple, Andr
 - make pixel density work with ofFbo and ofTexture
 - likewise, fonts, images and anything else that uses textures
 - functions like getWidth() and getHeight() will need to return point sizes and not pixel sizes
-- ofTrueTypeFont (which already has DPI options on font loading) integrated to this new system and using screen DPI information 
+- ofTrueTypeFont (which already has DPI options on font loading) integrated to this new system and using screen DPI information
 
 **Proposed by:** Zach Lieberman (ofZach)
 
@@ -73,7 +73,7 @@ Currently, libraries have to be hand built for the most part. This makes the pro
 
 - Streamline 3rd party library upgrade process
 - Use / Improve Dan Wilcox's [https://github.com/danomatika/apothecary](Apothecary) system for quick and painless upgrades.
-- Consider ways we can reduce OF's dependency on 3rd party libraries. 
+- Consider ways we can reduce OF's dependency on 3rd party libraries.
 - Further leverage existing libraries (e.g. Poco)
 - Host custom up-to-date ppas for Linux
 - Better leverage native shared libraries / features.
@@ -144,9 +144,9 @@ An early prototype video is [here](https://vimeo.com/75557811).
 
 If you're interested in being a mentor, add your name here. If there is a specific project you'd like to mentor, add the project in the ideas section. Otherwise, list any general areas of projects you'd be interested in mentoring.
 
-* Christopher Baker ([openLab](http://olab.io), [SAIC](http://www.saic.edu/academics/departments/ats/)) 
+* Christopher Baker ([openLab](http://olab.io), [SAIC](http://www.saic.edu/academics/departments/ats/))
 * Zach Lieberman
-* Patricio Gonzales Vivo 
+* Patricio Gonzales Vivo
 * Theo Watson
 * Dan Wilcox
 * Also: of-dev list at large.
@@ -163,11 +163,11 @@ If you're interested in being a mentor, add your name here. If there is a specif
      * openFrameworks has long been associated with education, but we've never had formal sponsorship or serious support for the project. Although it's not a teaching tool, per-se, it was designed to make programming in C++ easier for artists, designers and others who don't necessarily have a CS background or degree. We're an active community and would love to have stronger connections to students in the GSOC, and we've been heartened to see how beneficial it's been to Processing and other similar projects.
 
 3. Has your organization participated in past Google Summer of Codes? (yes/no)
-     Yes * 
+     Yes *
      (* we participated with one slot "donated" by processing.org (we were umbrella-ed under their application last year since our organization was not accepted)
 
 4. If you answered “yes” to the question above, please summarize your involvement and the successes and challenges of your participation. Please also list your pass/fail rate for each year.
-     We had one student, Brandon Dorsey, work on the ofSketch project with great success (pass).  The progress was documented in this video: https://vimeo.com/97796242 and ofSketch has been used in multiple workshops and education contexts since the summer.   
+     We had one student, Brandon Dorsey, work on the ofSketch project with great success (pass).  The progress was documented in this video: https://vimeo.com/97796242 and ofSketch has been used in multiple workshops and education contexts since the summer.
 
 5. If your organization has not previously participated in Google Summer of Code, have you applied in the past? If so, for what year(s)?
      (we applied for 2014, were not accepted and were given a slot under processing / processing.org)

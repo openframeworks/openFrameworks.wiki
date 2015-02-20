@@ -40,6 +40,27 @@ Possible mentors: [Zach Lieberman](mailto:zachary.lieberman@gmail.com), [Patrici
 - Initial Implementation of UTF-8 compatible StringUtils
 - Existing ofUtils string utilities (e.g. ofToUpper()) will point to StringUtils impl.
 
+**Skill level:** medium
+
+**Proposed by:** Christopher Baker
+
+Possible mentors: Christopher Baker
+
+## Pixel density independence ##
+
+Pixel density independence deals with the issue of rendering OF content exactly the same across retina and non-retina devices, and across any other pixel scale modes which may emerge in the future. 
+
+Currently on iOS devices and new-generation MacBook Pros, the retina feature means that 1 pixel on a non-retina device equals 4 pixels on a retina device under its default setting. Apple deal with different pixel densities by using ‘points’ for dimensions instead of pixels, so all calculations across non-retina and retina devices will be exactly the same and so will be the rendered content, irrespective of the different pixel dimensions. OF should implement the same strategy and deal with dimensions in terms of points, but also support the ability to work in pixels.
+
+We should be careful to take into account other platforms apart from apple, Android has a much -more complex ecosystem so it’s probably a better reference as long as it doesn’t make things more complex than necessary for other platforms in which case it should be the exception. MS Windows High DPI support may also be considered.
+
+**Expected results:**
+
+- make pixel density work with ofFbo and ofTexture
+- likewise, fonts, images and anything else that uses textures
+- functions like getWidth() and getHeight() will need to return point sizes and not pixel sizes
+- ofTrueTypeFont (which already has DPI options on font loading) integrated to this new system and using screen DPI information 
+
 ## Apothecary: library dependency potion handler
 
 **Brief Description:** Dan Wilcox created an OpenFrameworks library apothecary that mixes formulas and potions to build and update the C/C++ lib dependencies. It's basically a simple build system using Bash scripting inspired by Homebrew. Individual libraries are separated into formula scripts which abstract the download, build, copy, and clean actions to increase flexibility and maintainability. The main apothecary script processes these formulas, runs the appropriate actions, and puts things "in the right place".

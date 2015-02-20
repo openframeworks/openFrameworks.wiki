@@ -56,10 +56,10 @@ We should be careful to take into account other platforms apart from apple, Andr
 
 **Expected results:**
 
-- make pixel density work with ofFbo and ofTexture
-- likewise, fonts, images and anything else that uses textures
-- functions like getWidth() and getHeight() will need to return point sizes and not pixel sizes
-- ofTrueTypeFont (which already has DPI options on font loading) integrated to this new system and using screen DPI information
+- Make variable pixel density work with ofFbo and ofTexture
+- Likewise, fonts, images and anything else that uses textures
+- Functions like getWidth() and getHeight() will need to return point sizes and not pixel sizes
+- `ofTrueTypeFont` (which already has DPI options on font loading) integrated to this new system and using screen DPI information
 
 **Proposed by:** Zach Lieberman (ofZach)
 

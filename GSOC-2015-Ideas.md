@@ -180,11 +180,13 @@ openFrameworks has long been associated with education, but we've never had form
 
 ### 3. Has your organization participated in past Google Summer of Codes? (yes/no)
 
-Yes _(we participated with one slot "donated" by processing.org -- we were umbrella-ed under their application last year since our organization was not accepted)_
+Yes _(we participated with one slot "donated" by processing.org -- we were umbrella-ed under their application last year since our organization was not accepted)_.
 
 ### 4. If you answered “yes” to the question above, please summarize your involvement and the successes and challenges of your participation. Please also list your pass/fail rate for each year.
 
-We had one student, Brandon Dorsey, work on the ofSketch project with great success (pass).  The progress was documented in this video: https://vimeo.com/97796242 and ofSketch has been used in multiple workshops and education contexts since the summer.
+Last year we had one student, [Brannon Dorsey](https://github.com/brannondorsey/) who worked in collaboration with mentor [Christopher Baker](https://github.com/bakercp/) to successfully release the first version of [ofSketch](https://github.com/olab-io/ofSketch) on Windows, Linux and OSX.  The project is documented in our community generated book [here](http://openframeworks.cc/ofBook/chapters/ofSketch.html).  A quick video summer can be seen [here](https://vimeo.com/97796242).  Since the summer, ofSketch has been used to teach C++ coding in numerous workshops around the country and in class settings at the School of the Art Institute of Chicago and elsewhere.  We were particularly fortunate because both mentor and student were associated with the same school ([The School of the Art Institute of Chicago](http://www.saic.edu/)), so quite a bit of in-person collaboration was possible. With the energy from the original release, development has continued and we hope to further develop this project during GSoC 2015.
+
+Our pass rate is 100%.
 
 ### 5. If your organization has not previously participated in Google Summer of Code, have you applied in the past? If so, for what year(s)?
 
@@ -192,7 +194,7 @@ We applied for 2014, were not accepted and were given a slot under processing / 
 
 ### 6. What Open Source Initiative approved license(s) does your project use?
 
-MIT license http://openframeworks.cc/about/license.html
+MIT license http://openframeworks.cc/about/license.html.
 
 ### 7. What is the URL for your Ideas list? This is the most important part of your proposal. Please make sure we can access it and it is complete when you submit this proposal. “Placeholder” or inaccessible ideas pages will be grounds for an automatic rejection for participation in Google Summer of Code 2015.
 
@@ -214,11 +216,11 @@ of-dev@dev.openframeworks.cc (Subscribe/archive page [here](http://dev.openframe
 
 ### 11. What criteria did you use to select the mentors? Please be as specific as possible.
 
-Mentors are all active contributing members of the of-dev mailing list and openFrameworks community as a whole. The selected mentors have teaching experience in a range of environments. All mentors have expressed a strong interest in contributing time for mentoring and have indicated that they are available throughout the mentoring timeline.
+Mentors are all active contributing members of the of-dev mailing list and openFrameworks community as a whole. The selected mentors have teaching experience in a range of environments. All mentors have expressed a strong interest in contributing time for mentoring and have indicated that they are available throughout the mentoring timeline.  One mentor, Christopher Baker, was a mentor for the successful ofSketch project last year.
 
 ### 12. What is your plan for dealing with disappearing students? Please be as specific as possible.
 
-Students will not work on their projects in isolation. Ideally, they will already be a part of the OF community and thus have reason to see the project through to a shareable result. They will also be integrated into the smaller of-dev community via the mailing list, IRC, meetups, etc. In addition to focused check-ins with their mentor, they will also share regular progress updates with the of-dev mailing list and receive further discussion and feedback from the group. These relationships will make students feel included and valued as part of the team and prevent them from disappearing. We also intend to work with students with whom the mentors have some prior connection (either from school or some external collaborations), so we can be confident in their accountability prior to beginning.
+Students will not work on their projects in isolation. Ideally, they will already be a part of the OF community and thus have reason to see the project through to a shareable result. They will also be integrated into the smaller of-dev community via the mailing list, IRC, meetups, etc. In addition to focused check-ins with their mentor, they will also share regular progress updates with the of-dev mailing list and receive further discussion and feedback from the group. These relationships will make students feel included and valued as part of the team and prevent them from disappearing. Building on the success of last year's project, we also aim to work with students with whom the mentors have some prior connection (either from school or some external collaborations), so we can be confident in their accountability prior to beginning.
 
 ### 13. What is your plan for dealing with disappearing mentors? Please be as specific as possible.
 
@@ -230,7 +232,7 @@ As students consider applying and develop their proposals, they are encouraged t
 
 ### 15. Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
 
-Processing Foundation has agreed to vouch for us.
+The Processing Foundation has agreed to vouch for us.
 
 ### 16. Are you an established or larger organization who would like to vouch for a new organization applying this year? If so, please list their name(s) here.
 

@@ -1,6 +1,6 @@
 **This page to collects ideas for suggested openFrameworks student projects for participation in [Google Summer of Code 2014](http://www.google-melange.com/gsoc/homepage/google/gsoc2014)**
 
-**If you're active in the openFrameworks community:** 
+**If you're active in the openFrameworks community:**
 If you have an idea that you would feel comfortable mentoring, feel free to add it. If you have an idea but need to find a suitable mentor, please bring it up on the [oF mailing list](http://dev.openframeworks.cc/listinfo.cgi/of-dev-openframeworks.cc); others can help you develop the idea and may volunteer to mentor.
 
 **If you're a prospective GSoC student:**
@@ -16,14 +16,14 @@ A good proposal will be clear about the problem to be solved, the history of wor
 
 **Brief Description:** A redesign for the OF Project Generator was recently proposed that simplifies the process, handles more use cases, and is more informative about what the process of preprocessing, compiling, and linking actually involves. This project would involve reviewing and tweaking the proposed design and implementing the functionality. It would be composed of two parts, a back-end app (with command line control) and a GUI app.
 
-One of the largest challenges with getting beginners interested in C++ programming is dealing with different IDEs and making it easy to create new projects, modify existing projects, and deal with things like include paths, linking options and scripts to move resources around.  This project will help address that, to allow users to spend less time fixing compile issues and more time sketching in code. 
+One of the largest challenges with getting beginners interested in C++ programming is dealing with different IDEs and making it easy to create new projects, modify existing projects, and deal with things like include paths, linking options and scripts to move resources around.  This project will help address that, to allow users to spend less time fixing compile issues and more time sketching in code.
 
 ![](http://kikko.fr/share/of-ycam/of_project_generator-v2.png)
 
 
 **Expected results:**
 
-The creation of a library for parsing, modifying and saving project files for common IDEs.  A graphical front end specific to openFrameworks that extends the current project generator with a host of new options and improvements. 
+The creation of a library for parsing, modifying and saving project files for common IDEs.  A graphical front end specific to openFrameworks that extends the current project generator with a host of new options and improvements.
 
 **Skill level:** medium
 
@@ -105,9 +105,9 @@ An early prototype video is [here](https://vimeo.com/75557811).
 
 If you're interested in being a mentor, add your name here. If there is a specific project you'd like to mentor, add the project in the ideas section. Otherwise, list any general areas of projects you'd be interested in mentoring.
 
-* Christopher Baker ([openLab](http://olab.io), [SAIC](http://www.saic.edu/academics/departments/ats/)) 
+* Christopher Baker ([openLab](http://olab.io), [SAIC](http://www.saic.edu/academics/departments/ats/))
 * Zach Lieberman
-* Patricio Gonzales Vivo 
+* Patricio Gonzales Vivo
 * Theo Watson
 * Dan Wilcox
 * Also: of-dev list at large.

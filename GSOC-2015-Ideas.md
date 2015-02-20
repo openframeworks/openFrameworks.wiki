@@ -118,6 +118,11 @@ The original prototype video is [here](https://vimeo.com/75557811).
 
 Read an introduction to the first version [here](http://openframeworks.cc/ofBook/chapters/ofSketch.html).
 
+Other documents:
+- [ofSketch 2014 proposal](https://docs.google.com/document/d/1YHX9v3iBmt7Y7WM1_NOZ7zus-woc8OE8lYB3epHrXII/edit?usp=sharing)
+- [ofSketch hackpad](https://hackpad.com/collection/G6spIN6QLDT)
+- [ofSketch wiki page](https://github.com/brannondorsey/ofSketch/wiki)
+
 
 **Expected results:**
 

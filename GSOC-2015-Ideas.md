@@ -80,13 +80,14 @@ Currently, we are transitioning from hand-built libraries a home-grown scripting
 - Better leverage native shared libraries / features.
 - Upgrade all 3rd party libraries to latest versions.
 
-**Prerequisites:** Knowledge of C/C++, Bash scripting.
+**Prerequisites:** Knowledge of C/C++, Bash scripting, osx/win/linux
 
 **Skill level:** medium/high
 
 **Proposed by:** Zach Lieberman
 
-**Mentor:** Write to the [oF-dev mailing list](http://dev.openframeworks.cc/listinfo.cgi/of-dev-openframeworks.cc).
+**Possible mentors:** Elliot Woods [@elliotwoods](https://github.com/elliotwoods)
+
 
 ## Testing framework for openFrameworks
 

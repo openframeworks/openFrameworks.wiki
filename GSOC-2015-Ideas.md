@@ -30,6 +30,16 @@ The creation of a library for parsing, modifying and saving project files for co
 
 Possible mentors: [Zach Lieberman](mailto:zachary.lieberman@gmail.com), [Patricio Gonzales Vivo](mailto:patriciogonzalezvivo@gmail.com)
 
+## Internationalization ##
+
+**Brief Description:** openFrameworks is an international project and must provide easy-to-use, standards-based international text / string support.  For this project, we will make default encoding for strings will be UTF-8 aware, ie all functions that receive std::string (e.g. ofToUpper()) will assume UTF-8 encoded text.   This can be accomplished through a library such as the International Components for Unicode (ICU) library, or through what POCO provides (Poco::UTF8::* functions for Unicode text transformations, digit information, UTF-8 codepoint traversal, etc).  
+
+**Expected results:**
+
+- Full Unicode integration
+- Initial Implementation of UTF-8 compatible StringUtils
+- Existing ofUtils string utilities (e.g. ofToUpper()) will point to StringUtils impl.
+
 ## Apothecary: library dependency potion handler
 
 **Brief Description:** Dan Wilcox created an OpenFrameworks library apothecary that mixes formulas and potions to build and update the C/C++ lib dependencies. It's basically a simple build system using Bash scripting inspired by Homebrew. Individual libraries are separated into formula scripts which abstract the download, build, copy, and clean actions to increase flexibility and maintainability. The main apothecary script processes these formulas, runs the appropriate actions, and puts things "in the right place".

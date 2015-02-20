@@ -108,25 +108,33 @@ See [issue #1068](https://github.com/openframeworks/openFrameworks/issues/1068) 
 
 **Mentor:** [Theo Watson](mailto:theo@openframeworks.cc)
 
-## ofSketch
+## ofSketch - Version 1.0
 
-![Early prototype ofSketch](http://www.evernote.com/shard/s94/sh/49525a73-babe-4df6-9035-3dbfd7192296/f9e26c3a1f0d7fb9a0c1d156d8499a9a/res/34f8aece-5e9d-42f5-9600-4632883e2ce5/skitch.png)
+[![](https://www.evernote.com/shard/s94/sh/96e6084b-ac26-4c18-bc38-739de6e67337/320570d31b8c5a313043a86340898d96/res/951ea239-de93-4045-ac5c-a6042f102e27/skitch.png)](https://vimeo.com/97796242)
 
-An early prototype video is [here](https://vimeo.com/75557811).
+The original prototype video is [here](https://vimeo.com/75557811).
 
-**Brief Description:** Further develop a browser-based Processing-like IDE for openFrameworks.  This IDE, modeled after the Processing IDE is meant to allow users to quickly test short sections of code and create sketches.  Ideally it will be well-integrated with the Project Generator (see above).
+**Brief Description:** [ofSketch](https://github.com/olab-io/ofSketch) is a browser-based Processing-inspired integrated development environment (IDE) for openFrameworks.  This IDE is designed to allow users to quickly test short sections of code and create sketches.  During GSoC 2014, [@bakercp](https://github.com/bakercp) and [@brannondorsey](https://github.com/brannondorsey/) successfully released an initial version of ofSketch that now runs on [Windows, Linux and OSX](https://github.com/olab-io/ofSketch/releases).  But there is still much work to be done!
+
+Read an introduction to the first version [here](http://openframeworks.cc/ofBook/chapters/ofSketch.html).
+
 
 **Expected results:**
 
-* A simple sketch-based openFrameworks IDE that runs in the web, allowing users to program quickly, access documentation and try their ideas quickly without the need to setup a complicated IDE like XCode.
+* Further refine the ofSketch user experience.
+* Add smart code completion/indexing using clang ([see this discussion](https://github.com/brannondorsey/ofSketch/wiki/Clang-Resources)).
+* Continue adding features and [squashing bugs](https://github.com/olab-io/ofSketch/issues).
+* Create the ofSketch "eject" button, allowing users to export their project to Xcode, Visual Studio, etc.
+* Add better support for ARM based platforms (Raspberry Pi 2, etc)
+* Deploy ofSketch using [Chromium Embedded Framework](https://code.google.com/p/chromiumembedded/) (CEF) or a similar system.
 
 **Prerequisites:** Knowledge of web interface design will be useful, UI/UX experience will be very useful, and experience with the openFrameworks core will also be useful, but not required.
 
 **Skill level:** medium
 
-**Proposed by:** Christoph Baker (bakercp)
+**Proposed by:** Christopher Baker [@bakercp](https://github.com/bakercp)
 
-**Mentor:** Christopher Baker (bakercp)
+**Mentor:** Christopher Baker [@bakercp](https://github.com/bakercp)
 
 ## Addon dependency management and packaging
 

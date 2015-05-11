@@ -19,7 +19,7 @@ Here's a detailed description of the labels' meanings:
 
 * **bitesize** indicates a small bug, easy to fix, probably doesn't take very long to close it. (good for beginners, hint, hint  ;) )
 
-* **fix-proposed** is set if the issue report already contains code that fixes it or a detailed solution strategy.
+* **prelim-analysis** is set if a preliminary analysis of the issue has been made (e.g. showing proposed code that fixes it, a solution strategy, a good idea what causes a bug, a good reproduction example,...)
 
 * **development-strategy** has a larger scope (to avoid having too many different labels): All issues which need greater (core)developer attention, be it due to necessary strategical decisions, API changes, style questions,... in short, stuff that should be discussed more before the coding starts.
 

@@ -1,7 +1,3 @@
-The main openFrameworks wiki can be found [here](http://wiki.openframeworks.cc).
-
-This wiki on github focuses on information related to repository work.
-
 ### openFrameworks repository
 
 * an overview of the [[git workflow|openFrameworks git workflow]] used in developing oF.

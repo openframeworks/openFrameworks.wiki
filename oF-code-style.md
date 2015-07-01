@@ -391,7 +391,7 @@ eg:  `// TODO: fix this as its not returning a value`.
 * Most importantly - please look at how other similar things in oF are named, e.g. if `ofGetSomething`, `ofEnableSomething`, `ofDisableSomething` are used.  Use your judgment to name things in a way that will be intuitive to others (not just yourself) based on the current oF API. 
 
 ##Namespaces (esp. 'std')
-Avoid `using namespace std` (globally) as disussed in #2581 and #4012. `std::` is only to be used in core (.cpp) files (and to be avoided in any core header file due to potentially introducing sneaky counter-intuitive side-effects via the global namespace). Examples and ofApp must not use`std::` as ofMain.h will still include `using namespace std;`.
+Avoid `using namespace std` (globally) as disussed in #2581 and #4012 due to potentially introducing sneaky counter-intuitive side-effects via the global namespace. `std::` is to be used in core header files. `using namespace std;` might be ok in (core) .cpp files, but only if it really improves readability (esp. in diffs). Examples and ofApp must not use`std::` as ofMain.h will still include `using namespace std;`.
 
 ###Member variable accessibility
 * There should be no public member variables except in very small data passing classes/structs. Write getters/setters for access.

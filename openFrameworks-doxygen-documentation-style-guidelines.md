@@ -56,7 +56,7 @@ public:  ...
 ### Document the Methods
 
 ```cpp
-/// \brief A once sentence description of the function's purpose.
+/// \brief A one sentence description of the function's purpose.
 ///
 /// If needed, you can include markdown paragraphs with all of the features
 /// (tables, links, etc) mentioned in the class documentation notes above.

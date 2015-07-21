@@ -12,7 +12,7 @@ link to that function).
 
 ```cpp
 /// \class ofClassName
-/// \brief A once sentence summary of the class' function.
+/// \brief A one sentence summary of the class' function.
 ///
 /// A set of paragraphs to summarize any important information about the class.
 /// this section should have hard line breaks at 80 characters.  To ensure that

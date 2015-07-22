@@ -270,6 +270,23 @@ if(longExpression
     // do something
 }
 ```
+* There is no line break between a closing curly brace and an else statement
+```cpp
+// correct
+if(...){
+    ...
+}else{
+    ...
+}
+
+//wrong
+if(...){
+    ...
+}
+else{
+    ...
+}
+```
 
 ###Comments
 * Comments have a space after the '//'

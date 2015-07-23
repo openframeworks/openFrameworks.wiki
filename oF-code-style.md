@@ -1,7 +1,7 @@
 ##The openFrameworks code style, modeled after the Qt style
 
 ###Indentation
-* Use tabs for indentation (_not spaces_) and set your tab width to 4 spaces. Keep in mind the Github source code viewer uses a tab width of 8 spaces.
+* Use _tabs_ for indentation (not spaces) and set your tab width to 4 spaces. Keep in mind the Github source code viewer uses a tab width of 8 spaces.
 * No variable and comment alignment since this is dependent on tab width
 ```cpp
 // Wrong

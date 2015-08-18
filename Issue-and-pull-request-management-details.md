@@ -11,7 +11,7 @@ Here's a detailed description of the labels' meanings:
 
 * **core/addon/example/documentation** indicates the relevant section of oF for the issue (orange-yellow colors)
 
-* **windows/linux/macOS/iOS/android** indicates the platform (blue-teal colors). Only used if the issue is limited to a subset of all platforms.
+* **windows/linux/macOS/iOS/android/linuxarm/emscripten** indicates the platform (blue-teal colors). Only used if the issue is limited to a subset of all platforms.
 
 * **critical** marks bugs which are much more important to fix than the average, e.g. crashes. (bright red)
 

@@ -23,7 +23,7 @@ Here's a detailed description of the labels' meanings:
 
 * **development-strategy** has a larger scope (to avoid having too many different labels): All issues which need greater (core)developer attention, be it due to necessary strategical decisions, API changes, style questions,... in short, stuff that should be discussed more before the coding starts.
 
-* **codeblocks/visual studio/xcode** indicate IDE-specific issues. (purplish colors)
+* **codeblocks/qtcreator/visual studio/xcode** indicate IDE-specific issues. (purplish colors)
 
 * **section-something** labels designate that issues belong to certain sections. The respective section leaders are the primary point of contact for those.
 

@@ -125,8 +125,8 @@ float myVariable2;
 
 ### Named groups
 Group functions that have something in common like this:
-```
 
+```cpp
 /// \name Group 1
 /// \{
 

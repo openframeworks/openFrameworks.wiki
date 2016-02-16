@@ -82,7 +82,8 @@ public:  ...
 /// \param param0 A description of parameter 0.
 /// \param param1 A description of parameter 1.
 /// \param param2 A description of parameter 2.
-/// \param param3 A description of parameter 3.
+/// \param param3 A description of parameter 3. This description is particularly 
+///               long so we do our best to align it and make it readable.
 /// \returns The meaning of the value returned.
 int myMethod(float param0,
              float param1,
@@ -100,12 +101,16 @@ int mySummingMethod(float param0, float param1);
 
 ### Document the Member Variables
 ```cpp
-float myVariable;  ///< \brief The purpose / meaning of this variable.
 
+/// \brief The purpose / meaning of this variable in one line.
+float myVariable;
+
+/// \brief The purpose / meaning of this variable in one line.
+///
+/// If you need to take more room to talk about your variable, you can
+/// talk about it in a paragraph like this. Attempt to keep it to 80 
+/// characters width.
 float myVariable2;
-    ///< \brief The purpose / meaning of this variable.  If you need to take  
-    ///<        more room to talk about your variable, you can place it below  
-    ///<        the variable.  Attempt to keep it to 80 characters width.
 ```
 
 ### Document Enumerations
@@ -118,8 +123,10 @@ float myVariable2;
     /// a "see also" tag.
     enum MyEnumeration
     {
-        VALUE_0, ///< \brief A description of VALUE_0.
-        VALUE_1  ///< \brief A description of VALUE_1.
+        /// \brief A description of VALUE_0.
+        VALUE_0,
+        /// \brief A description of VALUE_1.
+        VALUE_1  
     };
 ```
 
@@ -148,6 +155,7 @@ void function4();
 
 `\sa` is the "see also" tag.  Useful for creating hyperlinks between documentation blocks.
 `\warning` For including "must not miss" warnings.  For example, if the user is required to free memory, etc.
+`\throws` It is unusual for functions in openFrameworks to throw exceptions, but if you are documenting such a function, make a note of it with this tag.
 
 ### Examples
 - [ofColor.h](https://github.com/openframeworks/openFrameworks/blob/master/libs/openFrameworks/types/ofColor.h) and [ofColor.cpp](https://github.com/openframeworks/openFrameworks/blob/master/libs/openFrameworks/types/ofColor.cpp)
@@ -157,7 +165,6 @@ void function4();
 1. Download an executable doxygen binary for your platform.  Downloads for OSX, Windows and Linux can be downloaded [here](http://www.stack.nl/~dimitri/doxygen/download.html#srcbin).
 2. After downloading the app, open the openFrameworks local development doxygen config file located at `$OF_ROOT/libs/openFrameworksCompiled/project/doxygen/Doxyfile_dev`.
 3. Run the doxygen app to test your changes:
-
 
 ![](https://www.evernote.com/shard/s94/sh/d39ce2ac-25f8-406b-bfee-fb0412d40ddd/0c3e46d4e558374075dd2af2d8d38d60/deep/0/Doxygen-GUI-frontend-(-Users-bakercp-Programming-c-cpp-of-my-openFrameworks_DOC-libs-openFrameworksCompiled-project-doxygen-Doxyfile).png)
 

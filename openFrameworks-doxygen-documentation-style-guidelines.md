@@ -6,14 +6,21 @@ Doxygen is a popular in-line API documentation standard used in many open source
 
 _Inline openFrameworks documentation in Xcode._
 
-> Do not fix bugs and document at the same time.  Even if the bug is minor, please keep those changes separate.  Code changes must be reviewed more carefully and slow down the document integration process.  If you find a bug, file an issue [here](https://github.com/openframeworks/openFrameworks/issues) and fix it in a separate pull request.
+## Important notes before you get started:
 
+> _Do not fix bugs and document at the same time_.  Even if the bug is minor, _please_ keep those changes separate.  Code changes must be reviewed more carefully and slow down the document integration process.  If you find a bug, file an issue [here](https://github.com/openframeworks/openFrameworks/issues) and fix it in a separate pull request.
+> _Do not fix "style" issues outside of the documentation blocks_ while documenting. Even if they if all of those mixed up tabs and spaces and indentations are driving you absolutely crazy (we understand!) but please submit those changes in a separate pull request.
+ 
+### Other tips!
 - Attempt to keep documentation in the header files.
 - Use complete sentences, simple words and clear grammar.
+- Add hard breaks in documentation at the 80 character mark for readability.
 - Freely cross-reference other classes by simply writing their `class::method()`
 (e.g. including `ofRectangle::setFromCenter()` in your class description will
 link to that function).
-- Documentation of base classes (super classes) will automatically transfer to sub classes.  Do not re-write documentation unless the overridden function's behavior has fundamentally changed. In these cases it is recommended to use the `\copydoc` [command](https://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmdcopydoc) to avoid repetition.
+- Documentation from base classes will automatically transfer to sub classes.  Do not re-write documentation unless the overridden function's behavior has fundamentally changed. In these cases it is recommended to use the `\copydoc` [command](https://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmdcopydoc) to avoid repetition.
+- Before submitting a pull request, use the doxygen application and check for errors or missing documentation, etc.
+- If you don't understand something that you are documenting leave a `\todo` marker and ask someone for feedback.
 
 ### Document the Class
 

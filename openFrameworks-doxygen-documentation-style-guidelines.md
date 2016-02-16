@@ -131,7 +131,7 @@ enum MyEnumeration
 ```
 
 ### Named groups
-Group functions that have something in common like this:
+Names groups help organize documentation. Group functions or variables that have something in common like this:
 
 ```cpp
 /// \name Group 1

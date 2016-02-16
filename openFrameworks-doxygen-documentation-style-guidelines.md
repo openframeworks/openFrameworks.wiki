@@ -2,7 +2,7 @@
 
 Doxygen is a popular in-line API documentation standard used in many open source software projects. The comment-based markup can be automatically converted to HTML, PDF or Markdown and can be interpreted by many IDEs (e.g. Xcode) to provide inline API help.
 
-![](https://www.evernote.com/shard/s94/sh/5b59c871-ca4c-4157-aea5-6bafa3523b0d/b668bae1ead9f41e/res/bb03d5cd-dcf4-4500-9c14-ac049a702eb9/skitch.png)
+![](https://www.evernote.com/shard/s94/sh/5b59c871-ca4c-4157-aea5-6bafa3523b0d/b668bae1ead9f41e/res/83c76731-5602-4589-9983-39f6b4ff1446/skitch.png)
 
 _Inline openFrameworks documentation in Xcode._
 

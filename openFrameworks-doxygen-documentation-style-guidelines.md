@@ -150,7 +150,7 @@ void function4();
 `\warning` For including "must not miss" warnings.  For example, if the user is required to free memory, etc.
 
 ### Examples
-- [ofColor.h](https://github.com/openframeworks/openFrameworks/blob/feature-documentation/libs/openFrameworks/types/ofColor.h) and [ofColor.cpp](https://github.com/openframeworks/openFrameworks/blob/feature-documentation/libs/openFrameworks/types/ofColor.cpp)
+- [ofColor.h](https://github.com/openframeworks/openFrameworks/blob/master/libs/openFrameworks/types/ofColor.h) and [ofColor.cpp](https://github.com/openframeworks/openFrameworks/blob/master/libs/openFrameworks/types/ofColor.cpp)
 
 ## Setting Up Doxygen for Local Testing
 

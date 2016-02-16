@@ -7,6 +7,7 @@
 - Freely cross-reference other classes by simply writing their `class::method()`
 (e.g. including `ofRectangle::setFromCenter()` in your class description will
 link to that function).
+- Documentation of base classes (super classes) will transfer to sub classes.  Do not re-write documentation unless the overridden function's behavior has fundamentally changed.
 
 ### Document the Class
 

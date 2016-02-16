@@ -116,18 +116,18 @@ float myVariable2;
 ### Document Enumerations
 
 ```cpp
-    /// \brief A one line description of the enum.
-    ///
-    /// An extended description of where and why the enumeration is used.
-    /// It can be multiple lines and may contain links to other classes using
-    /// a "see also" tag.
-    enum MyEnumeration
-    {
-        /// \brief A description of VALUE_0.
-        VALUE_0,
-        /// \brief A description of VALUE_1.
-        VALUE_1  
-    };
+/// \brief A one line description of the enum.
+///
+/// An extended description of where and why the enumeration is used.
+/// It can be multiple lines and may contain links to other classes using
+/// a "see also" tag.
+enum MyEnumeration
+{
+    /// \brief A description of VALUE_0.
+    VALUE_0,
+    /// \brief A description of VALUE_1.
+    VALUE_1  
+};
 ```
 
 ### Named groups

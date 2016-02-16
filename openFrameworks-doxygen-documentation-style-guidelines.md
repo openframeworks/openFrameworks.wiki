@@ -76,6 +76,13 @@ int myMethod(float param0,
 
 ```
 
+## Function documentation in one line.
+
+```cpp
+/// \brief myMethod returns the sum of \p param0 and \param1.
+int mySummingMethod(float param0, float param1);
+```
+
 ### Document the Member Variables
 ```cpp
 float myVariable;  ///< \brief The purpose / meaning of this variable.
@@ -131,9 +138,6 @@ void function4();
 
 /// \}
 ```
-
-This improves the documentation a lot
-
 
 #### Other useful tags:
 

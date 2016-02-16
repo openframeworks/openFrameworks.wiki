@@ -9,6 +9,7 @@ _Inline openFrameworks documentation in Xcode._
 ## Important notes before you get started:
 
 > _Do not fix bugs and document at the same time_.  Even if the bug is minor, _please_ keep those changes separate.  Code changes must be reviewed more carefully and slow down the document integration process.  If you find a bug, file an issue [here](https://github.com/openframeworks/openFrameworks/issues) and fix it in a separate pull request.
+
 > _Do not fix "style" issues outside of the documentation blocks_ while documenting. Even if they if all of those mixed up tabs and spaces and indentations are driving you absolutely crazy (we understand!) but please submit those changes in a separate pull request.
  
 ### Other tips!

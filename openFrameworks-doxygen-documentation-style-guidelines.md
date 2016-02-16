@@ -93,22 +93,12 @@ float myVariable2;
     ///<        the variable.  Attempt to keep it to 80 characters width.
 ```
 
-### Document the Member Variables
-```cpp
-float myVariable;  ///< \brief The purpose / meaning of this variable.
-
-float myVariable2;
-    ///< \brief The purpose / meaning of this variable.  If you need to take  
-    ///<        more room to talk about your variable, you can place it below  
-    ///<        the variable.  Attempt to keep it to 80 characters width.
-```
-
 ### Document Enumerations
 
 ```cpp
     /// \brief A one line description of the enum.
     ///
-    /// An extended descripotion of where and why the eunmeration is used.
+    /// An extended description of where and why the enumeration is used.
     /// It can be multiple lines and may contain links to other classes using
     /// a "see also" tag.
     enum MyEnumeration

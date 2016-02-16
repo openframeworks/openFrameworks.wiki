@@ -154,9 +154,8 @@ void function4();
 
 ## Submitting Documentation
 
-1.  Clone the openFrameworks repository (you may have done this already).
-2.  Check out the `feature-documentation` branch (`git checkout feature-documentation`).
-3.  Each file pair (e.g. `ofColor.h` and `ofColor.cpp`) should be documented in their own branch off of the `feature-documentation` branch to allow clean and concise pull requests back to the `feature-documentation` branch.
-3.  To create a branch to document `ofColor.h` and `ofColor.cpp`, make sure you followed step 2 and then create a new branch called `documentation-ofColor` (`git checkout -b documentation-ofColor`).
+1.  Fork and clone a local copy of the target openFrameworks repository. If you are participating in a documentation sprint, there may be a recommended repository other than the main openFrameworks repository.
+2.  Each file pair (e.g. `ofColor.h` and `ofColor.cpp`) should be documented in their own branch to keep things clean and discussions focussed. After making a local clone, create and check out a new documentation branch for the file pair. For example, to document `ofColor.h` and `ofColor.cpp` you can create a and checkout a branch with `git checkout -b documentation-ofColor`.
 4.  You are now working with the `documentation-ofColor` branch.  Add your documentation and then push your changes to your online fork (e.g. `git push origin documentation-ofColor`).
-5.  Then go to <github.com> and issue a pull request against the <https://github.com/openframeworks/openFrameworks/tree/feature-documentation> branch.
+5.  Then go to <github.com> and issue a pull request against the <https://github.com/openframeworks/openFrameworks/> master (or the target repository in step 1).
+6.  To continue, check out the original master branch from step 1 and repeat steps 2-5.

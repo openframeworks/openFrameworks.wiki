@@ -1,5 +1,10 @@
 ## Doxygen Style Guidelines
 
+Doxygen is a popular in-line API documentation standard used in many open source software projects. The comment-based markup can be automatically converted to HTML, PDF or Markdown and can be interpreted by many IDEs (e.g. Xcode) to provide inline API help.
+
+![](https://www.evernote.com/l/AF5bWchxykxBV66la6-jUjsNtmi64erZ9B4)
+Inline openFrameworks documentation in Xcode.
+
 > Do not fix bugs and document at the same time.  Even if the bug is minor, please keep those changes separate.  Code changes must be reviewed more carefully and slow down the document integration process.  If you find a bug, file an issue [here](https://github.com/openframeworks/openFrameworks/issues) and fix it in a separate pull request.
 
 - Attempt to keep documentation in the header files.
@@ -7,7 +12,7 @@
 - Freely cross-reference other classes by simply writing their `class::method()`
 (e.g. including `ofRectangle::setFromCenter()` in your class description will
 link to that function).
-- Documentation of base classes (super classes) will transfer to sub classes.  Do not re-write documentation unless the overridden function's behavior has fundamentally changed.
+- Documentation of base classes (super classes) will automatically transfer to sub classes.  Do not re-write documentation unless the overridden function's behavior has fundamentally changed. In these cases it is recommended to use the `\copydoc` [command](https://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmdcopydoc) to avoid repetition.
 
 ### Document the Class
 

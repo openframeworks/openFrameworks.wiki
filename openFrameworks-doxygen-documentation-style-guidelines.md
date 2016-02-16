@@ -2,7 +2,7 @@
 
 Doxygen is a popular in-line API documentation standard used in many open source software projects. The comment-based markup can be automatically converted to HTML, PDF or Markdown and can be interpreted by many IDEs (e.g. Xcode) to provide inline API help.
 
-![](https://www.evernote.com/l/AF5bWchxykxBV66la6-jUjsNtmi64erZ9B4)
+![](https://www.evernote.com/shard/s94/sh/5b59c871-ca4c-4157-aea5-6bafa3523b0d/b668bae1ead9f41e/res/bb03d5cd-dcf4-4500-9c14-ac049a702eb9/skitch.png)
 Inline openFrameworks documentation in Xcode.
 
 > Do not fix bugs and document at the same time.  Even if the bug is minor, please keep those changes separate.  Code changes must be reviewed more carefully and slow down the document integration process.  If you find a bug, file an issue [here](https://github.com/openframeworks/openFrameworks/issues) and fix it in a separate pull request.

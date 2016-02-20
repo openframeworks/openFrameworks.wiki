@@ -1,4 +1,4 @@
-**Quick Links - [Inline Commenting Guide](https://github.com/openframeworks/openFrameworks/wiki/Example-In-line-Commenting-Guide) | [README Guide](https://github.com/openframeworks/openFrameworks/wiki/Examples-README.md-Guide) | Overlay Text Guide | [HOT LIST](https://docs.google.com/spreadsheets/d/1iU8w5FMV7fKB65xpSRg4Bv91ZNd3gk16kWp6_bVAc0s/edit#gid=0)**
+**Quick Links - [Inline Commenting Guide](https://github.com/openframeworks/openFrameworks/wiki/Example-In-line-Commenting-Guide) | [README Guide](https://github.com/openframeworks/openFrameworks/wiki/Examples-README.md-Guide) | [Overlay Text Guide](https://github.com/openframeworks/openFrameworks/wiki/Examples-Text-Overlay-Guide) | [HOT LIST](https://docs.google.com/spreadsheets/d/1iU8w5FMV7fKB65xpSRg4Bv91ZNd3gk16kWp6_bVAc0s/edit#gid=0)**
 
 If you're reading this, hopefully you're interested in helping make openFrameworks' examples even more useful, informative and self-describing, so they can be used most effectively with new and returning users. This document is a result of the oF Doc Sprint that took place at EDP in Denver, CO, February 17-20, 2016.
 
@@ -12,22 +12,22 @@ To expand the usefulness of the examples, we're focusing on three main areas whe
 ### In-line Code Commenting
 The most direct, and least change-heavy of the three, we're combing through the Examples, expanding the existing in-line comments, primarily in the implementation file(s) of the example (.cpp, .mm) except for where specific actions taken in the .h files are of importance to the example in question.
 
-* Best Practices Guide: Inline Commenting Guide 
-* Some excellent Examples: [customEventExample](https://github.com/openframeworks/openFrameworks/blob/master/examples/events/customEventExample/src/ofApp.cpp)
+* Best Practices Guide: [Inline Commenting Guide](https://github.com/openframeworks/openFrameworks/wiki/Example-In-line-Commenting-Guide)
+* Examples: [customEventExample](https://github.com/openframeworks/openFrameworks/blob/master/examples/events/customEventExample/src/ofApp.cpp)
 
 ### README readme readme, Everywhere
 Fully embracing the power of Github, where the project is hosted, we're creating README.md files in the root directory of each Example. We're also organizing the examples more contextually and providing category README.md files. This provides "landing pages" when browsing through the code on Github that can give you additional notes about the example without bloating the source files directly, and is also quite human readable when viewing locally on your computer. Additionally, we are dropping a screenshot .gif, .jpg, or .png alongside each README to provide a quick view of the application, making it easier to find that example you've used in the past and need again.
 
-* Best Practices Guide: README Guide. 
-* Template: AdvancedGraphics Template, EmptyTemplate. 
-* Examples: <TODO>
+* Best Practices Guide: [README Guide](https://github.com/openframeworks/openFrameworks/wiki/Examples-README.md-Guide)
+* Template: [Gist Template](https://gist.github.com/grayfuse/174e0764ebbb6dbea480) 
+* Examples: **TODO**
 
 ### Overlay Runtime Text
 Finally, we're attempting to make overlay text consistent across examples where it can be useful. This text will appear on top of the sketch at runtime, and will universally be toggleable by the h (for help) key. This gives additional contextual information to the user, in a consistent fashion, and is the go-to location (along with the README.md) for listing the function of keys, clicks, and events in the example. To note, this is not being implemented in iOS/Android examples given the differences in keyboard functionality in mobile. 
 
-* Best practices Guide: Overlay Text Guide 
-* Template: Text Overlay Template
-* Examples: <TODO>
+* Best practices Guide: [Overlay Text Guide](https://github.com/openframeworks/openFrameworks/wiki/Examples-Text-Overlay-Guide)
+* Template: [Gist Template](https://gist.github.com/crecord/84bc8440173348c5b22b)
+* Example: [easyCamExample](https://github.com/openframeworks/openFrameworks/blob/master/examples/3d/easyCamExample/src/ofApp.cpp)
 
 ## How to Help
 Instructions are aimed to make these changes as frictionless as possible for the project maintainers in Github.  

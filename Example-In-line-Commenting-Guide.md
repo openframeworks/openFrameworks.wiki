@@ -11,13 +11,13 @@ Here are a few consistencies you can bring to every example in openFrameworks.
 * Use a one line description of the example from the README.md
 * Point to the README.md
 
-`/*************************************************************************`
-`*`
-`* This Example demonstrates how to...`
-`*`
-`* For more information regarding this example take a look at the README.md`
-`*`
-`*************************************************************************/`
+```/*************************************************************************
+*
+* This Example demonstrates how to...
+*
+* For more information regarding this example take a look at the README.md
+*
+*************************************************************************/```
 
 ## General guidelines for in-line commenting
 * Group related code together, separate by a space and add a line a comment above.

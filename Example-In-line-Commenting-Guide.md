@@ -10,7 +10,8 @@ Here are a few consistencies you can bring to every example in openFrameworks.
 * Should this explicitly say "ofApp.h"?  Does this go above or below the #pragma once?
 * Use a one line description of the example from the README.md
 * Point to the README.md
-``
+
+```
     /*************************************************************************
     *
     * This Example demonstrates how to...
@@ -18,7 +19,8 @@ Here are a few consistencies you can bring to every example in openFrameworks.
     * For more information regarding this example take a look at the README.md
     *
     *************************************************************************/
-``
+```
+
 ## General guidelines for in-line commenting
 * Group related code together, separate by a space and add a line a comment above.
 * Try to systematically add a one line comment for related blocks of code inside methods, especially the blocks of code showcasing the new methods introduced in the example.
@@ -28,6 +30,7 @@ Here are a few consistencies you can bring to every example in openFrameworks.
 * Break down long lines of code into multiple lines.
 * Start your comments with a verb instead of a noun.
 * Add separators between methods such as: 
-``
+
+```
     //--------------------------------------------------------------``
-``
+```

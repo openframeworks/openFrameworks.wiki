@@ -62,4 +62,8 @@ Provide as detailed information as you can for your changes, so that its as easy
 Upon clicking on "Create pull request", you'll be alerted if there are any comments/questions on your PR, and/or if its accepted into the code-base.
 
 
+***
+To note, please check out these docs for more information on the [[openFrameworks git workflow]], the [[openFrameworks Coding style guidelines]] and the [[Issue and pull request management details]] document.
+***
+
 **That's it! Thanks in advance for helping keep openFrameworks great!**

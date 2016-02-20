@@ -1,4 +1,4 @@
-**Quick Links - [Inline Commenting Guide](https://github.com/openframeworks/openFrameworks/wiki/Example-In-line-Commenting-Guide) | [README Guide](https://github.com/openframeworks/openFrameworks/wiki/Examples-README.md-Guide) | [Overlay Text Guide](https://github.com/openframeworks/openFrameworks/wiki/Examples-Text-Overlay-Guide) | [HOT LIST](https://docs.google.com/spreadsheets/d/1iU8w5FMV7fKB65xpSRg4Bv91ZNd3gk16kWp6_bVAc0s/edit#gid=0)**
+**Quick Links - [Inline Commenting Guide](https://github.com/openframeworks/openFrameworks/wiki/Examples-In-line-Commenting-Guide) | [README Guide](https://github.com/openframeworks/openFrameworks/wiki/Examples-README.md-Guide) | [Overlay Text Guide](https://github.com/openframeworks/openFrameworks/wiki/Examples-Text-Overlay-Guide) | [HOT LIST](https://docs.google.com/spreadsheets/d/1iU8w5FMV7fKB65xpSRg4Bv91ZNd3gk16kWp6_bVAc0s/edit#gid=0)**
 
 If you're reading this, hopefully you're interested in helping make openFrameworks' examples even more useful, informative and self-describing, so they can be used most effectively with new and returning users. This document is a result of the oF Doc Sprint that took place at EDP in Denver, CO, February 17-20, 2016.
 
@@ -12,7 +12,7 @@ To expand the usefulness of the examples, we're focusing on three main areas whe
 ### In-line Code Commenting
 The most direct, and least change-heavy of the three, we're combing through the Examples, expanding the existing in-line comments, primarily in the implementation file(s) of the example (.cpp, .mm) except for where specific actions taken in the .h files are of importance to the example in question.
 
-* Best Practices Guide: [Inline Commenting Guide](https://github.com/openframeworks/openFrameworks/wiki/Example-In-line-Commenting-Guide)
+* Best Practices Guide: [Inline Commenting Guide](https://github.com/openframeworks/openFrameworks/wiki/Examples-In-line-Commenting-Guide)
 * Examples: [customEventExample](https://github.com/openframeworks/openFrameworks/blob/master/examples/events/customEventExample/src/ofApp.cpp)
 
 ### README readme readme, Everywhere

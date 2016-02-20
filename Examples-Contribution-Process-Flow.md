@@ -1,4 +1,4 @@
-### Quick Links - Inline Commenting Guide | README Guide | Overlay Text Guide | HOT LIST
+**Quick Links - Inline Commenting Guide | [README Guide](https://github.com/openframeworks/openFrameworks/wiki/Examples-README.md-Guide) | Overlay Text Guide | [HOT LIST](https://docs.google.com/spreadsheets/d/1iU8w5FMV7fKB65xpSRg4Bv91ZNd3gk16kWp6_bVAc0s/edit#gid=0)
 
 If you're reading this, hopefully you're interested in helping make openFrameworks' examples even more useful, informative and self-describing, so they can be used most effectively with new and returning users. This document is a result of the oF Doc Sprint that took place at EDP in Denver, CO, February 17-20, 2016.
 

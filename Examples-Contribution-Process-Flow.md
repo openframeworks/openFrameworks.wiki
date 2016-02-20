@@ -20,7 +20,7 @@ Fully embracing the power of Github, where the project is hosted, we're creating
 
 * Best Practices Guide: [README Guide](https://github.com/openframeworks/openFrameworks/wiki/Examples-README.md-Guide)
 * Template: [Gist Template](https://gist.github.com/grayfuse/174e0764ebbb6dbea480) 
-* Examples: **TODO**
+* Examples: [GraphicsExample](https://github.com/openframeworks/openFrameworks/tree/master/examples/graphics/graphicsExample)
 
 ### Overlay Runtime Text
 Finally, we're attempting to make overlay text consistent across examples where it can be useful. This text will appear on top of the sketch at runtime, and will universally be toggleable by the h (for help) key. This gives additional contextual information to the user, in a consistent fashion, and is the go-to location (along with the README.md) for listing the function of keys, clicks, and events in the example. To note, this is not being implemented in iOS/Android examples given the differences in keyboard functionality in mobile. 

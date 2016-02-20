@@ -1,4 +1,4 @@
-**Quick Links - Inline Commenting Guide | [README Guide](https://github.com/openframeworks/openFrameworks/wiki/Examples-README.md-Guide) | Overlay Text Guide | [HOT LIST](https://docs.google.com/spreadsheets/d/1iU8w5FMV7fKB65xpSRg4Bv91ZNd3gk16kWp6_bVAc0s/edit#gid=0)**
+**Quick Links - [Inline Commenting Guide](https://github.com/openframeworks/openFrameworks/wiki/Example-In-line-Commenting-Guide) | [README Guide](https://github.com/openframeworks/openFrameworks/wiki/Examples-README.md-Guide) | Overlay Text Guide | [HOT LIST](https://docs.google.com/spreadsheets/d/1iU8w5FMV7fKB65xpSRg4Bv91ZNd3gk16kWp6_bVAc0s/edit#gid=0)**
 
 If you're reading this, hopefully you're interested in helping make openFrameworks' examples even more useful, informative and self-describing, so they can be used most effectively with new and returning users. This document is a result of the oF Doc Sprint that took place at EDP in Denver, CO, February 17-20, 2016.
 
@@ -13,7 +13,7 @@ To expand the usefulness of the examples, we're focusing on three main areas whe
 The most direct, and least change-heavy of the three, we're combing through the Examples, expanding the existing in-line comments, primarily in the implementation file(s) of the example (.cpp, .mm) except for where specific actions taken in the .h files are of importance to the example in question.
 
 * Best Practices Guide: Inline Commenting Guide 
-* Some excellent Examples: customEventExample, <TODO>
+* Some excellent Examples: [customEventExample](https://github.com/openframeworks/openFrameworks/blob/master/examples/events/customEventExample/src/ofApp.cpp)
 
 ### README readme readme, Everywhere
 Fully embracing the power of Github, where the project is hosted, we're creating README.md files in the root directory of each Example. We're also organizing the examples more contextually and providing category README.md files. This provides "landing pages" when browsing through the code on Github that can give you additional notes about the example without bloating the source files directly, and is also quite human readable when viewing locally on your computer. Additionally, we are dropping a screenshot .gif, .jpg, or .png alongside each README to provide a quick view of the application, making it easier to find that example you've used in the past and need again.

@@ -1,37 +1,66 @@
-### :fire: Top 3 :fire:
+## :fire: Top 3 :fire:
 
 ##### [Code Liberation](http://codeliberation.github.io/CLF-slides/)  
 Introduction to C++ and openFrameworks slides. Great beginner resource.  
 > [Related Github](https://github.com/CodeLiberation/CLF-slides/tree/master/Classes_and_Workshops/openFrameworks)
 
-##### [Video Tutorials](https://www.youtube.com/playlist?list=PL4neAtv21WOmrV8z9rSzL20QpdLU1zJLr)  
+##### [Video Tutorials: openFrameworksTutorialSeries](https://www.youtube.com/playlist?list=PL4neAtv21WOmrV8z9rSzL20QpdLU1zJLr)  
 Over 50 videos on all aspects of oF.  
 > [Related Github](https://github.com/lewislepton/openFrameworksTutorialSeries)  
 
 ##### [ofBook](https://github.com/openframeworks/ofBook)
 This behemoth has chapters on introductory and advanced uses of openFrameworks, plus C++. Each chapter covers conceptual and practical aspects. :100:
 
-### Examples, Workshops, Tutorials
+## Inspiration
+[Day for Night Recode with Animated Gifs](https://github.com/ofZach/dayForNightSFPC/wiki/Sketches-%26-Contributors)  
+[Vimeo Tag](https://vimeo.com/tag:openframeworks)
+
+
+## General Examples, Workshops, Tutorials
 [colab-auckland Tutorials](https://sites.google.com/site/ofauckland/people/colab-auckland)  
 [Jeff Crouse's Code For Art](http://jeffish.com/teaching/code-for-art)  
 [of_couce_icon](https://github.com/Kj1/OF_COURCE_ICON)  
 [ofCourse](https://github.com/gianordoli/ofcourse_lecture_01_graphics)  
 [Open Frameworks Tutorials for Beginners: Ben McChesney](https://github.com/benMcChesney/Open-Frameworks-Tutorials)  
 
+## Functionality-Specific Examples
+[vision with OF](https://github.com/embeddedLance/visionWithOF) 
+[Andreas's Noise Tutorials](https://github.com/andreasmuller/NoiseWorkshop)  
+[glsl-workshop](https://github.com/talyellin/glsl-workshop)  
+[OFWorkshop_LiveCodingShaders](https://github.com/openFrameworksWorkshop/OFWorkshop_LiveCodingShaders)  
+[How to use OpenFrameworks on the Raspberry Pi](http://www.creativeapplications.net/tutorials/how-to-use-openframeworks-on-the-raspberrypi-tutorial/)  
+[Appropriating New Technologies](https://github.com/kylemcdonald/AppropriatingNewTechnologies)  
 
 
-### Inspiration
+## Video Tutorials
+[openFrameworksTutorialSeries](https://www.youtube.com/playlist?list=PL4neAtv21WOmrV8z9rSzL20QpdLU1zJLr)
 
-### Slide Decks
+
+## Slide Decks
 [A Gentle Introduction to openFrameworks (Becky Stewart)](http://www.slideshare.net/beckystewart/a-gentle-introduction-to-openframeworks)
 [Four Days of OF](http://www.slideshare.net/jetbasrawi/4-days-of-openframeworks?related=3)  
 [Introduction to Creative Coding and OpenFrameworks](http://www.slideshare.net/erikarvedson/introduction-to-creative-coding-and-openframeworks?related=2)  
 [Intro to openFrameworks](http://www.slideshare.net/kcimc/intro-to-openframeworks?related=1)  
 
-### Books
+## Books
+[Mastering openFrameworks: Creative Coding Demystified](https://www.packtpub.com/application-development/mastering-openframeworks-creative-coding-demystified) (related Github: [ofDemystified](https://github.com/firmread/ofDemystified)) (related Scribd: [Denis's Scribd](https://www.scribd.com/user/24044444/Denis-Perevalov))  
+[openFrameworks Essentials](https://www.packtpub.com/application-development/openframeworks-essentials)  
+[ofBook](https://github.com/openframeworks/ofBook)  
+[Programming Interactivity](http://www.amazon.com/Programming-Interactivity-Joshua-Noble/dp/144931144X)  
+[Nature of Code](http://natureofcode.com/) (oF examples: [Nature of Code: OF](https://github.com/superartificial/Nature-Of-Code-Open-Frameworks-Port))  
 
-### Syllabuses
+## Syllabuses
+[ MFA Design & Technology Syllabus](https://github.com/conorrussomanno/CreativeCoding_oF_F15)  
+[ofTutoring](https://github.com/brannondorsey/ofTutoring)  
+[OFCourse.io](https://github.com/ofcourseio)  
+[Jeff Crouse](http://jeffish.com/teaching/code-for-art/)  
+[AIC ArtTech 3135](http://saic-ats.github.io/ARTTECH-3135) (_[Related Github](http://saic-ats.github.io/ARTTECH-3135/syllabus.html)_)   
+[AIC ArtTech 5010](http://saic-ats.github.io/ARTTECH-5010/syllabus.html) (_[Related Github](http://saic-ats.github.io/ARTTECH-5010/)_)  
+[Chris Coleman, University of Denver, Emergent Digital Practices](http://professor.digitalcoleman.com/course-archive/edpx-3701-advanced-coding/)  
+[Golan Levin, Carnegie Museum of Art](http://golancourses.net/2016/)  
+[Workshops in Creative Coding: Computer Vision @ Goldsmiths, University of London](http://pkmital.com/home/teaching/computer-vision-workshop/)
 
-### Resources in Other Languages
-[Tado's Presentation](http://www.slideshare.net/tado/05-beyond-interaction2nd-editionresonate-13) _Japanese_  
+## Resources in Other Languages
+[Tado's Presentation](http://www.slideshare.net/tado/05-beyond-interaction2nd-editionresonate-13) _Japanese_ 
+[Beyond Interaction](https://github.com/tado/BeyondInteraction) _Japanese_   
 [ofCourse](http://www.ofcourse.io/)  _Chinese_

@@ -15,6 +15,10 @@ This behemoth has chapters on introductory and advanced uses of openFrameworks, 
 [Day for Night Recode with Animated Gifs](https://github.com/ofZach/dayForNightSFPC/wiki/Sketches-%26-Contributors)  
 [Vimeo Tag](https://vimeo.com/tag:openframeworks)
 
+## Forums
+[Main OF Forum](https://forum.openframeworks.cc)  
+[SAIC Forum (public)](http://talk.olab.io/c/tools/openframeworks)  
+[EDP Forum](edpforums.org/)  
 
 ## General Examples, Workshops, Tutorials
 [colab-auckland Tutorials](https://sites.google.com/site/ofauckland/people/colab-auckland)  
@@ -64,3 +68,13 @@ This behemoth has chapters on introductory and advanced uses of openFrameworks, 
 [Tado's Presentation](http://www.slideshare.net/tado/05-beyond-interaction2nd-editionresonate-13) _Japanese_ 
 [Beyond Interaction](https://github.com/tado/BeyondInteraction) _Japanese_   
 [ofCourse](http://www.ofcourse.io/)  _Chinese_
+
+## Elsewhere on Github
+[Openframeworks](https://github.com/openframeworks/openFrameworks)  
+[OFSite](https://github.com/openframeworks/ofSite)  
+[OFBook](https://github.com/openframeworks/ofBook)  
+[ofxAddonTemplate](https://github.com/openframeworks/ofxAddonTemplate)  
+
+## Utilities
+[ofSketch](https://github.com/olab-io/ofSketch)  
+[ofAddons](http://www.ofxaddons.com/categories)  

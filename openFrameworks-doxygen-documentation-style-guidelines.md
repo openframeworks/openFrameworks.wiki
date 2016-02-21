@@ -67,7 +67,7 @@ int myMethod(float param0,
 ## Function documentation in one line.
 
 ```cpp
-/// \brief myMethod returns the sum of \p param0 and \param1.
+/// \brief mySummingMethod returns the sum of \p param0 and \param1.
 int mySummingMethod(float param0, float param1);
 ```
 

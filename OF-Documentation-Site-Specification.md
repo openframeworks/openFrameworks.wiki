@@ -35,6 +35,7 @@ This is a design specification for the OpenFrameworks documentation website.  It
     - \internal
     - \advanced *(this is used to hide certain classes)*
 * Preferably, the site will support all standard doxygen tags.
+* The doxygen content should strictly conform to doxygen standards, without OF-unique tags.
 * \internal will be used for content items that should be hidden, because they are only used within the core.
 * \advanced will be used to mark content items that are flagged in the documentation as provided for advanced developers.
 * When both doxygen and markdown are provided, the doxygen should be shown first.

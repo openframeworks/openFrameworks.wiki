@@ -12,13 +12,7 @@ Here are a few consistencies you can bring to every example in openFrameworks.
 * Point to the README.md
 
 ```
-    /*************************************************************************
-    *
-    * This Example demonstrates how to...
-    *
-    * For more information regarding this example take a look at the README.md
-    *
-    *************************************************************************/
+    // Refer to the README.md in the example's root folder for more information on usage 
 ```
 
 ## General guidelines for in-line commenting

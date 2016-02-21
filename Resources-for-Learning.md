@@ -10,3 +10,13 @@ Over 50 videos on all aspects of oF.
 
 ##### [ofBook](https://github.com/openframeworks/ofBook)
 This behemoth has chapters on introductory and advanced uses of openFrameworks, plus C++. Each chapter covers conceptual and practical aspects. :100:
+
+
+### Commented Examples
+### 
+
+
+
+### Slides Decks
+
+### Resources in Other Languages

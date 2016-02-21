@@ -4,9 +4,9 @@ This is a design specification for the OpenFrameworks documentation website.  It
 
 ### High Level Goals
 * There will be a publicly accessible website located at <http://docs.openframeworks.cc>.
-* This website will contain documentation for every class, method, constant, variable, and enum (collectively * known as content items) that is intended for public-facing use in OpenFrameworks. This includes all addons * included in the core distribution of OpenFrameworks.
-* This website will NOT show documentation for content items that are only intended for use in the OpenFrameworks * internals. This includes both private methods and internal-only content items.
-* This website will contain versioned content for each release of OpenFrameworks, including the in-development * master branch of the OF core.
+* This website will contain documentation for every class, method, constant, variable, and enum (collectively * known as content items) that is intended for public-facing use in OpenFrameworks. This includes all addons included in the core distribution of OpenFrameworks.
+* This website will NOT show documentation for content items that are only intended for use in the OpenFrameworks internals. This includes both private methods and internal-only content items.
+* This website will contain versioned content for each release of OpenFrameworks, including the in-development master branch of the OF core.
 * This site will be dynamically generated from the content and will dynamically update as content items change.
 
 ### Content

@@ -5,7 +5,7 @@ This document provides information for creating consistent inline comments for e
 ## Considerations
 Here are a few consistencies you can bring to every example in openFrameworks. 
 
-Also, please refer to the larger [oF coding style guidelines](https://github.com/openframeworks/openFrameworks/wiki/openFrameworks-Coding-style-guidelines) and [doxygen documentation guidelines](https://github.com/openframeworks/openFrameworks/wiki/openFrameworks-doxygen-documentation-style-guidelines#other-tips). Consistency is good for everyone!
+**Also, please refer to the larger [oF coding style guidelines](https://github.com/openframeworks/openFrameworks/wiki/openFrameworks-Coding-style-guidelines) and [doxygen documentation guidelines](https://github.com/openframeworks/openFrameworks/wiki/openFrameworks-doxygen-documentation-style-guidelines#other-tips). Consistency is good for everyone!**
 
 * Add a descriptive multi-line comment in the header file
 * Add a top comment in the ofApp.h file. 

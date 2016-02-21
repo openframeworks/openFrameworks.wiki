@@ -30,40 +30,12 @@ link to that function).
 /// \class ofClassName
 /// \brief A one sentence summary of the class' function.
 ///
-/// A set of paragraphs to summarize any important information about the class.
-/// this section should have hard line breaks at 80 characters.  To ensure that
+/// A brief paragraph to summarize any important information about the class.
+/// This section should have hard line breaks at 80 characters.  To ensure that
 /// the documentation is readable in the source files themselves.
 ///
-/// Brief code examples should be indented markdown style like this:
-///
-/// ~~~~~{.cpp}
-/// ofColor myColor(127, 0, 0, 127);
-///
-/// float brightness = myColor.getBrightness(); // returns 127.
-/// float scaleFactor = brightness / limit();   // returns 127 / 255.
-///
-/// ofColor myNormalizedColor = myColor / scaleFactor;
-///                             // Divides the red, green and blue
-///                             // components by the scale factor.
-/// ~~~~~
-///
-/// By styling code in that way, it will be rendered with syntax highlighting
-/// in the rendered doxygen document.
-///
-/// [Links][1] are also useful and should be used markdown reference
-/// style to keep everything neat and orderly.
-///
-/// Tables are very useful and every attempt should be made to keep the tables
-/// with in the 80 character width limit.
-///
-/// |   Typedef     |    PixelType     | Bit Depth | Min. Value | Max. Value  |
-/// | ------------- | ---------------- | --------- | ---------- | ----------- |
-/// | `ofColor`     | `unsigned char`  | 8         | 0          | 255         |
-/// | `ofShortColor`| `unsigned short` | 16        | 0          | 65535       |
-/// | `ofFloatColor`| `float`          | _varies_  | 0.0        | 1.0         |
-///
-/// [1]: http://en.wikipedia.org/wiki/Lerp_(computing) "Lerp"
-///
+/// Any diagrams or rich text or code examples should go in the corresponding 
+/// markdown document.
 class ofClassName{
 public:  ...
 };

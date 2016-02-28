@@ -102,25 +102,20 @@ enum MyEnumeration
 };
 ```
 
-### Named groups
-Names groups help organize documentation. Group functions or variables that have something in common like this:
+### Sections
+Sections help organize documentation. Group functions or variables that have something in common like this:
 
 ```cpp
-/// \name Group 1
-/// \{
-
+/// \section Section 1
+/// \brief Function1 one is part section 1
 void function1();
+
+/// \brief function2 is also part of section 1
 void function2(); 
 
-/// \}
-
-/// \name Group 2
-/// \{
-
+/// \section Section 2
 void function3();
 void function4();
-
-/// \}
 ```
 
 #### Other useful tags:

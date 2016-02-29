@@ -26,16 +26,10 @@ link to that function).
 
 ### Document the Class
 
+Class documentation should be limited to a single \brief.  Additional information (e.g. code examples, or in-depth discussion) should live in the corresponding markdown document.
+
 ```cpp
-/// \class ofClassName
 /// \brief A one sentence summary of the class' function.
-///
-/// A brief paragraph to summarize any important information about the class.
-/// This section should have hard line breaks at 80 characters.  To ensure that
-/// the documentation is readable in the source files themselves.
-///
-/// Any diagrams or rich text or code examples should go in the corresponding 
-/// markdown document.
 class ofClassName{
 public:  ...
 };

@@ -52,11 +52,11 @@ This is a design specification for the OpenFrameworks documentation website.  It
 * All site content will be available for SEO purposes.
 
 ### Navigation Standards
-* There will be a unique URL for each content item.
-* There will be a way to share a link that takes someone directly to the content for a given content item.
-* There will be a way to search across the entire documentation for code.
-* There will be a way to browse the entire codebase.
-* It will be possible to link to each level of the logical hierarchy.
+[] There will be a unique URL for each content item.
+[] There will be a way to share a link that takes someone directly to the content for a given content item.
+[] There will be a way to search across the entire documentation for code.
+[] There will be a way to browse the entire codebase.
+[] It will be possible to link to each level of the logical hierarchy.
 
 ### Development Standards
 * The site will be developed with sufficient documentation as to allow maintenance by the OF community.

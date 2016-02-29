@@ -97,7 +97,9 @@ enum MyEnumeration
 ```
 
 ### Sections
-Sections help organize documentation. Group functions or variables that have something in common like this:
+Sections help organize documentation. Section names should use "Title Case" (e.g. `Testing 1 2 and Three`).
+
+Group functions or variables that have something in common like this:
 
 ```cpp
 /// \section Section 1

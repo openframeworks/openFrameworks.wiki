@@ -215,3 +215,6 @@ This was all a pretty quick job, so treat the results with caution.
 - Could use the new Git Large File System: https://git-lfs.github.com
 > Git Large File Storage (LFS) replaces large files such as audio samples, videos, datasets, and graphics with text pointers inside Git, while storing the file contents on a remote server like GitHub.com or GitHub Enterprise.
 *Please put anything which does not fit into an edit above (e.g. discussion) in here...*
+
+- git-lfs-migrate: https://github.com/bozaro/git-lfs-migrate.git
+  will re-write a repo such that large files are stored in Git LFS.  Seems to work well!

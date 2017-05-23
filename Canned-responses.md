@@ -50,7 +50,7 @@ Thanks for the bug report. This particular bug has already been reported into ou
 Thanks for taking the time to report this bug.
 This particular bug has already been reported into our bug tracking system, but the maintainers need more information to fix the bug. Could you please answer the questions in the other report in order to help the developers?
 
-###PR is malformed
+### PR is malformed
 
 Thanks for taking the time to make your pull request. Unfortunately, your pull request is not configured correctly. Please make sure that
 
@@ -64,17 +64,17 @@ Thanks for taking the time to make your pull request. Unfortunately, your pull r
 
 More detailed information on how to contribute can be found in the section _How to contribute_ on the wiki page [[openFrameworks git workflow]]
 
-###Changelog entry is missing
+### Changelog entry is missing
 
 Thanks for taking the time to make your pull request. 
 All pull requests that contain changes that need to be in the changelog must include edits to `CHANGELOG.md`. This will help us avoid the changelog preparation bottleneck that always happens before a release. Use previous entries as a guide for style/indentation/etc.
 
-###Please send us your code contribution
+### Please send us your code contribution
 
 Do you have a patch and/or fix you can offer to OF? If yes, please either find an existing issue which fits the subject of the fix, or open a new issue at https://github.com/openframeworks/openFrameworks/issues/.
 Then, please submit a pull request with your changes. More infos regarding the proper workflow at https://github.com/openframeworks/openFrameworks/wiki/openFrameworks-git-workflow -> How to contribute
 
-###Respond with poetry
+### Respond with poetry
 
 You could also respond with something a bit more poetic, if you're so inclined. :-P For example, this limerick is courtesy of @thiagohersan:
 

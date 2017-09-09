@@ -1,4 +1,4 @@
-## The openFrameworks code style, modeled after the Qt style
+## The openFrameworks code style, modeled after the [Qt style](https://wiki.qt.io/Qt_Coding_Style)
 
 ### Indentation
 * Use _tabs_ for indentation (not spaces) and set your tab width to 4 spaces. Keep in mind the Github source code viewer uses a tab width of 8 spaces.
@@ -505,9 +505,9 @@ void testApp::setup(){
 
 * Have the code you write insert into the api as seamlessly as possible. If in doubt match the style / naming conventions of what is already there. Be a code ninja! Leave no trace :) 
 
-## For the record: Major modifications to the Qt style
+## For the record: Major modifications to the [Qt style](https://wiki.qt.io/Qt_Coding_Style)
 
 * Removed "Q" class-name prefix, as it makes no sense for oF.
-* Curley Braces always open on the same line as statement, method, class.
+* Always use [attached braces](https://wiki.qt.io/Qt_Coding_Style#Braces), placing open curly braces on the same line as the statement, method, or class declaration.
 * No capitalization of class names.
 * Dropped the item "Inheritance and the `virtual` keyword"

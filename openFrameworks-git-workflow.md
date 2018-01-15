@@ -40,7 +40,7 @@ Check that nobody else is working on the same issue (i.e. no open PRs) to minimi
  * Make sure your code conforms to the [[OF code style guideline|openFrameworks Coding style guidelines]]. Non-syntax-changing, whitespace-only changes ( code style) should always be in a separate commit, otherwise it's more difficult to isolate who has changed what in the code history. Choose a commit message like "Format following code style". If you only touched a small portion of a file, try not to change all the file by just running the code style script. (This will not be much of a problem soon, when we have made all of OF conform to the code style)
 
  * When you commit your files and you find you can't do that without using `git add -f/--force`, this is because of the existing gitignore patterns. 
-**Think about if those files really should be in the repo** in the first place. Then, instead of force-adding files which really should be in the repo (i.e. incorrectly match a gitignore pattern), correct the gitignore pattern and commit normally, or at least ping the [github section leader](http://www.openframeworks.cc/about) about the necessary change so that he/she can take care of it.
+**Think about if those files really should be in the repo** in the first place. Then, instead of force-adding files which really should be in the repo (i.e. incorrectly match a gitignore pattern), correct the gitignore pattern and commit normally, or at least ping the [github section leader](http://openframeworks.cc/development/#contributors) about the necessary change so that he/she can take care of it.
 The benefits of keeping the gitignore structure in sync with files in the repo is that falsely committed files and/or files which are to be falsely committed are more easily spotted.
 
  * **Test your changes** to make sure they work and fix the bug.
@@ -65,7 +65,7 @@ The benefits of keeping the gitignore structure in sync with files in the repo i
 
 [The github help page](http://help.github.com/): Deals with basis usage, concepts and terms of git and github. Good to get a first idea.
 
-[gitref.org](http://gitref.org/): Nice and concise reference of the essential functions of git. Takes about 30min to read through, you'll come out smarter at the end.
+[Git Reference](http://git.github.io/git-reference/): Nice and concise reference of the essential functions of git. Takes about 30min to read through, you'll come out smarter at the end.
 
 [git-scm.com/](http://git-scm.com/): A new central homepage for all things git. Contains git books, reference, downloads, information on GUIs, etc.
 
@@ -79,7 +79,7 @@ The benefits of keeping the gitignore structure in sync with files in the repo i
 
 If you ever have a question about how to do things in git, it is often best to enter your question on [Stack overflow](http://www.stackoverflow.com). Most probably someone there has had your problem before. For example, [How do I make git ignore mode changes?](http://stackoverflow.com/search?q=How+do+I+make+git+ignore+mode+changes)
 
-There is also a great amount of articles, wiki pages, tutorials and blog posts about git, for example [git for the lazy](http://spheredev.org/wiki/Git_for_the_lazy) or [Git Immersion](http://library.edgecase.com/git_immersion/index.html).
+There is also a great amount of articles, wiki pages, tutorials and blog posts about git, for example [Git for the lazy](http://wiki.spheredev.org/index.php/Git_for_the_lazy) or [Git Immersion](http://gitimmersion.com/).
 
 ### Tips and Tricks
 * When comparing/analysing code, it's sometimes desirable to ignore whitespace/code style changes. You can do this when using git by using the `-w` option when doing `git diff` or most other relevant git commands. On the Github web interface, all you have to do is append `?w=1` to any relevant URL, and whitespace changes are ignored.

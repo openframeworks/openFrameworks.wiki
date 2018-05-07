@@ -25,7 +25,8 @@ This behemoth has chapters on introductory and advanced uses of openFrameworks, 
 [Jeff Crouse's Code For Art](http://jeffish.com/teaching/code-for-art)  
 [of_couce_icon](https://github.com/Kj1/OF_COURCE_ICON)  
 [ofCourse](https://github.com/gianordoli/ofcourse_lecture_01_graphics)  
-[Open Frameworks Tutorials for Beginners: Ben McChesney](https://github.com/benMcChesney/Open-Frameworks-Tutorials)  
+[openFrameworks Tutorials for Beginners: Ben McChesney](https://github.com/benMcChesney/Open-Frameworks-Tutorials) 
+[openFrameworks cheat sheet](https://github.com/Kj1/OF_COURCE_ICON/raw/master/Openframeworks.cheat.sheet.pdf) 
 
 ## Functionality-Specific Examples
 [vision with OF](https://github.com/embeddedLance/visionWithOF) 

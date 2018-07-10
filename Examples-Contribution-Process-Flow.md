@@ -19,7 +19,7 @@ The most direct, and least change-heavy of the three, we're combing through the 
 Fully embracing the power of Github, where the project is hosted, we're creating README.md files in the root directory of each Example. We're also organizing the examples more contextually and providing category README.md files. This provides "landing pages" when browsing through the code on Github that can give you additional notes about the example without bloating the source files directly, and is also quite human readable when viewing locally on your computer. Additionally, we are dropping a screenshot .gif, .jpg, or .png alongside each README to provide a quick view of the application, making it easier to find that example you've used in the past and need again.
 
 * Best Practices Guide: [README Guide](https://github.com/openframeworks/openFrameworks/wiki/Examples-README.md-Guide)
-* Template: [Gist Template](https://gist.github.com/grayfuse/174e0764ebbb6dbea480) 
+* Template: [Gist Template](https://gist.github.com/j3ffgray/174e0764ebbb6dbea480) 
 * Examples: [GraphicsExample](https://github.com/openframeworks/openFrameworks/tree/master/examples/graphics/graphicsExample)
 
 ### Overlay Runtime Text

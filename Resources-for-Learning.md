@@ -18,7 +18,6 @@ This behemoth has chapters on introductory and advanced uses of openFrameworks, 
 ## Forums
 [Main OF Forum](https://forum.openframeworks.cc)  
 [SAIC Forum (public)](http://talk.olab.io/c/tools/openframeworks)  
-[EDP Forum](edpforums.org/)  
 
 ## General Examples, Workshops, Tutorials
 [colab-auckland Tutorials](https://sites.google.com/site/ofauckland/people/colab-auckland)  

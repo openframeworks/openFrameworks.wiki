@@ -39,6 +39,7 @@ This behemoth has chapters on introductory and advanced uses of openFrameworks, 
 ## Video Tutorials
 * [openFrameworksTutorialSeries](https://www.youtube.com/playlist?list=PL4neAtv21WOmrV8z9rSzL20QpdLU1zJLr)
 * [openFrameworks Interactivity (Video)](https://www.packtpub.com/application-development/openframeworks-interactivity-video) authored by Denis Perevalov & Igor Tatarnikov, Packt. (April 2017)
+* [openFrameworks Tutorials, 2019](https://www.youtube.com/watch?v=dwt2NAd1ZYY&list=PL4neAtv21WOlqpDzGqbGM_WN2hc5ZaVv7) by Lewis Lipton
 
 
 ## Slide Decks

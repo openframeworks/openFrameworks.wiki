@@ -1,5 +1,5 @@
 This section has been deprecated, in favor of several modern resources for learning openFrameworks:
 
-* (https://openframeworks.cc/ofBook/chapters/foreword.html)[ofBook]
-* (https://openframeworks.cc/documentation/)[Documentation]
-* (https://openframeworks.cc/learning/)[Learning]
+* [ofBook](https://openframeworks.cc/ofBook/chapters/foreword.html)
+* [Documentation](https://openframeworks.cc/documentation/)
+* [Learning](https://openframeworks.cc/learning/)

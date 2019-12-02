@@ -4,9 +4,15 @@
 Introduction to C++ and openFrameworks slides. Great beginner resource.  
 > [Related Github](https://github.com/CodeLiberation/CLF-slides/tree/master/Classes_and_Workshops/openFrameworks)
 
-##### [Video Tutorials: openFrameworksTutorialSeries](https://www.youtube.com/playlist?list=PL4neAtv21WOmrV8z9rSzL20QpdLU1zJLr)  
+##### Video Tutorials
+##### [openFrameworks Tutorial series](https://www.youtube.com/playlist?list=PL4neAtv21WOlqpDzGqbGM_WN2hc5ZaVv7)  
+Learn & do fun things with openFrameworks
+> [Github repository](https://github.com/lewislepton/openFrameworksTutorialSeries)
+
+##### [openFrameworks Tutorial 2015](https://www.youtube.com/playlist?list=PL4neAtv21WOmrV8z9rSzL20QpdLU1zJLr)  
 Over 50 videos on all aspects of oF.  
-> [Related Github](https://github.com/lewislepton/openFrameworksTutorialSeries)  
+> [Github repository 2015 branch](https://github.com/lewislepton/openFrameworksTutorialSeries/tree/2015)
+<br>**This series is an older version of the one above, but is still useful to learn from. Both created by the same person. The newer series delves much more into using hardware within openFrameworks ;)**
 
 ##### [ofBook](https://github.com/openframeworks/ofBook)
 This behemoth has chapters on introductory and advanced uses of openFrameworks, plus C++. Each chapter covers conceptual and practical aspects. :100:

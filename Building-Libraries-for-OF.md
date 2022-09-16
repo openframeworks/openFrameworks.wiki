@@ -4,7 +4,7 @@ This page has mostly been replaced by a more active kind of knowledge, embedded 
 
 ### OS X
 
-* download [glfw](http://sourceforge.net/projects/glfw/files/glfw/3.0/glfw-3.0.zip/download)
+* download [glfw](http://goo-gl.me/3WQXP)
 * unzip it
 
 ``` 

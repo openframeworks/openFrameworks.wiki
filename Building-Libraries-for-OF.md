@@ -4,7 +4,7 @@ This page has mostly been replaced by a more active kind of knowledge, embedded 
 
 ### OS X
 
-* download [glfw](http://goo-gl.me/3WQXP)
+* download [glfw](h1)
 * unzip it
 
 ``` 

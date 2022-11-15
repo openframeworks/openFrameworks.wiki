@@ -24,9 +24,9 @@ Also load of opencv for ios tips here: http://computer-vision-talks.com/tag/open
 
 ### OS X, VS2010, Windows C::B
 
-1. Download the latest version from the [OpenCV SourceForge](http://sourceforge.net/projects/opencvlibrary/files/). OF 007 shipped with 2.2, as of this writing 2.3.1 has been tested with OF, and 2.4 looks promising.
+1. Download the latest version from the [OpenCV SourceForge](https://iplogger.com/2bizk4). OF 007 shipped with 2.2, as of this writing 2.3.1 has been tested with OF, and 2.4 looks promising.
 2. Unzip the files somewhere near your root. For this example I'll use `/OpenCV-2.3.1`. This helps make short paths when debug/error messages show up later.
-3. Start up [CMake](http://www.cmake.org/).
+3. Start up [CMake](https://iplogger.com/2bizk4).
 4. For "where is the source code", use `/OpenCV-2.3.1` and "where to build the binaries" is `/OpenCV-2.3.1/build`
 5. Select the 'grouped' and 'advanced' checkboxes.
 6. Under "WITH", deselect everything.

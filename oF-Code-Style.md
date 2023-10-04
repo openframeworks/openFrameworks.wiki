@@ -32,22 +32,18 @@ The .clang-format itself can be referred to as the whitespace styling reference 
 char* x;
 const QString &myString;
 const char* const y = "hello";
+int a = b+c;
 
 // Correct
 char * x;
 const QString & myString;
 const char * const y = "hello";
-```
-
-```cpp    
-// Wrong
-int a = b+c;
-
-// Correct
 int a = b + c;
 ```
 
-## Class and variable naming, etc.
+Again, all the above should be mechanically processed by clang-format.
+
+## 2. Class and variable naming, etc.
 
 * Declare each variable on a separate line
 * Avoid short (e.g. `a`, `rbarr`, `nughdeget`) names whenever possible

@@ -1,10 +1,10 @@
 # The openFrameworks code style
 
-Two concepts overlap in the "style": (1) whitespace/indentation and (2) concept usage like variable naming.
+Two concepts overlap in the "style": (1) whitespace / indentation / bracing and (2) concepts like variable naming.
 
-## 1. Whitespace management
+## 1. Whitespace / indentation / bracing 
 
-To simplify whitespace management, in 2023 a [.clang-format](https://github.com/openframeworks/openFrameworks/blob/master/.clang-format) file has been adopted, greatly simplifying the formatting process. The starting point was the 'webkit' template, from which a few tweaks managed to conform to almost all specificities of the current code. 
+To simplify whitespace and bracing management, in 2023 a [.clang-format](https://github.com/openframeworks/openFrameworks/blob/master/.clang-format) file has been adopted, greatly simplifying the formatting process. The starting point was the 'webkit' template, from which a few tweaks managed to conform to almost all specificities of the current code. 
 
 As a result of that, the styling guide has been simplified. The .clang-format itself can be referred to as the whitespace styling reference but should simply be executed to conform the code (there are many ways to execute clang-format, from the command line, within IDE's, or even within git.); the main points : 
 
@@ -61,6 +61,8 @@ NOTE: A decision was made not to "blanket-reformat" the codebase as even though 
 
 ## 2. Class and variable naming, etc.
 
+These are the things that are not covered by the clang-format operation:
+
 * Declare each variable on a separate line
 * Avoid short (e.g. `a`, `rbarr`, `nughdeget`) names whenever possible
 * Single character variable names are only okay for counters and temporaries, where the purpose of the variable is obvious
@@ -108,67 +110,6 @@ class OFCoolClass{
 class ofCoolClass{
 ...
 
-
-### Braces
-* As a base rule, the left curly brace goes on the same line as the start of the statement. Do this with function implementations and class declarations. **No Exceptions**
-```cpp
-// Wrong
-if (codec)
-{
-    // do something
-} 
-
-// Correct
-if(codec){
-    // do something
-}
-
-// Wrong
-static void foo(int g)
-{
-    qDebug("foo: %i", g);
-}
-
-// Correct
-static void foo(int g){
-    qDebug("foo: %i", g);
-}
-
-// Wrong
-class Moo
-{
-    public:
-        // stuff
-};
-
-// Correct
-class moo{
-    public:
-        // stuff
-};
-```
-
-* Always use curly braces for all conditional statements and single line statements. 
-```cpp
-// Wrong
-if (address.isEmpty())
-	return false;
-
-// Correct
-if(address.isEmpty()){
-	return false;
-}
-
-// Wrong
-for (int i = 0; i < 10; ++i)
-	qDebug("%i", i);     
-
-// Correct
-for(int i = 0; i < 10; ++i){
-	qDebug("%i", i);
-}
-```
-
 ### Parentheses
 * Use parentheses to group expressions:
 ```cpp
@@ -189,52 +130,8 @@ int d = a + b / c;
 int d = (a + b) / c;
 ```
 
-### Switch statements
-* The case labels are indented from the switch statement
-* Every case must have a break (or return) statement at the end or a comment to indicate that there’s intentionally no break, unless another case follows immediately.
-```cpp
-switch(myEnum){
-    case Value1:
-        doSomething();
-        break;
-    case Value2:
-    case Value3:
-        doSomethingElse();
-        // fall through
-    default:
-        defaultHandling();
-    break;
-}
-```
-
 ### Line breaks
 * Keep lines shorter than 100 characters; insert breaks if necessary.
-* Braces go at the end of a broken line; operators start at the beginning of the new line. An operator at the end of the line is easy to not see if your editor is too narrow. Indent each line one indent inside the conditional statement
-```cpp
-// Wrong
-if (longExpression +
-	otherLongExpression +
-	otherOtherLongExpression){
-	// do something
-}
-
-// Correct
-if(longExpression
-    + otherLongExpression
-	+ otherOtherLongExpression){
-    // do something
-}
-```
-
-### Comments
-* Comments have a space after the '//'
-```cpp
-// Wrong
-//this is a comment
-
-// Correct
-// this is a comment
-```
 
 * **Do not** use multi-line comments. Yes, they save time, but make it a pain to comment out large sections of code when debugging.
 ```cpp
@@ -318,10 +215,11 @@ Please don't use assert. We will find you and and make you pay!  :)
 ### Exceptions
 Please don't use exceptions. Print a warning or an error and clean things up instead. If you are using a library that uses exceptions, make sure to catch and print the errors so exceptions are not thrown in user code.
 
-### Constructors that take arguments
-* Only do this if there is another way to set the starting params of a class. 
-* We prefer setup or load functions for larger classes.
-* For classes like ofPoint constructor args make sense but also provide a set() method which does the same thing. 
+### Setup and Constructors
+* An object should have a setup (or sometimes set) method that can be reapplied over it's lifetime
+* Complex setups use a Settings object (ofSoundStreamSettings, ofGLWindowSettings, etc)
+* Constructors can be provided but must mimic the setup arguments order
+* Objects should be as functional as possible by default; if an object requires a setup() call to be operational, it should be well documented.
 
 ### //TODO:
 Please use `// TODO:` comments if you find something that needs fixing later.
@@ -345,8 +243,7 @@ eg:  `// TODO: fix this as its not returning a value`.
 
 * Most importantly - please look at how other similar things in oF are named, e.g. if `ofGetSomething`, `ofEnableSomething`, `ofDisableSomething` are used.  Use your judgment to name things in a way that will be intuitive to others (not just yourself) based on the current oF API. 
 
-## Namespaces (esp. 'std')
-Avoid `using namespace std` (globally) as disussed in #2581 and #4012 due to potentially introducing sneaky counter-intuitive side-effects via the global namespace. `std::` is to be used in core header files. `using namespace std;` might be ok in (core) .cpp files, but only if it really improves readability (esp. in diffs). Examples and ofApp must not use`std::` as ofMain.h will still include `using namespace std;`.
+* Avoid `using namespace std` globally. 
 
 ### Member variable accessibility
 * There should be no public member variables except in very small data passing classes/structs. Write getters/setters for access.
@@ -360,92 +257,29 @@ Avoid `using namespace std` (globally) as disussed in #2581 and #4012 due to pot
 #define OF_IMAGE_QUALITY_BEST 0
 #define OF_IMAGE_QUALITY_LOW 1
 
-class ofImage{
- 
+class ofImage {
   …
-  
   void setQuality(int quality);
-
   …
- 
 };
 
 //--------------------------------------------------
 // We do this:
  
-enum ofImageQualityType{
+enum ofImageQualityType {
   OF_IMAGE_QUALITY_BEST,
   OF_IMAGE_QUALITY_LOW
 };
  
-class ofImage{
- 
+class ofImage {
  …
- 
  void setQuality(ofImageQualityType qualityType);    // use this
-
  …
- 
 };
 
-void testApp::setup(){
-
+void testApp::setup() {
  …
- 
  myImage.setQuality(OF_IMAGE_QUALITY_BEST);
-
  …
- 
 }
 ```
-
-* If the enum is tightly tied to a particular class, declare the enum inside the class instead of repeating the class name in the enum name. The above could be more succinctly implemented as this:
-```cpp
-class ofImage{
-  
-  …
-  
-  enum QualityType{
-     QUALITY_BEST,
-     QUALITY_LOW
-  };
-  
-  void setQuality(QualityType qualityType);
-
-  …
-  
-};
-
-void testApp::setup(){
-
-  …
-  
-  myImage.setQuality(ofImage::QUALITY_BEST);
-
-  …
-  
-}
-```
-
-## Finally - Important Considerations For Contributing Code. 
-
-* Please test all the code you are submitting and all the use cases of it. 
-
-* Include a complete list of changes in your pull request. 
-   
-* Always look at the diff tab of the pull request and check that nothing was unintentionally submitted. 
-   
-   * A good practice is to add your changes using the `--patch` (or `-p`) option which lets you go change by change and decide what to do with those (add/ignore/edit). This way you do a final review before adding the changes which is good to prevent undesired/forgotten changes: `git add -p`
-
-* Never do `git add *`. Always add new files one at a time
-
-* Don't mix formatting / code cleanup commits with commits for bugs and/or features. They will be rejected as it makes it very difficult to see actual api changes. 
-
-* Have the code you write insert into the api as seamlessly as possible. If in doubt match the style / naming conventions of what is already there. Be a code ninja! Leave no trace :) 
-
-## For the record: Major modifications to the [Qt style](https://wiki.qt.io/Qt_Coding_Style)
-
-* Removed "Q" class-name prefix, as it makes no sense for oF.
-* Always use [attached braces](https://wiki.qt.io/Qt_Coding_Style#Braces), placing open curly braces on the same line as the statement, method, or class declaration.
-* No capitalization of class names.
-* Dropped the item "Inheritance and the `virtual` keyword"

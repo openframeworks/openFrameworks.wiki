@@ -30,11 +30,11 @@ As a result of that, the styling guide has been simplified. The .clang-format it
 
 <table><tr><td> Correct </td> <td> Wrong </td></tr><tr><td>
 ```c++
+
 char * x;
 const QString & myString;
 const char * const y = "hello";
 int a = b + c;
-
 ```
 
 </td><td>

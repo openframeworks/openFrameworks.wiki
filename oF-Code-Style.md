@@ -35,8 +35,8 @@ char * x;
 const QString & myString;
 const char * const y = "hello";
 int a = b + c;
-```
 
+```
 </td><td>
 
 ```c++

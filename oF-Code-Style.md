@@ -110,34 +110,61 @@ char * c, * d;
 </td></tr></table>
  
 * Variables and functions start with a lower-case letter. Each consecutive word in a variable’s name starts with an upper-case letter ([camel case](http://en.wikipedia.org/wiki/CamelCase)).
-```cpp
-// Wrong
-int thisisanimportantinteger;
 
-// Correct
+<table><tr><td> Correct </td> <td> Wrong </td></tr><tr><td valign=top>
+
+```c++
+
 int thisIsAnImportantInteger;
+
 ```
 
+</td><td valign=top>
+
+```c++
+
+int thisisanimportantinteger;
+
+```
+</td></tr></table>
+
 * Avoid abbreviations
-```cpp
-// Wrong
+
+<table><tr><td> Correct </td> <td> Wrong </td></tr><tr><td valign=top>
+
+```c++
+
+short counter;
+char itemDelimiter = '\t';
+
+```
+
+</td><td valign=top>
+
+```c++
+
 short Cntr;
 char ITEM_DELIM = '\t';
 
-// Correct
-short counter;
-char itemDelimiter = '\t';
 ```
+</td></tr></table>
 
 * OF Core class names start with "of". eg ofTexture.  Addon authors are encouraged to use the "ofx" prefix.
 
-```cpp       
-// Wrong
-class OFCoolClass{
+<table><tr><td> Correct </td> <td> Wrong </td></tr><tr><td valign=top>
+
+```c++
+
+class ofCoolClass {
 ...
 
-// Correct
-class ofCoolClass{
+```
+
+</td><td valign=top>
+
+```c++
+
+class OFCoolClass {
 ...
 
 * Use parentheses to group expressions:

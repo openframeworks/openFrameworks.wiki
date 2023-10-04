@@ -2,7 +2,7 @@
 
 Two concepts overlap in the "style": (1) whitespace/indentation and (2) concept usage like variable naming.
 
-## Whitespace management
+## 1. Whitespace management
 
 To simplify whitespace management, in 2023 a [.clang-format](https://github.com/openframeworks/openFrameworks/blob/master/.clang-format) file has been adopted, greatly simplifying the formatting process. The starting point was the 'webkit' template, from which a few tweaks managed to conform to almost all specificities of the current code. 
 

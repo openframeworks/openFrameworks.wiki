@@ -215,14 +215,6 @@ int d = a + b / c;
 </td></tr></table>
 
 
-
-// Wrong
-int d = a + b / c;
-
-// Correct
-int d = (a + b) / c;
-```
-
 * Keep lines shorter than 100 characters; insert breaks if necessary.
 
 * Do not use multi-line comments. Yes, they save time, but make it a pain to comment out large sections of code when debugging.

@@ -37,6 +37,7 @@ const char * const y = "hello";
 int a = b + c;
 
 ```
+
 </td><td>
 
 ```c++
@@ -47,6 +48,7 @@ const char* const y = "hello";
 int a = b+c;
 
 ```
+
 </td></tr></table>
 
 * The left curly brace goes on the same line as the start of the statement. 

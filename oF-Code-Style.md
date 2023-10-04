@@ -32,6 +32,7 @@ As a result of that, the styling guide has been simplified. The .clang-format it
 
 ```c++
 
+
 char * x;
 const QString & myString;
 const char * const y = "hello";
@@ -42,6 +43,7 @@ int a = b + c;
 </td><td>
 
 ```c++
+
 
 char* x;
 const QString &myString;

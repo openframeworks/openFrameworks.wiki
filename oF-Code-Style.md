@@ -29,6 +29,7 @@ As a result of that, the styling guide has been simplified. The .clang-format it
 * Pointers or references as well as binary operators use a space on each side:
 
 <table><tr><td> Correct </td> <td> Wrong </td></tr><tr><td>
+
 ```c++
 
 char * x;
@@ -87,17 +88,26 @@ These are the things that are not covered by the clang-format operation:
 * Avoid short (e.g. `a`, `rbarr`, `nughdeget`) names whenever possible
 * Single character variable names are only okay for counters and temporaries, where the purpose of the variable is obvious
 
-```cpp
-// Wrong
-int a, b;
-char * c, * d;
+<table><tr><td> Correct </td> <td> Wrong </td></tr><tr><td valign=top>
 
-// Correct
+```c++
+
 int height;
 int width;
 char * nameOfThis;
 char * nameOfThat;
+
 ```
+
+</td><td valign=top>
+
+```c++
+
+int a, b;
+char * c, * d;
+
+```
+</td></tr></table>
  
 * Variables and functions start with a lower-case letter. Each consecutive word in a variable’s name starts with an upper-case letter ([camel case](http://en.wikipedia.org/wiki/CamelCase)).
 ```cpp

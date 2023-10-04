@@ -175,9 +175,10 @@ class OFCoolClass;
 
 <table><tr><td> Correct </td><td> Wrong </td></tr>
 <tr><td valign=top>
-<br>
 
 ```c++
+
+
 
 if((a && b) || c){
     // do something

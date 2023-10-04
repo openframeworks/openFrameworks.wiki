@@ -27,12 +27,15 @@ As a result of that, the styling guide has been simplified. The .clang-format it
 ```
 
 * Pointers or references as well as binary operators use a space on each side:
-```cpp
 +-+-+
 |correct|wrong|
 +-+-+
-|a | b|
+|```cpp
+a
+``` | `b`|
 
+
+```cpp
 // Wrong
 char* x;
 const QString &myString;

@@ -1,4 +1,4 @@
-## The openFrameworks code style, modeled after the [Qt style](https://wiki.qt.io/Qt_Coding_Style)
+## The openFrameworks code style
 
 ### Indentation
 * Use _tabs_ for indentation (not spaces) and set your tab width to 4 spaces. Keep in mind the Github source code viewer uses a tab width of 8 spaces by default; you can change this in your Github Settings.

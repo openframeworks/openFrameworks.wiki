@@ -58,7 +58,6 @@ But again, all the above should be mechanically processed by clang-format and sh
 
 NOTE: A decision was made not to "blanket-reformat" the codebase as even though git is not bad in ignoring whitespace, it does cover the history with a "reformat" commit. In order to prevent that, the formatting is applied as other changes are occurring in files, so the (squashed) commit message is relevant to function/implementation and not formatting.
 
-
 ## 2. Class and variable naming, etc.
 
 These are the things that are not covered by the clang-format operation:
@@ -99,8 +98,8 @@ short counter;
 char itemDelimiter = '\t';
 ```
 
-### Class Naming
-OF Core class names start with "of". eg ofTexture.  Addon authors are encouraged to use the "ofx" prefix.
+* OF Core class names start with "of". eg ofTexture.  Addon authors are encouraged to use the "ofx" prefix.
+
 ```cpp       
 // Wrong
 class OFCoolClass{
@@ -110,8 +109,8 @@ class OFCoolClass{
 class ofCoolClass{
 ...
 
-### Parentheses
 * Use parentheses to group expressions:
+
 ```cpp
 // Wrong
 if(a && b || c){
@@ -130,10 +129,9 @@ int d = a + b / c;
 int d = (a + b) / c;
 ```
 
-### Line breaks
 * Keep lines shorter than 100 characters; insert breaks if necessary.
 
-* **Do not** use multi-line comments. Yes, they save time, but make it a pain to comment out large sections of code when debugging.
+* Do not use multi-line comments. Yes, they save time, but make it a pain to comment out large sections of code when debugging.
 ```cpp
 // Wrong
 /*
@@ -156,7 +154,7 @@ int d = (a + b) / c;
 //
 ```
 
-## Important OF-specific considerations
+## Other OF-specific considerations
 
 ### Clear vs Clever
 We prefer clear code to clever code - ideally it can be both. 

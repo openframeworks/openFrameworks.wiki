@@ -195,8 +195,8 @@ if(a && b || c){
 
 ```
 
-</td></tr></table>
-<table><tr><td valign=top>
+</td></tr>
+<tr><td valign=top>
 
 ```c++
 

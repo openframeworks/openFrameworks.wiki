@@ -1,55 +1,54 @@
-## The openFrameworks code style
+# The openFrameworks code style
 
-### Indentation
+Two concepts overlap in the "style": (1) whitespace/indentation and (2) concept usage like variable naming.
+
+## Whitespace management
+
+To simplify whitespace management, in 2023 a [.clang-format](https://github.com/openframeworks/openFrameworks/blob/master/.clang-format) file has been adopted, greatly simplifying the formatting process. The starting point was the 'webkit' template, from which a few tweaks managed to conform to almost all specificities of the current code. 
+
+The .clang-format itself can be referred to as the whitespace styling reference and should simply be executed to conform the code (there are many ways to execute clang-format, from the command line, within IDE's, or even within git.); the main points : 
+
 * Use _tabs_ for indentation (not spaces) and set your tab width to 4 spaces. Keep in mind the Github source code viewer uses a tab width of 8 spaces by default; you can change this in your Github Settings.
-* No variable and comment alignment since this is dependent on tab width
-```cpp
-// Wrong
-int    height;      // Comment A
-float  scaleFactor; // Comment B
-string name;        // Comment C
-
-// Correct
-int height; // Comment A
-float scaleFactor; // Comment B
-string name; // Comment C
-```
 
 * Indent blocks inside preprocessor definitions
 ```cpp
-// Wrong
-#ifdef WIN32
-#define IS_WIN32
-#endif
-
-// Correct
 #ifdef WIN32
     #define IS_WIN32
 #endif
 ```
 
-* The `public`, `protected`, and `private` keywords should be indented inside the class with the function declarations indented as well.
+* The `public`, `protected`, and `private` keywords should not be indented inside the class
 ```cpp        
- // Wrong
  class myClass{
- 
  public:
      myClass();
-     
      void aFunction();
- };
- 
- // Correct
- class myClass{
- 
-     public:
-         myClass();
-         
-         void aFunction();
  };
 ```
 
-### Declaring variables
+* Pointers or references as well as binary operators use a space on each side:
+```cpp
+// Wrong
+char* x;
+const QString &myString;
+const char* const y = "hello";
+
+// Correct
+char * x;
+const QString & myString;
+const char * const y = "hello";
+```
+
+```cpp    
+// Wrong
+int a = b+c;
+
+// Correct
+int a = b + c;
+```
+
+## Class and variable naming, etc.
+
 * Declare each variable on a separate line
 * Avoid short (e.g. `a`, `rbarr`, `nughdeget`) names whenever possible
 * Single character variable names are only okay for counters and temporaries, where the purpose of the variable is obvious
@@ -99,42 +98,7 @@ class ofCoolClass{
 
 ```
 
-### Whitespace
-* Use blank lines to group statements together where suited
-* Always use only one blank line        
-* Never use a space between a keyword and an opening curly brace or between a closing parenthesis and an opening brace.
-```cpp
-// Wrong
-if (foo) {
-    // do something
-}
 
-for ( int i = 0; i < 10; ++i ) {
-    // do something
-}
-
-// Correct
-if(foo){
-    // do something
-}
-
-for(int i = 0; i < 10; ++i){
-    // do something
-}
-```
-
-* For pointers or references, always use a single space between the type and `*` or `&`, and a space between the `*` or `&` and the variable name.
-```cpp
-// Wrong
-char* x;
-const QString &myString;
-const char* const y = "hello";
-
-// Correct
-char * x;
-const QString & myString;
-const char * const y = "hello";
-```
 
 * Surround binary operators with spaces
 ```cpp    

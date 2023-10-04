@@ -66,7 +66,7 @@ These are the things that are not covered by the clang-format operation:
 * Declare each variable on a separate line
 * Avoid short (e.g. `a`, `rbarr`, `nughdeget`) names whenever possible
 * Single character variable names are only okay for counters and temporaries, where the purpose of the variable is obvious
-* Wait when declaring a variable until it is needed
+
 ```cpp
 // Wrong
 int a, b;

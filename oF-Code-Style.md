@@ -28,12 +28,7 @@ As a result of that, the styling guide has been simplified. The .clang-format it
 
 * Pointers or references as well as binary operators use a space on each side:
 
-<table>
-<tr>
-<td> Correct </td> <td> Wrong </td>
-</tr>
-<tr>
-<td>
+<table><tr><td> Correct </td> <td> Wrong </td></tr><tr><td>
 
 ```c++
 
@@ -44,8 +39,7 @@ int a = b + c;
 
 ```
 
-</td>
-<td>
+</td><td>
 
 ```c++
 
@@ -55,23 +49,32 @@ const char* const y = "hello";
 int a = b+c;
 
 ```
-</td>
-</tr>
-</table>
+</td></tr></table>
 
 * The left curly brace goes on the same line as the start of the statement. 
-```cpp
-// Wrong
+
+<table><tr><td> Correct </td> <td> Wrong </td></tr><tr><td>
+
+```c++
+
+if (codec) {
+    // do something
+}
+
+```
+
+</td><td>
+
+```c++
+
 if (codec)
 {
     // do something
 } 
 
-// Correct
-if (codec) {
-    // do something
-}
 ```
+</td></tr></table>
+
 But again, all the above should be mechanically processed by clang-format and should not take specific attention.
 
 NOTE: A decision was made not to "blanket-reformat" the codebase as even though git is not bad in ignoring whitespace, it does cover the history with a "reformat" commit. In order to prevent that, the formatting is applied as other changes are occurring in files, so the (squashed) commit message is relevant to function/implementation and not formatting.

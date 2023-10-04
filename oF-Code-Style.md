@@ -53,7 +53,7 @@ if (codec)
 if (codec) {
     // do something
 }
-
+```
 But again, all the above should be mechanically processed by clang-format and should not take specific attention.
 
 NOTE: A decision was made not to "blanket-reformat" the codebase as even though git is not bad in ignoring whitespace, it does cover the history with a "reformat" commit. In order to prevent that, the formatting is applied as other changes are occurring in files, so the (squashed) commit message is relevant to function/implementation and not formatting.

@@ -28,26 +28,29 @@ As a result of that, the styling guide has been simplified. The .clang-format it
 
 * Pointers or references as well as binary operators use a space on each side:
 
-|correct|wrong|
-|-|-|
-|```cpp
-a
-``` | `b`|
-
-
-```cpp
-// Wrong
-char* x;
-const QString &myString;
-const char* const y = "hello";
-int a = b+c;
-
-// Correct
+<table>
+<tr>
+<td> Correct </td> <td> Wrong </td>
+</tr>
+<tr>
+<td>
+```c++
 char * x;
 const QString & myString;
 const char * const y = "hello";
 int a = b + c;
 ```
+</td>
+<td>
+```c++
+char* x;
+const QString &myString;
+const char* const y = "hello";
+int a = b+c;
+```
+</td>
+</tr>
+</table>
 
 * The left curly brace goes on the same line as the start of the statement. 
 ```cpp

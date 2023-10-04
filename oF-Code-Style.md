@@ -6,7 +6,7 @@ Two concepts overlap in the "style": (1) whitespace/indentation and (2) concept 
 
 To simplify whitespace management, in 2023 a [.clang-format](https://github.com/openframeworks/openFrameworks/blob/master/.clang-format) file has been adopted, greatly simplifying the formatting process. The starting point was the 'webkit' template, from which a few tweaks managed to conform to almost all specificities of the current code. 
 
-The .clang-format itself can be referred to as the whitespace styling reference and should simply be executed to conform the code (there are many ways to execute clang-format, from the command line, within IDE's, or even within git.); the main points : 
+As a result of that, the styling guide has been simplified. The .clang-format itself can be referred to as the whitespace styling reference but should simply be executed to conform the code (there are many ways to execute clang-format, from the command line, within IDE's, or even within git.); the main points : 
 
 * Use _tabs_ for indentation (not spaces) and set your tab width to 4 spaces. Keep in mind the Github source code viewer uses a tab width of 8 spaces by default; you can change this in your Github Settings.
 
@@ -41,7 +41,23 @@ const char * const y = "hello";
 int a = b + c;
 ```
 
-Again, all the above should be mechanically processed by clang-format.
+* The left curly brace goes on the same line as the start of the statement. 
+```cpp
+// Wrong
+if (codec)
+{
+    // do something
+} 
+
+// Correct
+if (codec) {
+    // do something
+}
+
+But again, all the above should be mechanically processed by clang-format and should not take specific attention.
+
+NOTE: A decision was made not to "blanket-reformat" the codebase as even though git is not bad in ignoring whitespace, it does cover the history with a "reformat" commit. In order to prevent that, the formatting is applied as other changes are occurring in files, so the (squashed) commit message is relevant to function/implementation and not formatting.
+
 
 ## 2. Class and variable naming, etc.
 
@@ -92,27 +108,6 @@ class OFCoolClass{
 class ofCoolClass{
 ...
 
-```
-
-
-
-* Surround binary operators with spaces
-```cpp    
-// Wrong
-int a = b+c;
-
-// Correct
-int a = b + c;
-```
-
-* No space after a cast
-```cpp
-// Wrong
-char* blockOfMemory = (char* ) malloc(data.size());
-
-// Correct
-char * blockOfMemory = (char *)(malloc(data.size()));
-```
 
 ### Braces
 * As a base rule, the left curly brace goes on the same line as the start of the statement. Do this with function implementations and class declarations. **No Exceptions**
@@ -228,23 +223,6 @@ if(longExpression
     + otherLongExpression
 	+ otherOtherLongExpression){
     // do something
-}
-```
-* There is no line break between a closing curly brace and an else statement
-```cpp
-// correct
-if(...){
-    ...
-}else{
-    ...
-}
-
-//wrong
-if(...){
-    ...
-}
-else{
-    ...
 }
 ```
 

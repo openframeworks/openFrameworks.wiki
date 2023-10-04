@@ -29,6 +29,7 @@ As a result of that, the styling guide has been simplified. The .clang-format it
 * Pointers or references as well as binary operators use a space on each side:
 
 <table><tr><td> Correct </td> <td> Wrong </td></tr><tr><td>
+
 ```c++
 
 char * x;

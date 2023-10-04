@@ -173,7 +173,8 @@ class OFCoolClass;
 
 * Use parentheses to group expressions:
 
-<table><tr><td> Correct </td> <td> Wrong </td></tr><tr><td valign=top>
+<table><tr><td> Correct </td><td> Wrong </td></tr>
+<tr><td valign=top>
 
 ```c++
 
@@ -194,8 +195,8 @@ if(a && b || c){
 
 ```
 
-</td></tr>
-<tr><td valign=top>
+</td></tr></table>
+<table><tr><td valign=top>
 
 ```c++
 

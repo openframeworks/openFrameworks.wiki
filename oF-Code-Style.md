@@ -175,6 +175,7 @@ class OFCoolClass;
 
 <table><tr><td> Correct </td><td> Wrong </td></tr>
 <tr><td valign=top>
+<br>
 
 ```c++
 
@@ -192,23 +193,6 @@ if(a && b || c){
     // do something
 }
 
-
-```
-
-</td></tr>
-<tr><td valign=top>
-
-```c++
-
-int d = (a + b) / c;
-
-```
-
-</td><td valign=top>
-
-```c++
-
-int d = a + b / c;
 
 ```
 

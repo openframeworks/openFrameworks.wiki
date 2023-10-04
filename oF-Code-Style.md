@@ -197,8 +197,8 @@ if(a && b || c){
 </td></tr>
 <tr><td valign=top>
 
+<br>
 ```c++
-
 int d = (a + b) / c;
 
 ```

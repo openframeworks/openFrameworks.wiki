@@ -53,7 +53,7 @@ int a = b+c;
 
 * The left curly brace goes on the same line as the start of the statement. 
 
-<table><tr><td> Correct </td> <td> Wrong </td></tr><tr><td>
+<table><tr><td> Correct </td> <td> Wrong </td></tr><tr><td valign=top>
 
 ```c++
 

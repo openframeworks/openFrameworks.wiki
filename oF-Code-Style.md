@@ -155,8 +155,7 @@ char ITEM_DELIM = '\t';
 
 ```c++
 
-class ofCoolClass {
-...
+class ofCoolClass;
 
 ```
 
@@ -164,21 +163,56 @@ class ofCoolClass {
 
 ```c++
 
-class OFCoolClass {
-...
+class OFCoolClass;
+
+```
+
+</td></tr></table>
 
 * Use parentheses to group expressions:
 
-```cpp
-// Wrong
+<table><tr><td> Correct </td> <td> Wrong </td></tr><tr><td valign=top>
+
+```c++
+
+if((a && b) || c){
+    // do something
+}
+
+```
+
+</td><td valign=top>
+
+```c++
+
 if(a && b || c){
     // do something
 }
 
-// Correct
-if((a && b) || c){
-    // do something
-}
+
+```
+
+</td></tr>
+<tr><td valign=top>
+
+```c++
+
+int d = (a + b) / c;
+
+```
+
+</td></tr>
+<tr><td valign=top>
+
+```c++
+
+int d = a + b / c;
+
+```
+
+</td></tr></table>
+
+
 
 // Wrong
 int d = a + b / c;

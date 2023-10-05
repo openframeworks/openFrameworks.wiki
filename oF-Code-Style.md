@@ -4,11 +4,13 @@ Two concepts overlap in what defines the "style": (1) whitespace / indentation /
 
 ## 1. Whitespace / indentation / bracing 
 
-To simplify whitespace and bracing management, in 2023 a .clang-format file has been adopted, greatly simplifying the formatting process. The starting point was the 'webkit' template, from which a few tweaks managed to conform to almost all specificities of the existing code. 
+To simplify whitespace and bracing management, in 2023 a .clang-format file has been adopted, greatly simplifying the formatting process. The starting point was the 'webkit' template, from which a few tweaks managed to conform to almost all specificities of the existing code. As a result of that, this styling guide can be simplified. 
 
-As a result of that, this styling guide can be simplified. The [.clang-format](https://github.com/openframeworks/openFrameworks/blob/master/.clang-format) file itself can be referred to as the reference and should simply be executed to conform code (there are many ways to execute clang-format, from the command line, within IDE's, or even within git.); 
+A decision was made not to "blanket-reformat" the codebase as even though git is not bad in ignoring whitespace, it does cover the history with a "reformat" commit. In order to prevent that, the formatting is progressively applied as other changes are occurring in files, so the (squashed) commit message is relevant to the changes in design or implementation and not formatting.
 
-The highlights: 
+Likewise, no automatic "format-on-commit" has been installed, and the submitted code is not checked to conform. The objective of the whitespace specification is to *facilitate* the homogenization of code. There are many ways to execute clang-format, from the command line, within IDE's, or even within the git commit process.
+
+The [.clang-format](https://github.com/openframeworks/openFrameworks/blob/master/.clang-format) file itself can be referred to as the reference., but here are the highlights: 
 
 * Use _tabs_ for indentation set to a width to 4 spaces. Keep in mind the Github source code viewer uses a tab width of 8 spaces by default; you can change this in your Github Settings.
 
@@ -62,13 +64,11 @@ if (codec)
 } 
 ```
 
-But again, all the above should be mechanically processed by clang-format and should not take specific attention.
-
-NOTE: A decision was made not to "blanket-reformat" the codebase as even though git is not bad in ignoring whitespace, it does cover the history with a "reformat" commit. In order to prevent that, the formatting is progressively applied as other changes are occurring in files, so the (squashed) commit message is relevant to the changes in design or implementation and not formatting.
+But again, all the above should be mechanically processed by clang-format and should not require specific attention.
 
 ## 2. Class and variable naming, etc.
 
-These are the things that are not covered by the clang-format operation:
+These are things that are not covered by the clang-format operation:
 
 * Declare each variable on a separate line
 * Avoid short (e.g. `a`, `rbarr`, `nughdeget`) names whenever possible
@@ -84,9 +84,7 @@ char * nameOfThat;
 // wrong
 int a, b;
 char * c, * d;
-
 ```
-
  
 * Variables and functions start with a lower-case letter. Each consecutive word in a variable’s name starts with an upper-case letter ([camel case](http://en.wikipedia.org/wiki/CamelCase)).
 
@@ -119,12 +117,12 @@ class OFCoolClass; // wrong
 
 ```c++
 // correct
-if((a && b) || c){
+if ((a && b) || c) {
     // do something
 }
 
 // wrong
-if(a && b || c){
+if (a && b || c) {
     // do something
 }
 ```
@@ -166,17 +164,19 @@ We prefer clear code to clever code - ideally it can be both.
 * Guidelines on Doxygen/automated comments are still pending.
 
 ### Logging
-* Never use printf or cout, use `ofLogSomething()`.
+* Never use printf or cout; use `ofLogSomething()`.
 * Warnings, Errors, Notice, and Verbose log level messages must have the name of the calling module (basically class name) in their header. This way users have more info as to where the issue may be happening. By default, ofApp reports at the Notice level.
 ```cpp    
 // ie inside ofImage.cpp
 
 // Wrong
-ofLogWarning("problem") << "couldn't load image";
+ofLogWarning("HERE3") << "couldn't load image";
 
 // Correct
-ofLogWarning("ofImage::load()") << "couldn't load image" << attempted_name;
+ofLogWarning("ofImage::load()") << "couldn't load image: " << attempted_name;
 ```
+
+(NB: if you find yourself peppering code with Logs to isolate a problem, it is a sign you are ready to learn about the Debugger breakpoints ([Xcode](https://developer.apple.com/documentation/xcode/setting-breakpoints-to-pause-your-running-app), [VSCode](https://code.visualstudio.com/Docs/editor/debugging#_breakpoints), [Visual Studio](https://learn.microsoft.com/en-us/visualstudio/debugger/using-breakpoints?view=vs-2022), [QtCreator](https://doc.qt.io/qtcreator/creator-breakpoints-view.html)).
 
 * Notice level messages may or may not have the module header, depending on usage. Use your best judgement.
 

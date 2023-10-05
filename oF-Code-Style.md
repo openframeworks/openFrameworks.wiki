@@ -158,6 +158,7 @@ if (a && b || c) {
 We prefer clear code to clever code - ideally it can be both. 
 
 ### Commenting
+
 * Clearer code is better than explaining comments. 
 * Avoid redundancy; comment on the "why", not the "what".
 * If code is changed, keep the comments up-to-date.
@@ -177,8 +178,6 @@ ofLogWarning("ofImage::load()") << "couldn't load image: " << attempted_name;
 ```
 
 (NB: if you find yourself peppering code with Logs to isolate a problem, it is a sign you are ready to learn about the Debugger breakpoints ([Xcode](https://developer.apple.com/documentation/xcode/setting-breakpoints-to-pause-your-running-app), [VSCode](https://code.visualstudio.com/Docs/editor/debugging#_breakpoints), [Visual Studio](https://learn.microsoft.com/en-us/visualstudio/debugger/using-breakpoints?view=vs-2022), [QtCreator](https://doc.qt.io/qtcreator/creator-breakpoints-view.html)).
-
-* Notice level messages may or may not have the module header, depending on usage. Use your best judgement.
 
 ### Ternary operators 
 Don't use ternary operators (i.e. `result = a > b ? x : y;`). This is only clear to super nerds. Are you a super nerd?

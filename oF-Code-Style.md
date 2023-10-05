@@ -4,9 +4,9 @@ Two concepts overlap in what defines the "style": (1) whitespace / indentation /
 
 ## 1. Whitespace / indentation / bracing 
 
-To simplify whitespace and bracing management, in 2023 a [.clang-format](https://github.com/openframeworks/openFrameworks/blob/master/.clang-format) file has been adopted, greatly simplifying the formatting process. The starting point was the 'webkit' template, from which a few tweaks managed to conform to almost all specificities of the existing code. 
+To simplify whitespace and bracing management, in 2023 a .clang-format file has been adopted, greatly simplifying the formatting process. The starting point was the 'webkit' template, from which a few tweaks managed to conform to almost all specificities of the existing code. 
 
-As a result of that, this styling guide can be simplified. The .clang-format itself can be referred to as the whitespace styling reference and should simply be executed to conform code (there are many ways to execute clang-format, from the command line, within IDE's, or even within git.); 
+As a result of that, this styling guide can be simplified. The .clang-forma(https://github.com/openframeworks/openFrameworks/blob/master/.clang-format) file itself can be referred to as the reference and should simply be executed to conform code (there are many ways to execute clang-format, from the command line, within IDE's, or even within git.); 
 
 The highlights: 
 

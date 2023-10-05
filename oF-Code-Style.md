@@ -166,16 +166,16 @@ We prefer clear code to clever code - ideally it can be both.
 * Guidelines on Doxygen/automated comments are still pending.
 
 ### Logging
-* Never use printf or cout, use ofLog.
-* Warnings, Errors, FatalErrors, and Verbose log level messages must have the name of the calling module (basically class name) in their header. This way users have more info as to where the issue may be happening.
+* Never use printf or cout, use `ofLogSomething()`.
+* Warnings, Errors, Notice, and Verbose log level messages must have the name of the calling module (basically class name) in their header. This way users have more info as to where the issue may be happening. By default, ofApp reports at the Notice level.
 ```cpp    
 // ie inside ofImage.cpp
 
 // Wrong
-ofLog(OF_LOG_WARNING, "couldn't load image");
+ofLogWarning("problem") << "couldn't load image";
 
 // Correct
-ofLog(OF_LOG_WARNING, "ofImage: couldn't load image");
+ofLogWarning("ofImage::load()") << "couldn't load image" << attempted_name;
 ```
 
 * Notice level messages may or may not have the module header, depending on usage. Use your best judgement.
@@ -187,7 +187,7 @@ Don't use ternary operators (i.e. `result = a > b ? x : y;`). This is only clear
 Don't use while loops if possible.
 
 ### Iterators and loops 
-Use simple incrementing for loops for simple cases, range-based for containers and iterators as last resort.
+Use simple incrementing for loops for simple cases, range-based for containers, and iterators as last resort.
 
 ### C arrays vs vectors
 Use vectors unless there is a strong reason not to. 
@@ -207,7 +207,7 @@ We don't do this in the core. If you need it for initializing a reference then u
 Please don't use assert. We will find you and and make you pay!  :)  
 
 ### Exceptions
-Please don't use exceptions. Print a warning or an error (`ofLogError` / `ofLogWarning`) and try to handle disappointments within your functionality things up instead. If you are using a library that uses exceptions, make sure to catch and print the errors so exceptions are not thrown in user code.
+Please don't use exceptions. Log a warning or an error (`ofLogError` / `ofLogWarning`) and try to anticipate and handle as much disappointments as possible within your functionality. If you are using a library that uses exceptions, make sure to catch and print the errors so exceptions are not thrown in user code.
 
 ### Setup and Constructors
 * An object should have a `setup()` (or sometimes `set()`) method that can be reapplied over it's lifetime

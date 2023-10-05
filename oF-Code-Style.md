@@ -4,13 +4,13 @@ Two concepts overlap in what defines the "style": (1) whitespace / indentation /
 
 ## 1. Whitespace / indentation / bracing 
 
-To simplify whitespace and bracing management, in 2023 a .clang-format file has been adopted, greatly simplifying the formatting process. The starting point was the 'webkit' template, from which a few tweaks managed to conform to almost all specificities of the existing code. As a result of that, this styling guide can be simplified. 
+To simplify whitespace and bracing management, in 2023 a .clang-format file has been adopted. The starting point was the 'webkit' template, from which a few tweaks managed to conform to almost all specificities of the existing code. As a result of that, this styling guide can be simplified. 
 
-A decision was made not to "blanket-reformat" the codebase as even though git is not bad in ignoring whitespace, it does cover the history with a "reformat" commit. In order to prevent that, the formatting is progressively applied as other changes are occurring in files, so the (squashed) commit message is relevant to the changes in design or implementation and not formatting.
+A decision was made not to "blanket-reformat" the codebase as even though git is not bad in ignoring whitespace when presenting diffs, it does cover the history with a "reformat" commit. In order to prevent that, the formatting is progressively applied as other changes are occurring in files, so the (squashed) commit message is relevant to the changes in design or implementation and not formatting. Included libs or headers are of course not reformatted.
 
-Likewise, no automatic "format-on-commit" has been installed, and the submitted code is not checked to conform. The objective of the whitespace specification is to *facilitate* the homogenization of code. There are many ways to execute clang-format, from the command line, within IDE's, or even within the git commit process.
+No automatic "format-on-commit" has been installed, and the submitted code is not checked for conformity. The objective of the whitespace specification is to *facilitate* the homogenization of code, not install a point of control. You are encouraged to use clang-format during development, not just as the submitting level. There are many ways to execute clang-format, from [the command line](https://clang.llvm.org/docs/ClangFormat.html), [within IDE's](https://marketplace.visualstudio.com/items?itemName=xaver.clang-format), as [OS-level automations](https://www.apulsoft.ch/blog/clang-format-automator-quick-action/), or even within the [git commit process](https://ortogonal.github.io/cpp/git-clang-format/).
 
-The [.clang-format](https://github.com/openframeworks/openFrameworks/blob/master/.clang-format) file itself can be referred to as the reference., but here are the highlights: 
+The [.clang-format](https://github.com/openframeworks/openFrameworks/blob/master/.clang-format) file itself can be referred to as the reference, but here are the highlights: 
 
 * Use _tabs_ for indentation set to a width to 4 spaces. Keep in mind the Github source code viewer uses a tab width of 8 spaces by default; you can change this in your Github Settings.
 
@@ -30,7 +30,7 @@ The [.clang-format](https://github.com/openframeworks/openFrameworks/blob/master
  };
 ```
 
-* Do not attempt to align things in columns with whitespace (only if is exceptionally helpful, in which case `// clang-format off` can be used)
+* Do not attempt to align things in columns with whitespace (only if is exceptionally helpful — such as perhaps a multi-line included lookup table — in which case `// clang-format off` can be used).
 
 * Pointers or references as well as binary operators use a space on each side:
 

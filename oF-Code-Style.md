@@ -60,10 +60,11 @@ if (codec)
 {
     // do something
 } 
+```
 
 But again, all the above should be mechanically processed by clang-format and should not take specific attention.
 
-NOTE1: A decision was made not to "blanket-reformat" the codebase as even though git is not bad in ignoring whitespace, it does cover the history with a "reformat" commit. In order to prevent that, the formatting is progressively applied as other changes are occurring in files, so the (squashed) commit message is relevant to the changes in design or implementation and not formatting.
+NOTE: A decision was made not to "blanket-reformat" the codebase as even though git is not bad in ignoring whitespace, it does cover the history with a "reformat" commit. In order to prevent that, the formatting is progressively applied as other changes are occurring in files, so the (squashed) commit message is relevant to the changes in design or implementation and not formatting.
 
 ## 2. Class and variable naming, etc.
 
@@ -73,115 +74,64 @@ These are the things that are not covered by the clang-format operation:
 * Avoid short (e.g. `a`, `rbarr`, `nughdeget`) names whenever possible
 * Single character variable names are only okay for counters and temporaries, where the purpose of the variable is obvious
 
-<table><tr><td> Correct </td> <td> Wrong </td></tr><tr><td valign=top>
-
 ```c++
-
+// correct
 int height;
 int width;
 char * nameOfThis;
 char * nameOfThat;
 
-```
-
-</td><td valign=top>
-
-```c++
-
+// wrong
 int a, b;
 char * c, * d;
 
 ```
-</td></tr></table>
+
  
 * Variables and functions start with a lower-case letter. Each consecutive word in a variable’s name starts with an upper-case letter ([camel case](http://en.wikipedia.org/wiki/CamelCase)).
 
-<table><tr><td> Correct </td> <td> Wrong </td></tr><tr><td valign=top>
-
 ```c++
-
+// correct
 int thisIsAnImportantInteger;
 
-```
-
-</td><td valign=top>
-
-```c++
-
+// wrong
 int thisisanimportantinteger;
 
 ```
-</td></tr></table>
 
 * Avoid abbreviations
 
-<table><tr><td> Correct </td> <td> Wrong </td></tr><tr><td valign=top>
-
 ```c++
-
+// correct
 short counter;
 char itemDelimiter = '\t';
 
-```
-
-</td><td valign=top>
-
-```c++
-
+// wrong
 short Cntr;
 char ITEM_DELIM = '\t';
 
 ```
-</td></tr></table>
 
 * OF Core class names start with "of". eg ofTexture.  Addon authors are encouraged to use the "ofx" prefix.
 
-<table><tr><td> Correct </td> <td> Wrong </td></tr><tr><td valign=top>
-
 ```c++
-
-class ofCoolClass;
-
+class ofCoolClass; // correct
+class OFCoolClass; // wrong
 ```
-
-</td><td valign=top>
-
-```c++
-
-class OFCoolClass;
-
-```
-
-</td></tr></table>
 
 * Use parentheses to group expressions:
 
-<table><tr><td> Correct </td><td> Wrong </td></tr>
-<tr><td valign=top>
-
 ```c++
-
-
-
+// correct
 if((a && b) || c){
     // do something
 }
 
-```
-
-</td><td valign=top>
-
-```c++
-
+// wrong
 if(a && b || c){
     // do something
 }
-
-
 ```
-
-</td></tr></table>
-
 
 * Keep lines shorter than 100 characters; insert breaks if necessary.
 

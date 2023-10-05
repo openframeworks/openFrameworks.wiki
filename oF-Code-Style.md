@@ -1,14 +1,16 @@
 # The openFrameworks code style
 
-Two concepts overlap in the "style": (1) whitespace / indentation / bracing and (2) concepts like variable naming.
+Two concepts overlap in what defines the "style": (1) whitespace / indentation / bracing and (2) things like variable naming. 
 
 ## 1. Whitespace / indentation / bracing 
 
-To simplify whitespace and bracing management, in 2023 a [.clang-format](https://github.com/openframeworks/openFrameworks/blob/master/.clang-format) file has been adopted, greatly simplifying the formatting process. The starting point was the 'webkit' template, from which a few tweaks managed to conform to almost all specificities of the current code. 
+To simplify whitespace and bracing management, in 2023 a [.clang-format](https://github.com/openframeworks/openFrameworks/blob/master/.clang-format) file has been adopted, greatly simplifying the formatting process. The starting point was the 'webkit' template, from which a few tweaks managed to conform to almost all specificities of the existing code. 
 
-As a result of that, the styling guide has been simplified. The .clang-format itself can be referred to as the whitespace styling reference but should simply be executed to conform the code (there are many ways to execute clang-format, from the command line, within IDE's, or even within git.); the main points : 
+As a result of that, this styling guide can be simplified. The .clang-format itself can be referred to as the whitespace styling reference and should simply be executed to conform code (there are many ways to execute clang-format, from the command line, within IDE's, or even within git.); 
 
-* Use _tabs_ for indentation (not spaces) and set your tab width to 4 spaces. Keep in mind the Github source code viewer uses a tab width of 8 spaces by default; you can change this in your Github Settings.
+The highlights: 
+
+* Use _tabs_ for indentation set to a width to 4 spaces. Keep in mind the Github source code viewer uses a tab width of 8 spaces by default; you can change this in your Github Settings.
 
 * Indent blocks inside preprocessor definitions
 ```cpp
@@ -17,7 +19,7 @@ As a result of that, the styling guide has been simplified. The .clang-format it
 #endif
 ```
 
-* The `public`, `protected`, and `private` keywords should not be indented inside the class
+* The `public`, `protected`, and `private` keywords should *not* be indented inside the class
 ```cpp        
  class myClass{
  public:
@@ -25,6 +27,8 @@ As a result of that, the styling guide has been simplified. The .clang-format it
      void aFunction();
  };
 ```
+
+* Do not attempt to align things in columns with whitespace (only if is exceptionally helpful, in which case `// clang-format off` can be used)
 
 * Pointers or references as well as binary operators use a space on each side:
 
@@ -80,7 +84,7 @@ if (codec)
 
 But again, all the above should be mechanically processed by clang-format and should not take specific attention.
 
-NOTE: A decision was made not to "blanket-reformat" the codebase as even though git is not bad in ignoring whitespace, it does cover the history with a "reformat" commit. In order to prevent that, the formatting is applied as other changes are occurring in files, so the (squashed) commit message is relevant to function/implementation and not formatting.
+NOTE1: A decision was made not to "blanket-reformat" the codebase as even though git is not bad in ignoring whitespace, it does cover the history with a "reformat" commit. In order to prevent that, the formatting is progressively applied as other changes are occurring in files, so the (squashed) commit message is relevant to the changes in design or implementation and not formatting.
 
 ## 2. Class and variable naming, etc.
 

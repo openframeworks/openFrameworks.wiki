@@ -91,12 +91,8 @@ char * c, * d;
 * Variables and functions start with a lower-case letter. Each consecutive word in a variable’s name starts with an upper-case letter ([camel case](http://en.wikipedia.org/wiki/CamelCase)).
 
 ```c++
-// correct
-int thisIsAnImportantInteger;
-
-// wrong
-int thisisanimportantinteger;
-
+int thisIsAnImportantInteger; // correct
+int thisisanimportantinteger; // wrong
 ```
 
 * Avoid abbreviations

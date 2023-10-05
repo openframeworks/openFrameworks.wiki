@@ -32,23 +32,14 @@ The highlights:
 
 * Pointers or references as well as binary operators use a space on each side:
 
-<table><tr><td> Correct </td> <td> Wrong </td></tr><tr><td>
-
 ```c++
-
-
+// correct
 char * x;
 const QString & myString;
 const char * const y = "hello";
 int a = b + c;
 
-```
-
-</td><td>
-
-```c++
-
-
+// wrong
 char* x;
 const QString &myString;
 const char* const y = "hello";
@@ -56,31 +47,19 @@ int a = b+c;
 
 ```
 
-</td></tr></table>
-
 * The left curly brace goes on the same line as the start of the statement. 
 
-<table><tr><td> Correct </td> <td> Wrong </td></tr><tr><td valign=top>
-
 ```c++
-
+// correct
 if (codec) {
     // do something
 }
 
-```
-
-</td><td>
-
-```c++
-
+//wrong
 if (codec)
 {
     // do something
 } 
-
-```
-</td></tr></table>
 
 But again, all the above should be mechanically processed by clang-format and should not take specific attention.
 
@@ -261,19 +240,15 @@ Don't use ternary operators (i.e. `result = a > b ? x : y;`). This is only clear
 ### While loops 
 Don't use while loops if possible.
 
-### Iterators vs for loops 
-Use for loops for simple cases and iterators for more complex iteration.
+### Iterators and loops 
+Use simple incrementing for loops for simple cases, range-based for containers and iterators as last resort.
 
 ### C arrays vs vectors
 Use vectors unless there is a strong reason not to. 
 
 ### Const correct / adding const
 
-When developing new code, you are encouraged to use const arguments and const methods wherever possible with the exception of return types. If you need a const return type, you must also provide a non-const version. From the user's perspective, we encourage const guarantees, but not const requirements.
-
-In general, do not create a situation that forces the user to be aware of const.
-
-We currently prefer that const is only added to existing code as needed, in accordance with the above guidelines. 
+When developing new code, you are encouraged to use const arguments and const methods wherever possible with the exception of return types. If you need a const return type, you must also provide a non-const version. From the user's perspective, we encourage const guarantees, but not const requirements. In general, do not create a situation that forces the user to be aware of const. We currently prefer that const is only added to existing code as needed, in accordance with the above guidelines. 
 
 ### Initialization lists
 We don't do this in the core. If you need it for initializing a reference then use it but otherwise do your initialization in the constructor. 
@@ -286,13 +261,13 @@ We don't do this in the core. If you need it for initializing a reference then u
 Please don't use assert. We will find you and and make you pay!  :)  
 
 ### Exceptions
-Please don't use exceptions. Print a warning or an error and clean things up instead. If you are using a library that uses exceptions, make sure to catch and print the errors so exceptions are not thrown in user code.
+Please don't use exceptions. Print a warning or an error (`ofLogError` / `ofLogWarning`) and try to handle disappointments within your functionality things up instead. If you are using a library that uses exceptions, make sure to catch and print the errors so exceptions are not thrown in user code.
 
 ### Setup and Constructors
-* An object should have a setup (or sometimes set) method that can be reapplied over it's lifetime
-* Complex setups use a Settings object (ofSoundStreamSettings, ofGLWindowSettings, etc)
-* Constructors can be provided but must mimic the setup arguments order
-* Objects should be as functional as possible by default; if an object requires a setup() call to be operational, it should be well documented.
+* An object should have a `setup()` (or sometimes `set()`) method that can be reapplied over it's lifetime
+* Complex setups use a `Settings` object (`ofSoundStreamSettings`, `ofGLWindowSettings`, etc) to keep arguments sane.
+* Constructors are encouraged but must mimic the `setup()` arguments order, and 100% of functionality should be accessible via `setup()`
+* Objects should be as functional as possible by default; if an object requires a `setup()` call to be operational, it should be well documented.
 
 ### //TODO:
 Please use `// TODO:` comments if you find something that needs fixing later.

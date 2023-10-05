@@ -195,17 +195,17 @@ Use vectors unless there is a strong reason not to.
 
 When developing new code, you are encouraged to use const arguments and const methods wherever possible with the exception of return types. If you need a const return type, you must also provide a non-const version. From the user's perspective, we encourage const guarantees, but not const requirements. In general, do not create a situation that forces the user to be aware of const. We currently prefer that const is only added to existing code as needed, in accordance with the above guidelines. 
 
-### Initialization lists
-We don't do this in the core. If you need it for initializing a reference then use it but otherwise do your initialization in the constructor. 
-
 ### Initialization member variables
+
 * Always initialize variables with sensible starting values in the class constructor. 
 * Pointers should be initialized to NULL.
 
 ### Assert
+
 Please don't use assert. We will find you and and make you pay!  :)  
 
 ### Exceptions
+
 Please don't use exceptions. Log a warning or an error (`ofLogError` / `ofLogWarning`) and try to anticipate and handle as much disappointments as possible within your functionality. If you are using a library that uses exceptions, make sure to catch and print the errors so exceptions are not thrown in user code.
 
 ### Setup and Constructors

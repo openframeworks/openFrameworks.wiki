@@ -12,7 +12,7 @@ No automatic "format-on-commit" has been installed, and the submitted code is no
 
 The [.clang-format](https://github.com/openframeworks/openFrameworks/blob/master/.clang-format) file itself can be referred to as the reference, but here are the highlights: 
 
-* Use _tabs_ for indentation set to a width to 4 spaces. Keep in mind the Github source code viewer uses a tab width of 8 spaces by default; you can change this in your Github Settings.
+* Use _tabs_ for indentation set to a width to 4 spaces. Keep in mind the Github source code viewer uses a tab width of 8 spaces by default; you can change this in your [Github Settings / Appearance](https://github.com/settings/appearance).
 
 * Indent blocks inside preprocessor definitions
 ```cpp
